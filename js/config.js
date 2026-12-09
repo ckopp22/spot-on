@@ -121,7 +121,7 @@ export const UI = {
 // Cosmetic looks (MDD section 11). Purely visual. First entry of each list is the free default.
 export const LOOKS = {
   rims: [
-    { id: 'rim-gray',  name: 'Classic',    color: '#D9D9D9', price: 0 },      // card colours: the whole card face (ids kept for saves)
+    { id: 'rim-gray',  name: 'Classic',    color: '#F2F2F2', price: 0 },      // card colours: the whole card face (ids kept for saves)
     { id: 'rim-gold',  name: 'Gold',       color: '#FFD84D', price: PRICES.rim },
     { id: 'rim-pink',  name: 'Candy pink', color: '#FFB3DA', price: PRICES.rim },
     { id: 'rim-green', name: 'Neon green', color: '#8CF5A6', price: PRICES.rim },
