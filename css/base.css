@@ -6,7 +6,7 @@
   --font: 'Lilita One', 'Fredoka', system-ui, sans-serif;
 }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; -webkit-touch-callout: none; }
-html, body { margin: 0; height: 100%; overflow: hidden; background: #06163a; overscroll-behavior: none; }
+html, body { margin: 0; height: var(--app-h, 100%); overflow: hidden; background: #06163a; overscroll-behavior: none; }
 body { font-family: var(--font); color: #fff; user-select: none; -webkit-user-select: none; touch-action: manipulation; }
 button { font: inherit; color: inherit; border: 0; padding: 0; cursor: pointer; touch-action: manipulation; }
 h1, h2, p { margin: 0; font-weight: normal; }
@@ -14,7 +14,7 @@ h1, h2, p { margin: 0; font-weight: normal; }
 /* Phone: full screen. Desktop: centered phone-shaped column. */
 #app {
   position: relative; overflow: hidden;
-  width: 100vw; height: 100dvh; margin: 0 auto;
+  width: 100vw; height: var(--app-h, 100dvh); margin: 0 auto;
   isolation: isolate;
 }
 /* Menu screens: rays over the equipped table background, softly blurred (the game screen uses the plain gradient) */
