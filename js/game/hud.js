@@ -16,11 +16,17 @@ export const setScore = (n) => { $('score').textContent = n; };
 export const setPile = (n) => { $('pile-count').textContent = n; };
 export const setLocked = (locked) => document.querySelectorAll('.card').forEach((c) => c.classList.toggle('locked', locked));
 
-// 3, 2, 1, GO! over the blank cards. Resolves when finished.
-export function runCountdown() {
+// Big pop-in text over the cards (countdown numbers, SUDDEN DEATH).
+export function flash(text, size = 150) {
   const el = $('countdown');
   el.style.setProperty('--count-ms', `${SOLO.countdownStepMs}ms`);
-  const show = (text) => { el.textContent = text; el.classList.remove('pop'); void el.offsetWidth; el.classList.add('pop'); };
+  el.style.fontSize = `calc(${size} * var(--u))`;
+  el.textContent = text; el.classList.remove('pop'); void el.offsetWidth; el.classList.add('pop');
+}
+
+// 3, 2, 1, GO! over the blank cards. Resolves when finished.
+export function runCountdown() {
+  const show = (text) => flash(text);
   return new Promise((resolve) => {
     let n = SOLO.countdownFrom;
     const step = () => {

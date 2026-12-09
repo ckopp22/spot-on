@@ -57,3 +57,20 @@
 .ring circle { fill: none; stroke: #fff; stroke-width: 2.4; stroke-linecap: round; filter: drop-shadow(0 0 1px #0006); }
 .ring.low circle { stroke: #ff5a6a; }
 .res-badge { text-align: center; font-size: calc(26 * var(--u)); color: #ffd34a; margin: calc(-6 * var(--u)) 0 calc(10 * var(--u)); -webkit-text-stroke: calc(5 * var(--u)) #8a4f0c; }
+
+/* 1v1: two scores with sideways labels, sideways pile, split results */
+.score-tab.vs { height: 17%; display: flex; flex-direction: column; justify-content: center; padding: 0; font-size: calc(30 * var(--u)); }
+.vs-row { flex: 1; display: flex; align-items: center; justify-content: center; gap: calc(4 * var(--u)); }
+.vs-row b { font-weight: normal; min-width: calc(24 * var(--u)); text-align: center; }
+.vs-label { writing-mode: vertical-rl; transform: rotate(180deg); font-size: calc(11 * var(--u)); -webkit-text-stroke: calc(3 * var(--u)) #0a2f8f; paint-order: stroke fill; }
+.vs-divider { height: calc(3 * var(--u)); background: #ffffff66; margin: 0 calc(10 * var(--u)) 0 calc(6 * var(--u)); border-radius: 2px; }
+.pile.sideways b { transform: rotate(-90deg); }
+.vs-results { display: flex; flex-direction: column; }
+.vs-results .half { flex: 1; display: grid; place-items: center; }
+.vs-results .half.p2 { transform: rotate(180deg); }
+.vs-results .modal { width: calc(330 * var(--u)); }
+.vs-results .modal h1 { margin-bottom: calc(6 * var(--u)); }
+.vs-results .sub-panel { padding: calc(8 * var(--u)) calc(14 * var(--u)); margin-bottom: calc(6 * var(--u)); }
+.vs-results .res-stat { font-size: calc(20 * var(--u)); }
+.vs-results .res-actions { margin-top: calc(8 * var(--u)); }
+.vs-results .res-actions .btn3d { height: calc(38 * var(--u)); font-size: calc(19 * var(--u)); }

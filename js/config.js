@@ -74,7 +74,16 @@ export const SURVIVOR = {
   skipPauseMs: 450,          // greyed-out pause when the ring runs out but a life remains
 };
 
+// 1v1 mode (MDD section 6). Cards per round and time limit come from Settings.
+export const VERSUS = {
+  lockMs: 1000,              // a wrong tap locks only that player's side
+  timeoutPauseMs: 450,       // greyed-out pause when a card's time runs out
+  suddenDeathMs: 900,        // how long the SUDDEN DEATH banner pauses the deal
+  labels: { p1: 'Player 1', p2: 'Player 2' },
+};
+
 export const ECONOMY = {
+  versus: { perPoint: 1, finishBonus: 5, cap: 25 },
   survivor: { perCard: 1, bonusEvery: 10, bonus: 5 },
   solo: { perMatch: 1, perfectBonus: 5, fastAvgMs: 3000, fastBonus: 3 },
 };

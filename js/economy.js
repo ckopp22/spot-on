@@ -29,6 +29,22 @@ export function applySurvivorResult(save, deckId, result) {
   return { coins, newBest };
 }
 
+// 1v1 reward: 1 per point scored by either player, +5 for finishing, capped per game.
+export function versusReward(points) {
+  const c = ECONOMY.versus;
+  return Math.min(c.cap, points * c.perPoint + c.finishBonus);
+}
+
+export function applyVersusResult(save, result) {
+  const points = result.scores.p1 + result.scores.p2;
+  const coins = versusReward(points);
+  save.coins += coins;
+  save.stats.gamesPlayed++;
+  save.stats.totalMatches += points;
+  save.stats.totalCoinsEarned += coins;
+  return coins;
+}
+
 // Adds a finished Solo round to a save object and returns the coins earned.
 export function applySoloResult(save, result) {
   const coins = soloReward(result);

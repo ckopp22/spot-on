@@ -27,11 +27,10 @@ export function initHome() {
   $('btn-plus').addEventListener('pointerdown', (e) => { e.preventDefault(); showTab('shop'); });
   $('deck-chip').addEventListener('pointerdown', () => showTab('customize'));
   $('btn-solo-board').addEventListener('pointerdown', () => showTab('leaderboard'));
-  // Solo and Survivor are playable; 1v1 (Milestone 4) opens the card-engine test page for now.
   document.querySelectorAll('.btn-play').forEach((b) =>
     b.addEventListener('pointerdown', () => {
       app.store.flush();
-      location.href = b.dataset.mode === 'versus' ? './test.html?mode=versus' : `./game.html?mode=${b.dataset.mode}`;
+      location.href = `./game.html?mode=${b.dataset.mode}`;
     }));
   app.store.subscribe(renderHome);
   renderHome();
