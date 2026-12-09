@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#1F63F0">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Spot On</title>
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/ui.css">
+  <link rel="stylesheet" href="./css/screens.css">
+  <link rel="stylesheet" href="./css/game.css">
+</head>
+<body>
+  <div id="app">
+    <button class="icon-btn gear" id="btn-settings" aria-label="Settings">
+      <svg viewBox="0 0 24 24"><g fill="#fff"><circle cx="12" cy="12" r="6.6"/>
+        <rect x="10" y="1.5" width="4" height="21" rx="1.4"/><rect x="10" y="1.5" width="4" height="21" rx="1.4" transform="rotate(45 12 12)"/>
+        <rect x="10" y="1.5" width="4" height="21" rx="1.4" transform="rotate(90 12 12)"/><rect x="10" y="1.5" width="4" height="21" rx="1.4" transform="rotate(135 12 12)"/></g>
+        <circle cx="12" cy="12" r="3" fill="#1666c8"/></svg>
+    </button>
+
+    <div class="coin-pill" id="coin-pill">
+      <div class="pill-body"><span class="coin"></span><b id="coin-count">0</b>
+        <button class="pill-plus" id="btn-plus" aria-label="Get coins">+</button></div>
+      <div class="free-tag" id="free-tag"></div>
+    </div>
+
+    <main id="screens">
+      <section class="screen" data-screen="home">
+        <div class="logo-badge">
+          <svg class="logo-art" viewBox="0 0 200 200" aria-hidden="true">
+            <g><circle cx="52" cy="66" r="22" fill="#e63b4a" stroke="#7a1420" stroke-width="5"/><circle cx="52" cy="66" r="12" fill="#fff" stroke="#7a1420" stroke-width="4"/><circle cx="52" cy="66" r="5" fill="#e63b4a"/></g>
+            <g><path d="M100 22l9 20 22 3-16 15 4 22-19-11-19 11 4-22-16-15 22-3z" fill="#ffd43b" stroke="#8a5a00" stroke-width="5" stroke-linejoin="round"/></g>
+            <g><path d="M150 52l22 14-9 26-26-4-6-24z" fill="#3fd0a0" stroke="#0b5d47" stroke-width="5" stroke-linejoin="round"/></g>
+          </svg>
+          <div class="wordmark"><span>SPOT</span><span>ON</span></div>
+        </div>
+        <button class="deck-chip" id="deck-chip"><i></i><span id="deck-name">Classic</span> deck</button>
+
+        <div class="mode-panel survivor">
+          <h2 class="outlined">SURVIVOR</h2>
+          <p class="best outlined">Best: <span id="best-survivor">0</span></p>
+          <button class="btn3d btn-play" data-mode="survivor">PLAY</button>
+        </div>
+        <div class="mode-panel solo">
+          <svg class="mode-icon" viewBox="0 0 64 64"><circle cx="32" cy="32" r="29" fill="#0e9be8" stroke="#6fd8ff" stroke-width="3"/><circle cx="32" cy="32" r="10" fill="#fff" opacity=".9"/></svg>
+          <h2 class="outlined">SOLO</h2>
+          <button class="btn3d btn-mini" id="btn-solo-board" aria-label="Leaderboard">
+            <svg viewBox="0 0 24 24"><rect x="8" y="5" width="8" height="16" fill="#fff"/><rect x="1.5" y="12" width="6" height="9" fill="#fff"/><rect x="16.5" y="9" width="6" height="12" fill="#fff"/></svg>
+          </button>
+          <button class="btn3d btn-play" data-mode="solo">PLAY</button>
+        </div>
+        <div class="mode-panel versus">
+          <svg class="mode-icon" viewBox="0 0 64 64"><circle cx="32" cy="32" r="29" fill="#7f74f5" stroke="#bab3ff" stroke-width="3"/><circle cx="32" cy="20" r="7" fill="#fff" opacity=".9"/><circle cx="32" cy="44" r="7" fill="#fff" opacity=".9"/></svg>
+          <h2 class="outlined">1V1</h2>
+          <button class="btn3d btn-play" data-mode="versus">PLAY</button>
+        </div>
+      </section>
+
+      <section class="screen" data-screen="customize"><h1 class="outlined">Customize</h1><p class="outlined soon">Coming soon</p></section>
+      <section class="screen" data-screen="leaderboard"><h1 class="outlined">Leaderboard</h1><p class="outlined soon">Coming soon</p></section>
+      <section class="screen" data-screen="shop"><h1 class="outlined">Shop</h1><p class="outlined soon">Coming soon</p></section>
+    </main>
+
+    <nav id="nav">
+      <div class="wave"></div>
+      <button class="nav-btn red" data-tab="customize" aria-label="Customize">
+        <svg viewBox="0 0 24 24"><path d="M19.5 2.5l2 2-9 10-2-2z" fill="#fff"/><path d="M9 13.5c2 0 3.2 1 3.2 2.6 0 2.2-2.200 3.900-5.700 3.900 1-1 .8-1.900.8-2.700 0-1.200.8-3.800 1.700-3.800z" fill="#fff"/></svg></button>
+      <button class="nav-btn gold" data-tab="home" aria-label="Home">
+        <svg viewBox="0 0 24 24"><path d="M12 3l10 9h-3v9h-5v-6h-4v6H5v-9H2z" fill="#fff"/></svg></button>
+      <button class="nav-btn purple" data-tab="leaderboard" aria-label="Leaderboard">
+        <svg viewBox="0 0 24 24"><rect x="8.5" y="4" width="7" height="16" fill="#fff"/><rect x="2" y="11" width="6" height="9" fill="#fff"/><rect x="16" y="8" width="6" height="12" fill="#fff"/></svg></button>
+      <button class="nav-btn green" data-tab="shop" aria-label="Shop">
+        <svg viewBox="0 0 24 24"><path d="M2 4h3.500l2.500 11h11l2-8H6.500" fill="none" stroke="#fff" stroke-width="2.200" stroke-linejoin="round" stroke-linecap="round"/><circle cx="9.500" cy="19.500" r="1.800" fill="#fff"/><circle cx="17.500" cy="19.500" r="1.800" fill="#fff"/></svg></button>
+    </nav>
+
+    <div id="modal-root"></div>
+    <div id="toast" role="status"></div>
+  </div>
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

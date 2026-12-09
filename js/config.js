@@ -1,0 +1,70 @@
+// Every tunable number for Spot On lives here (MDD section 2).
+
+export const DESIGN = { width: 393, height: 852 };      // design phone, CSS px
+
+export const SAVE = {
+  key: 'spoton.save',
+  backupKey: 'spoton.save.bak',
+  version: 1,
+  debounceMs: 300,
+};
+
+export const START = {
+  coins: 100,
+  name: 'Player',
+  avatarItemId: 'classic-robot',
+  activeDeck: 'classic',
+  settings: { cardsPerRound: 15, timeLimit: 30, vibration: true, sound: true }, // timeLimit 0 = None
+  looks: { owned: ['rim-gray', 'bg-sky'], equipped: { rim: 'rim-gray', bg: 'bg-sky' } },
+};
+
+export const SETTINGS_OPTIONS = {
+  cardsPerRound: [10, 15, 30, 60],
+  timeLimit: [0, 10, 30, 60],                           // 0 = None
+};
+
+export const PROFILE = { nameMax: 12 };
+
+// Deck order by number of unlocked objects (largest that fits wins). MDD section 5.
+export const DECK_ORDERS = [
+  { minObjects: 57, n: 7 },
+  { minObjects: 31, n: 5 },
+  { minObjects: 13, n: 3 },
+];
+
+// Object placement on a card (all in units of card radius R). MDD section 5.
+export const LAYOUT = {
+  ringRadius: 0.60,
+  baseSize: 0.34,
+  scaleMin: 0.8,
+  scaleMax: 1.2,
+  jitter: 0.05,
+  relaxPasses: 30,
+  edgeLimit: 0.82,        // objects stay inside this distance from the center
+  collideFactor: 0.5,     // collision radius = size * factor
+  gap: 0.01,              // minimum gap between objects
+};
+
+export const HIT = { radiusFactor: 0.45 };              // hit radius = 0.45 * object size
+
+export const GAME = {
+  cardDiameterRatio: 0.91,    // card width / screen width
+  missLockMs: 1000,
+  swapDelayMs: 250,
+  testPageCardsToWin: 10,
+};
+
+export const ANIM = {
+  buttonMs: 80,
+  navMs: 200,
+  modalMs: 220,
+  matchPulseMs: 300,
+  wrongShakeMs: 350,
+  cardSwapMs: 250,
+};
+
+export const UI = {
+  freeTag: 'Free',
+  toastMs: 2500,
+  navButtons: ['customize', 'home', 'leaderboard', 'shop'],
+};

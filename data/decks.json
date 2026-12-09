@@ -1,0 +1,50 @@
+[
+ {
+  "id": "classic",
+  "name": "Classic",
+  "price": 0,
+  "accent": "#1F63F0",
+  "effect": "sparkles",
+  "baseCount": 57
+ },
+ {
+  "id": "camping",
+  "name": "Camping",
+  "price": 300,
+  "accent": "#2E9E4F",
+  "effect": "leaves",
+  "baseCount": 31
+ },
+ {
+  "id": "sports",
+  "name": "Sports",
+  "price": 300,
+  "accent": "#FF7A1A",
+  "effect": "streamers",
+  "baseCount": 31
+ },
+ {
+  "id": "christmas",
+  "name": "Christmas",
+  "price": 300,
+  "accent": "#D62F3A",
+  "effect": "snowflakes",
+  "baseCount": 31
+ },
+ {
+  "id": "space",
+  "name": "Space",
+  "price": 400,
+  "accent": "#5B3FD6",
+  "effect": "stars",
+  "baseCount": 31
+ },
+ {
+  "id": "animals",
+  "name": "Animals",
+  "price": 400,
+  "accent": "#FFB22C",
+  "effect": "paws",
+  "baseCount": 31
+ }
+]
