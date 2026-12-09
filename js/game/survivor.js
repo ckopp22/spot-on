@@ -1,6 +1,6 @@
 import { initScale } from '../ui/scale.js';
 import { initState, app, poolFor } from '../state.js';
-import { createCardView } from './card-view.js';
+import { createCardView, preloadArt } from './card-view.js';
 import { createDealer } from '../engine/dealer.js';
 import { createRng } from '../engine/rng.js';
 import { createSurvivorGame } from './survivor-rules.js';
@@ -9,12 +9,16 @@ import { recordSurvivor } from '../leaderboard.js';
 import { confirmModal } from '../ui/modals.js';
 import { showResults, fmtSec } from './results.js';
 import * as hud from './hud.js';
-import { matchEffect } from './effects.js';
+import { matchEffect, flyCoin } from './effects.js';
+import { play, playCoin } from '../audio.js';
+import { vibrate } from '../haptics.js';
+import { initFeedback } from '../feedback.js';
 import { applyLook, resolveLook } from '../looks.js';
-import { GAME, SURVIVOR } from '../config.js';
+import { GAME, SURVIVOR, SOLO } from '../config.js';
 
 initScale();
 await initState();
+initFeedback(app.store);
 { const sv = app.store.get(); applyLook(document.getElementById('app'), resolveLook(sv, app.decks.find((d) => d.id === sv.activeDeck))); }
 
 const $ = (id) => document.getElementById(id);
@@ -33,7 +37,7 @@ function show(swap) {
   const { top: t, bottom: b } = dealer.state();
   top.render(t.ids, t.seed);
   bottom.render(b.ids, b.seed);
-  if (swap) { top.swapIn(); bottom.swapIn(); }
+  if (swap) { top.swapIn(); bottom.swapIn(); play('swap'); }
 }
 
 const setRing = (f) => {
@@ -47,6 +51,7 @@ function endRun() {
   const answer = dealer.state().answer;
   top.pulse(answer); bottom.pulse(answer);
   setRing(0);
+  setTimeout(() => { play('over'); vibrate('over'); }, SURVIVOR.sadDelayMs);   // after the buzz
   const mine = round;
   setTimeout(() => { if (mine === round) finish(); }, SURVIVOR.endDelayMs);
 }
@@ -56,11 +61,13 @@ function onTap(id, node, view) {
   if (res === 'match') {
     top.pulse(id); bottom.pulse(id);
     matchEffect(node);
+    flyCoin(node, $('score'));
+    play('match'); playCoin(game.state().cleared); vibrate('match');
     hud.setScore(game.state().cleared);
     advanceAfter(GAME.swapDelayMs);
   } else if (res === 'miss' || res === 'over') {
     view.shake(node);
-    if (navigator.vibrate && app.store.get().settings.vibration) navigator.vibrate(60);
+    play('wrong'); vibrate('wrong');
     if (res === 'over') return endRun();
     hud.setLocked(true);
     setTimeout(() => { if (!game.isLocked(now())) hud.setLocked(false); }, GAME.missLockMs + 20);
@@ -84,6 +91,7 @@ function frame() {
   if (ev === 'over') return endRun();
   if (ev === 'skip') { hud.setLocked(true); advanceAfter(SURVIVOR.skipPauseMs); }
   setRing(game.ringFraction(t));
+  hud.lowTimeTick(game.ringFraction(t) * game.ringMs(), SOLO.lowTimeMs);
   requestAnimationFrame(frame);
 }
 
@@ -95,6 +103,7 @@ async function startRound() {
   top.clear(); bottom.clear();
   hud.setScore(0); hud.setLocked(false); setRing(1);
   hud.setChip(`Best: ${app.store.get().bests.survivor[deckId()] ?? 0}`);
+  await preloadArt(app.items.filter((i) => i.deck === deckId()));
   await hud.runCountdown();
   if (mine !== round) return;
   show(false);
@@ -107,12 +116,13 @@ async function startRound() {
 function finish() {
   const r = game.result(now());
   let out;
+  const before = app.store.get().coins;
   app.store.update((d) => { out = applySurvivorResult(d, deckId(), r); recordSurvivor(d, r); });
   app.store.flush();
   showResults({
     score: { label: 'Cards cleared', value: r.cleared },
     rows: [['Best', app.store.get().bests.survivor[deckId()] ?? 0], ['Accuracy', `${Math.round(r.accuracy * 100)}%`], ['Time', fmtSec(r.totalMs)]],
-    coins: out.coins, badge: out.newBest ? 'NEW BEST!' : '', onAgain: startRound,
+    coins: out.coins, balance: { before, after: before + out.coins }, sound: out.newBest ? 'win' : '', badge: out.newBest ? 'NEW BEST!' : '', onAgain: startRound,
   });
 }
 

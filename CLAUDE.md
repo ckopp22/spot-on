@@ -8,7 +8,7 @@ Keep token usage low. Be efficient in what you read, what you write, and what yo
 - **Stack:** Plain HTML, CSS and JavaScript ES modules. No framework, no bundler, no build step. Tests with `node --test`.
 - **Design doc:** `docs/MDD.md` (screenshots in `reference/`: home, settings, survivor, 1v1)
 - **Key constraints:** Designed at 393 x 852, sizes via `calc(N * var(--u))`. Every tunable number in `js/config.js`. Relative paths only (GitHub Pages subfolder). All art original, never copy names, logos or art from the reference images. Do not use "Spot It!" or "Dobble" anywhere.
-- **Status:** Milestones 0-7 done. Build one milestone at a time (MDD section 16).
+- **Status:** Milestones 0-8 done. Build one milestone at a time (MDD section 16).
 - **Preview:** `python3 -m http.server 8080`, open http://localhost:8080
 
 ## Reading files

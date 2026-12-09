@@ -71,6 +71,7 @@ export const SURVIVOR = {
   floorMs: 1500,
   lives: 1,                  // SURVIVOR_LIVES: wrong taps / empty rings allowed before the run ends
   endDelayMs: 900,           // pause on the mistake before Results
+  sadDelayMs: 250,           // sad tones start this long after the wrong-tap buzz
   skipPauseMs: 450,          // greyed-out pause when the ring runs out but a life remains
 };
 
@@ -101,6 +102,8 @@ export const ANIM = {
   matchPulseMs: 300,
   wrongShakeMs: 350,
   cardSwapMs: 250,
+  coinFlyMs: 600,
+  coinFlyArcPx: 60,          // how high the coin arcs (design px)
 };
 
 export const UI = {
@@ -144,3 +147,29 @@ export const EFFECTS = {
 export const SHOP = { seasonalDeck: 'christmas', seasonalMonth: 11 };   // Dec badge on Christmas
 
 export const LEADERBOARD = { maxEntries: 10 };
+
+// Art: switch to true once real .webp art exists in assets/items (MDD section 15). Until then emoji are shown.
+export const ART = { enabled: false };
+
+// Sound effects (MDD section 12), built from oscillators. Note: f Hz, to = slide target Hz, t = start (s),
+// d = duration (s), type = wave, vol = 0..1 relative to master.
+const note = (f, t, d, type = 'triangle', vol = 1, to) => ({ f, t, d, type, vol, to });
+export const AUDIO = { master: 0.22, attackS: 0.005 };
+export const SFX = {
+  click:  [note(700, 0, 0.04, 'square', 0.35)],
+  match:  [note(660, 0, 0.09), note(990, 0.08, 0.16)],                           // bright rising two-note chime
+  wrong:  [note(120, 0, 0.28, 'sawtooth', 0.7, 70)],                              // low buzz
+  swap:   [note(300, 0, 0.16, 'sine', 0.35, 900)],                                // short whoosh
+  count:  [note(520, 0, 0.13, 'sine')],                                           // countdown beep
+  go:     [note(880, 0, 0.3, 'sine')],                                            // higher "go" tone
+  tick:   [note(1200, 0, 0.03, 'square', 0.3)],                                   // last 3 seconds
+  coin:   [note(1320, 0, 0.1, 'sine', 0.8), note(1760, 0.07, 0.2, 'sine', 0.8)],  // pitch rises with the streak
+  win:    [note(523, 0, 0.12), note(659, 0.12, 0.12), note(784, 0.24, 0.12), note(1047, 0.36, 0.4)],
+  over:   [note(440, 0, 0.22), note(370, 0.22, 0.22), note(311, 0.44, 0.22), note(247, 0.66, 0.45)],
+  unlock: [note(1568, 0, 0.08, 'sine', 0.6), note(2093, 0.06, 0.08, 'sine', 0.6), note(1568, 0.12, 0.08, 'sine', 0.6),
+           note(523, 0.2, 0.12), note(659, 0.32, 0.12), note(784, 0.44, 0.12), note(1047, 0.56, 0.4)],
+};
+export const COIN_SOUND = { semitonesPerStreak: 1, maxSemitones: 12 };
+
+// Vibration patterns in ms (best effort; iPhone Safari ignores them).
+export const HAPTICS = { match: 15, wrong: 60, win: [30, 30, 60], over: 120, unlock: [30, 30, 60] };

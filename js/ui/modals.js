@@ -1,5 +1,6 @@
 import { ANIM, ECONOMY, PROFILE, SETTINGS_OPTIONS, UI } from '../config.js';
 import { claimFree, freeStatus, formatCountdown } from '../economy.js';
+import { play } from '../audio.js';
 import { app } from '../state.js';
 import { toast } from './screens.js';
 
@@ -198,6 +199,7 @@ export function openFreeReward() {
           e.preventDefault();
           app.store.update((d) => { claimFree(d, Date.now()); });
           art.classList.remove('burst'); void art.offsetWidth; art.classList.add('burst');
+          play('coin');
           render();
         });
         body.append(b);

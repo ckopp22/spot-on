@@ -1,5 +1,8 @@
-import { RESULTS } from '../config.js';
+import { RESULTS, ANIM } from '../config.js';
 import { countUp } from './hud.js';
+import { flyCoin } from './effects.js';
+import { play } from '../audio.js';
+import { vibrate } from '../haptics.js';
 
 export const fmtSec = (ms) => `${(ms / 1000).toFixed(1)}s`;
 
@@ -9,8 +12,9 @@ export const fmtSec = (ms) => `${(ms / 1000).toFixed(1)}s`;
  *   rows:   [[label, text], ...]
  *   coins:  coins earned (rolls up)
  *   badge:  optional text such as "NEW BEST!"
+ *   balance: { before, after } wallet, shown in a coin pill the earned coins fly into
  */
-export function showResults({ score, rows, coins, badge, onAgain, onHome }) {
+export function showResults({ score, rows, coins, badge, balance, onAgain, onHome, sound = 'win' }) {
   const host = document.getElementById('results');
   const wrap = document.createElement('div');
   wrap.className = 'modal-backdrop';
@@ -34,6 +38,18 @@ export function showResults({ score, rows, coins, badge, onAgain, onHome }) {
   requestAnimationFrame(() => wrap.classList.add('open'));
   countUp(m.querySelector('#r-score'), score.value, RESULTS.countUpMs, score.of ? (v) => `${v} / ${score.of}` : undefined);
   countUp(m.querySelector('#r-coins'), coins, RESULTS.countUpMs);
+  play(sound); vibrate(sound);
+  if (balance && coins > 0) {
+    const pill = document.createElement('div');
+    pill.className = 'coin-pill res-pill';
+    pill.innerHTML = `<div class="pill-body"><span class="coin"></span><b>${balance.before}</b></div>`;
+    host.append(pill);
+    setTimeout(() => {                       // earned coins fly from the Coins row to the pill
+      const from = m.querySelector('.res-coins'), to = pill.querySelector('.coin');
+      for (let i = 0; i < Math.min(coins, 5); i++) flyCoin(from, to, host, i * 80);
+      setTimeout(() => countUp(pill.querySelector('b'), balance.after, RESULTS.countUpMs, undefined, balance.before), ANIM.coinFlyMs);
+    }, RESULTS.countUpMs);
+  }
   m.querySelector('#r-again').addEventListener('pointerdown', onAgain);
   m.querySelector('#r-home').addEventListener('pointerdown', onHome ?? (() => { location.href = './'; }));
 }

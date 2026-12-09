@@ -8,6 +8,7 @@ import { createRng } from '../engine/rng.js';
 import { openPurchase, openUnlocked, purchaseDeck, purchaseLook } from './unlock-modals.js';
 import { renderTabs, priceTag, itemCell } from './widgets.js';
 import { toast } from './screens.js';
+import { play } from '../audio.js';
 
 const TABS = [{ id: 'decks', label: 'Decks' }, { id: 'objects', label: 'Objects' }, { id: 'looks', label: 'Looks' }, { id: 'coins', label: 'Free coins' }];
 let tab = 'decks';
@@ -89,7 +90,7 @@ function coinsView(host) {
   if (st.available) {
     const b = el('button', 'btn3d reward-btn', 'CLAIM +25');
     b.style.marginTop = '10px';
-    b.addEventListener('pointerdown', (e) => { e.preventDefault(); let n = 0; app.store.update((d) => { n = claimFree(d, Date.now()); }); if (n) toast(`+${n} coins!`); });
+    b.addEventListener('pointerdown', (e) => { e.preventDefault(); let n = 0; app.store.update((d) => { n = claimFree(d, Date.now()); }); if (n) { play('coin'); toast(`+${n} coins!`); } });
     p.append(b);
   } else p.append(el('p', 'reward-wait outlined', formatCountdown(st.remainingMs)), el('p', 'hint', 'until your next free reward'));
   host.append(p, el('p', 'hint', 'Coins are earned by playing. Finish rounds in Solo, Survivor and 1v1 to earn more.'));

@@ -79,3 +79,20 @@
 .fx { position: absolute; z-index: 9; font-size: calc(22 * var(--u)); line-height: 1; pointer-events: none; transform: translate(-50%, -50%); animation: fx-fly 900ms ease-out forwards; }
 @keyframes fx-fly { from { opacity: 1; transform: translate(-50%, -50%) scale(.6) rotate(0); } to { opacity: 0; transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))) scale(1.1) rotate(var(--rot)); } }
 @media (prefers-reduced-motion: reduce) { .fx { display: none; } }
+
+.fly-coin { position: absolute; z-index: 9; pointer-events: none; margin: 0; }
+.res-pill { position: absolute; top: calc(30 * var(--u) + env(safe-area-inset-top)); right: calc(10 * var(--u)); z-index: 2; pointer-events: none; }
+
+/* Reduced motion (MDD section 12): no shake, confetti or slides; simple fades instead. Keep last. */
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .obj.wrong .obj-art { animation: none; }                 /* the red flash stays */
+  .obj.pulse .obj-art { animation: none; }
+  .card.swap-in { animation: fade-in var(--swap-ms, 250ms) ease-out; }
+  .screen.active, .screen.from-left.active { animation: fade-in var(--nav-ms, 200ms) ease-out; }
+  .modal { transform: none; }
+  .unlock-art.bounce, .reward-art .coin { animation: fade-in .3s ease-out; }
+  .countdown.pop { animation: fade-in .2s ease-out forwards; opacity: 1; }
+  .fx, .confetti, .fly-coin, .reward-art .spark { display: none; }
+  .btn3d, .nav-btn, .icon-btn { transition: none; }
+}

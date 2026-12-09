@@ -1,13 +1,13 @@
 import { layoutCard, hitTest } from '../engine/layout.js';
 import { createRng } from '../engine/rng.js';
-import { ANIM } from '../config.js';
+import { ANIM, ART } from '../config.js';
 
 /*
  * One round card: a circular div with each object as an absolutely positioned element
  * (percent units, so it scales with the card). Uses pointerdown for instant response.
  * Shows the object's image when `useArt` is true, otherwise its emoji placeholder.
  */
-export function createCardView(el, { onTap, itemsById, useArt = false }) {
+export function createCardView(el, { onTap, itemsById, useArt = ART.enabled }) {
   let placements = [];
   let ids = [];
   let nodes = [];
@@ -60,4 +60,13 @@ export function createCardView(el, { onTap, itemsById, useArt = false }) {
     swapIn() { el.classList.remove('swap-in'); void el.offsetWidth; el.classList.add('swap-in'); },
   };
   return view;
+}
+
+// Pre-decode art before a round so nothing pops in mid-game (only when real art is switched on).
+export async function preloadArt(items) {
+  if (!ART.enabled) return;
+  await Promise.all(items.filter((i) => i.file).map((i) => {
+    const img = new Image(); img.src = `./${i.file}`;
+    return img.decode().catch(() => {});
+  }));
 }

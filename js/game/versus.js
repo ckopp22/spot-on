@@ -1,6 +1,6 @@
 import { initScale } from '../ui/scale.js';
 import { initState, app, poolFor } from '../state.js';
-import { createCardView } from './card-view.js';
+import { createCardView, preloadArt } from './card-view.js';
 import { createDealer } from '../engine/dealer.js';
 import { createRng } from '../engine/rng.js';
 import { createVersusGame } from './versus-rules.js';
@@ -8,12 +8,16 @@ import { applyVersusResult } from '../economy.js';
 import { confirmModal } from '../ui/modals.js';
 import { fmtSec } from './results.js';
 import * as hud from './hud.js';
-import { matchEffect } from './effects.js';
+import { matchEffect, flyCoin } from './effects.js';
+import { play, playCoin } from '../audio.js';
+import { vibrate } from '../haptics.js';
+import { initFeedback } from '../feedback.js';
 import { applyLook, resolveLook } from '../looks.js';
 import { GAME, VERSUS, RESULTS } from '../config.js';
 
 initScale();
 await initState();
+initFeedback(app.store);
 { const sv = app.store.get(); applyLook(document.getElementById('app'), resolveLook(sv, app.decks.find((d) => d.id === sv.activeDeck))); }
 
 const $ = (id) => document.getElementById(id);
@@ -39,7 +43,7 @@ function show(swap) {
   const { top: t, bottom: b } = dealer.state();
   top.render(t.ids, t.seed);
   bottom.render(b.ids, b.seed);
-  if (swap) { top.swapIn(); bottom.swapIn(); }
+  if (swap) { top.swapIn(); bottom.swapIn(); play('swap'); }
 }
 
 function onTap(player, id, node, view) {
@@ -47,6 +51,8 @@ function onTap(player, id, node, view) {
   if (res === 'match') {
     top.pulse(id); bottom.pulse(id);
     matchEffect(node);
+    flyCoin(node, $('s-' + player));
+    play('match'); playCoin(1); vibrate('match');
     setScores(game.state().scores);
     hud.setPile(game.state().pile);
     advanceAfter(GAME.swapDelayMs);
@@ -54,7 +60,7 @@ function onTap(player, id, node, view) {
     view.shake(node);
     cardEl[player].classList.add('locked');                 // grey overlay on that player's card only
     setTimeout(() => { if (!game.isLocked(player, now())) cardEl[player].classList.remove('locked'); }, VERSUS.lockMs + 20);
-    if (navigator.vibrate && app.store.get().settings.vibration) navigator.vibrate(60);
+    play('wrong'); vibrate('wrong');
   }
 }
 
@@ -78,6 +84,7 @@ function frame() {
   const t = now();
   if (game.tick(t) === 'timeout') { lockCards(true); advanceAfter(VERSUS.timeoutPauseMs); }
   const rem = game.cardRemainingMs(t);
+  hud.lowTimeTick(rem, 3000);
   if (rem === null) hud.setChip(hud.formatClock(game.totalMs(t)));
   else hud.setChip(hud.formatClock(Math.ceil(rem / 1000) * 1000), rem <= 3000);
   requestAnimationFrame(frame);
@@ -92,6 +99,7 @@ async function startRound() {
   top.clear(); bottom.clear();
   setScores({ p1: 0, p2: 0 }); hud.setPile(cardsPerRound); lockCards(false);
   hud.setChip(timeLimit ? hud.formatClock(timeLimit * 1000) : '00:00');
+  await preloadArt(app.items.filter((i) => i.deck === app.store.get().activeDeck));
   await hud.runCountdown();
   if (mine !== round) return;
   show(false);
@@ -107,6 +115,7 @@ function finish() {
   let coins = 0;
   app.store.update((d) => { coins = applyVersusResult(d, r); });
   app.store.flush();
+  play('win'); vibrate('win');
   showResults(r, coins);
 }
 

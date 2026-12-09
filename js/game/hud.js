@@ -1,4 +1,5 @@
 import { SOLO } from '../config.js';
+import { play } from '../audio.js';
 
 const $ = (id) => document.getElementById(id);
 
@@ -26,7 +27,7 @@ export function flash(text, size = 150) {
 
 // 3, 2, 1, GO! over the blank cards. Resolves when finished.
 export function runCountdown() {
-  const show = (text) => flash(text);
+  const show = (text) => { flash(text); play(text === 'GO!' ? 'go' : 'count'); };
   return new Promise((resolve) => {
     let n = SOLO.countdownFrom;
     const step = () => {
@@ -37,13 +38,21 @@ export function runCountdown() {
   });
 }
 
-// Rolls a number up from 0 over `ms`.
-export function countUp(el, to, ms, fmt = (v) => v) {
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches || to === 0) { el.textContent = fmt(to); return; }
+// Ticking sound each second during the last `lowMs` of a timer (MDD section 12).
+let lastTick = null;
+export function lowTimeTick(remMs, lowMs) {
+  if (remMs === null || remMs <= 0 || remMs > lowMs) { lastTick = null; return; }
+  const sec = Math.ceil(remMs / 1000);
+  if (sec !== lastTick) { lastTick = sec; play('tick'); }
+}
+
+// Rolls a number from `from` to `to` over `ms`.
+export function countUp(el, to, ms, fmt = (v) => v, from = 0) {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || to === from) { el.textContent = fmt(to); return; }
   const t0 = performance.now();
   const tick = (now) => {
     const k = Math.min(1, (now - t0) / ms);
-    el.textContent = fmt(Math.round(to * (1 - (1 - k) ** 3)));
+    el.textContent = fmt(Math.round(from + (to - from) * (1 - (1 - k) ** 3)));
     if (k < 1) requestAnimationFrame(tick);
   };
   requestAnimationFrame(tick);

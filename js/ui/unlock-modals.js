@@ -3,6 +3,8 @@ import { app } from '../state.js';
 import { el, button, openModal, closeModal } from './modals.js';
 import { buyDeck, buyObject, buyLook, equipLook, setActiveDeck, setAvatar, canAfford } from '../shop.js';
 import { confetti } from '../game/effects.js';
+import { play } from '../audio.js';
+import { vibrate } from '../haptics.js';
 
 // Purchase modal for one locked object (MDD section 9).
 export function openPurchase(item) {
@@ -60,6 +62,7 @@ export function openUnlocked(what) {
       button('Close', 'btn-cyan btn-red', () => closeModal()));
     m.append(stage, el('p', 'reward-line outlined', name), row);
     confetti(stage);
+    play('unlock'); vibrate('unlock');
   });
 }
 

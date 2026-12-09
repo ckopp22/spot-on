@@ -28,5 +28,4 @@ h1, h2, p { margin: 0; font-weight: normal; }
   -webkit-text-stroke: calc(5 * var(--u)) var(--stroke); paint-order: stroke fill;
   text-shadow: 0 calc(3 * var(--u)) 0 var(--stroke), 0 calc(5 * var(--u)) calc(6 * var(--u)) #0006;
 }
-@media (prefers-reduced-motion: reduce) { * { animation-duration: 1ms !important; transition-duration: 1ms !important; } }
 [hidden] { display: none !important; }
