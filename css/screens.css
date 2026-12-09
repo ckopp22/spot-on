@@ -35,15 +35,16 @@
 .solo { top: calc((327 + var(--st) * .98 + 117 * var(--pk)) * var(--u)); background: linear-gradient(#35C6FF, #1688F2); border-color: #86DCFF; --stroke: #0b3a8c; }
 .versus { top: calc((327 + var(--st) * .98 + 234 * var(--pk)) * var(--u)); background: linear-gradient(#B58AFF, #8B55EC); border-color: #D8BFFF; --stroke: #46228f; }
 .survivor .outlined { --stroke: #0d5c47; } .solo .outlined { --stroke: #0b3a8c; } .versus .outlined { --stroke: #46228f; }
-.survivor h2 { left: calc(18 * var(--u)); top: calc(18 * var(--u)); }
-.survivor .best { left: calc(20 * var(--u)); top: calc(62 * var(--u)); font-size: calc(18 * var(--u)); -webkit-text-stroke-width: calc(4 * var(--u)); }
+.survivor h2 { top: calc(20 * var(--u)); }
+.survivor .best { left: 0; right: 0; text-align: center; top: calc(62 * var(--u)); font-size: calc(18 * var(--u)); -webkit-text-stroke-width: calc(4 * var(--u)); }
 .mode-icon { left: calc(14 * var(--u)); top: calc(18 * var(--u)); width: calc(64 * var(--u)); height: calc(64 * var(--u)); }
 .pawn { fill: #fff; stroke-width: 0; filter: drop-shadow(0 calc(3 * var(--u)) 0 #0004); }
 .solo-pawn { fill: #fff; }
 .vs-pawn { width: calc(96 * var(--u)); }
-.solo h2 { left: calc(92 * var(--u)); top: calc(30 * var(--u)); }
-.versus h2 { left: calc(118 * var(--u)); top: calc(30 * var(--u)); }
-.mode-panel .btn-play { right: calc(16 * var(--u)); bottom: calc(16 * var(--u)); }
+.solo h2 { top: calc(30 * var(--u)); }
+.versus h2 { top: calc(30 * var(--u)); }
+.mode-panel { cursor: pointer; } .mode-panel:active { filter: brightness(.92); }
+.mode-panel h2 { left: 0; right: 0; text-align: center; }   /* the whole panel is the button */
 
 /* Bottom navigation on a light-blue water wave */
 #nav { position: absolute; z-index: 10; left: 0; right: 0; bottom: 0; height: calc(165 * var(--u) + env(safe-area-inset-bottom)); pointer-events: none; }
@@ -118,3 +119,15 @@
 /* Leaderboard */
 .chip-tab.filter { min-width: 0; padding: calc(6 * var(--u)) calc(16 * var(--u)); }
 .hint.empty { margin-top: calc(60 * var(--u)); font-size: calc(20 * var(--u)); }
+
+/* Main menu nudge: the panels take turns swelling a little, slowly, as if asking to be tapped. */
+@keyframes mode-hint {
+  0%, 100% { transform: scale(var(--pk)); }
+  11% { transform: scale(calc(var(--pk) * 1.07)); }
+  22% { transform: scale(var(--pk)); }
+}
+.mode-panel { animation: mode-hint var(--menu-hint-ms) ease-in-out infinite; }
+.mode-panel.solo { animation-delay: calc(var(--menu-hint-ms) / 3); }
+.mode-panel.versus { animation-delay: calc(var(--menu-hint-ms) / 3 * 2); }
+.mode-panel:active { animation: none; }
+@media (prefers-reduced-motion: reduce) { .mode-panel { animation: none; } }

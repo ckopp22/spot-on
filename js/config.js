@@ -100,6 +100,7 @@ export const RESULTS = { countUpMs: 800 };
 
 export const ANIM = {
   buttonMs: 80,
+  menuHintMs: 7500,          // main menu: each mode panel swells in turn; this is the length of one full loop over the 3 panels
   navMs: 200,
   modalMs: 220,
   matchPulseMs: 300,

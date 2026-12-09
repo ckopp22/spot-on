@@ -37,20 +37,17 @@
         </div>
         <button class="deck-chip" id="deck-chip"><i></i><span id="deck-name">Classic</span> deck</button>
 
-        <div class="mode-panel survivor">
+        <div class="mode-panel survivor" data-mode="survivor" role="button" tabindex="0" aria-label="Play survivor">
           <h2 class="outlined">SURVIVOR</h2>
           <p class="best outlined">Best: <span id="best-survivor">0</span></p>
-          <button class="btn3d btn-play" data-mode="survivor">PLAY</button>
         </div>
-        <div class="mode-panel solo">
+        <div class="mode-panel solo" data-mode="solo" role="button" tabindex="0" aria-label="Play solo">
           <svg class="mode-icon pawn solo-pawn" viewBox="0 0 64 64"><symbol id="pawn" viewBox="0 0 64 64"><circle cx="32" cy="17" r="9"/><rect x="23" y="27" width="18" height="5" rx="2.5"/><path d="M27 32Q29 44 21 52H43Q35 44 37 32Z"/><rect x="16" y="52" width="32" height="8" rx="4"/></symbol><use href="#pawn" width="64" height="64"/></svg>
           <h2 class="outlined">SOLO</h2>
-          <button class="btn3d btn-play" data-mode="solo">PLAY</button>
         </div>
-        <div class="mode-panel versus">
+        <div class="mode-panel versus" data-mode="versus" role="button" tabindex="0" aria-label="Play versus">
           <svg class="mode-icon pawn vs-pawn" viewBox="0 0 96 64"><use href="#pawn" x="0" y="6" width="56" height="56" opacity=".75"/><use href="#pawn" x="34" y="0" width="64" height="64"/></svg>
           <h2 class="outlined">1V1</h2>
-          <button class="btn3d btn-play" data-mode="versus">PLAY</button>
         </div>
       </section>
 

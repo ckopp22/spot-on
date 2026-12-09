@@ -27,6 +27,7 @@ export function initScale() {
   root.style.setProperty('--nav-ms', `${ANIM.navMs}ms`);
   root.style.setProperty('--modal-ms', `${ANIM.modalMs}ms`);
   root.style.setProperty('--btn-ms', `${ANIM.buttonMs}ms`);
+  root.style.setProperty('--menu-hint-ms', `${ANIM.menuHintMs}ms`);
   root.style.setProperty('--pulse-ms', `${ANIM.matchPulseMs}ms`);
   root.style.setProperty('--shake-ms', `${ANIM.wrongShakeMs}ms`);
   root.style.setProperty('--swap-ms', `${ANIM.cardSwapMs}ms`);

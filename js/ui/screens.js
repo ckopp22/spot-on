@@ -40,7 +40,7 @@ export function initHome() {
   setInterval(renderFreeTag, 1000);
   $('btn-settings').addEventListener('pointerdown', (e) => { e.preventDefault(); openSettings(); });
   $('deck-chip').addEventListener('pointerdown', () => goCustomize('decks'));
-  document.querySelectorAll('.btn-play').forEach((b) =>
+  document.querySelectorAll('.mode-panel[data-mode]').forEach((b) =>
     b.addEventListener('pointerdown', () => {
       app.store.flush();
       location.href = `./game.html?mode=${b.dataset.mode}`;
