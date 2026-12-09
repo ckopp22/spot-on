@@ -34,13 +34,13 @@ export const DECK_ORDERS = [
 
 // Object placement on a card (all in units of card radius R). MDD section 5.
 export const LAYOUT = {
-  ringRadius: 0.60,
-  baseSize: 0.34,
+  ringRadius: 0.64,
+  baseSize: 0.40,
   scaleMin: 0.8,
   scaleMax: 1.2,
   jitter: 0.05,
   relaxPasses: 30,
-  edgeLimit: 0.82,        // objects stay inside this distance from the center
+  edgeLimit: 0.90,        // objects stay inside this distance from the center
   collideFactor: 0.5,     // collision radius = size * factor
   gap: 0.01,              // minimum gap between objects
 };
