@@ -36,7 +36,7 @@ export const DECK_ORDERS = [
 export const LAYOUT = {
   ringRadius: 0.64,
   baseSize: 0.40,
-  scaleMin: 0.7,
+  scaleMin: 0.82,
   scaleMax: 1.3,
   jitter: 0.05,
   relaxPasses: 30,
