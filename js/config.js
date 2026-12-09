@@ -82,6 +82,9 @@ export const VERSUS = {
   labels: { p1: 'Player 1', p2: 'Player 2' },
 };
 
+// Shop prices (MDD section 8). Object prices are baked into data/items.json by tools/build-items.mjs.
+export const PRICES = { common: 20, rare: 50, epic: 100, mystery: 40, rim: 60, bg: 80 };
+
 export const ECONOMY = {
   free: { coins: 25, intervalMs: 4 * 60 * 60 * 1000 },   // free reward every 4 hours
   versus: { perPoint: 1, finishBonus: 5, cap: 25 },
@@ -106,3 +109,36 @@ export const UI = {
   burstParticles: 14,        // coin burst on the free reward (max 40, MDD section 12)
   navButtons: ['customize', 'home', 'leaderboard', 'shop'],
 };
+
+// Cosmetic looks (MDD section 11). Purely visual. First entry of each list is the free default.
+export const LOOKS = {
+  rims: [
+    { id: 'rim-gray',  name: 'Classic',    color: '#BDBDBD', price: 0 },
+    { id: 'rim-gold',  name: 'Gold',       color: '#F2B91A', price: PRICES.rim },
+    { id: 'rim-pink',  name: 'Candy pink', color: '#FF8FC8', price: PRICES.rim },
+    { id: 'rim-green', name: 'Neon green', color: '#39F06A', price: PRICES.rim },
+    { id: 'rim-wood',  name: 'Wood',       color: '#A8743A', price: PRICES.rim },
+  ],
+  backgrounds: [
+    { id: 'bg-sky',    name: 'Sky',       top: '#14DAFF', bottom: '#4A5CFF', price: 0 },
+    { id: 'bg-sunset', name: 'Sunset',    top: '#FFB347', bottom: '#B53A8F', price: PRICES.bg },
+    { id: 'bg-night',  name: 'Night sky', top: '#27388F', bottom: '#0A0F2E', price: PRICES.bg },
+    { id: 'bg-mint',   name: 'Mint',      top: '#7DF2C8', bottom: '#2BAA9A', price: PRICES.bg },
+    { id: 'bg-lava',   name: 'Lava',      top: '#FF6A2B', bottom: '#6A0F1F', price: PRICES.bg },
+  ],
+};
+
+// How strongly a themed deck's accent colour tints the rim, background and pile (Classic is never tinted).
+export const TINT = { rim: 0.45, bg: 0.25, pile: 0.3 };
+
+// Deck match effects: glyphs thrown from the matched object (MDD sections 10 and 12).
+export const EFFECTS = {
+  particles: 14,             // per match (max 40)
+  maxParticles: 40,
+  ms: 900,
+  glyphs: { sparkles: ['✨', '⭐'], leaves: ['🍂', '🍃'], streamers: ['🎊', '🎉'], snowflakes: ['❄️'], stars: ['⭐', '✨'], paws: ['🐾'] },
+  falling: ['leaves', 'streamers', 'snowflakes'],   // these drift downward
+  confetti: { particles: 40, ms: 1200, colors: ['#ff4d6d', '#ffd23f', '#3ddc84', '#4cc9f0', '#b388ff', '#ff9f1c'] },
+};
+
+export const SHOP = { seasonalDeck: 'christmas', seasonalMonth: 11 };   // Dec badge on Christmas

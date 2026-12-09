@@ -1,25 +1,22 @@
 // Builds data/decks.json and data/items.json. Run: node tools/build-items.mjs
-// Milestone 1 ships the Classic deck (57 base + 24 unlockable) with emoji placeholders.
+// Emoji are placeholders until real art exists (MDD section 15). Prices come from js/config.js.
 import { writeFileSync } from 'node:fs';
+import { PRICES } from '../js/config.js';
 
 const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const cap = (s) => s[0].toUpperCase() + s.slice(1);
+const price = { base: 0, common: PRICES.common, rare: PRICES.rare, epic: PRICES.epic };
+const pairs = (str) => str.split('|').map((p) => { const i = p.lastIndexOf(' '); return [p.slice(0, i), p.slice(i + 1)]; });
 
-const base = [
-  ['robot','🤖'],['backpack','🎒'],['delivery van','🚚'],['skateboard','🛹'],['traffic cone','🚧'],
-  ['sneaker','👟'],['TV remote','📟'],['lipstick','💄'],['speaker','🔊'],['rubber duck','🦆'],
-  ['soccer ball','⚽'],['light bulb','💡'],['armchair','🛋️'],['umbrella','☂️'],['paint bucket','🪣'],
-  ['megaphone','📣'],['pencil','✏️'],['basketball','🏀'],['cheese','🧀'],['maple leaf','🍁'],
-  ['game controller','🎮'],['wooden spoon','🥄'],['key','🔑'],['scissors','✂️'],['clock','🕒'],
-  ['camera','📷'],['headphones','🎧'],['guitar','🎸'],['balloon','🎈'],['cupcake','🧁'],
-  ['donut','🍩'],['pizza slice','🍕'],['apple','🍎'],['banana','🍌'],['hammer','🔨'],
-  ['wrench','🔧'],['flashlight','🔦'],['magnifying glass','🔍'],['bicycle','🚲'],['kite','🪁'],
-  ['teapot','🫖'],['mug','☕'],['glasses','👓'],['hat','🧢'],['sock','🧦'],
-  ['crown','👑'],['diamond','💎'],['rocket','🚀'],['anchor','⚓'],['bell','🔔'],
-  ['candle','🕯️'],['envelope','✉️'],['book','📕'],['globe','🌍'],['lock','🔒'],
-  ['trophy','🏆'],['paper airplane','🛩️'],
-];
-// [name, emoji, rarity]
-const unlock = [
+const base = {
+  classic: pairs('robot 🤖|backpack 🎒|delivery van 🚚|skateboard 🛹|traffic cone 🚧|sneaker 👟|TV remote 📟|lipstick 💄|speaker 🔊|rubber duck 🦆|soccer ball ⚽|light bulb 💡|armchair 🛋️|umbrella ☂️|paint bucket 🪣|megaphone 📣|pencil ✏️|basketball 🏀|cheese 🧀|maple leaf 🍁|game controller 🎮|wooden spoon 🥄|key 🔑|scissors ✂️|clock 🕒|camera 📷|headphones 🎧|guitar 🎸|balloon 🎈|cupcake 🧁|donut 🍩|pizza slice 🍕|apple 🍎|banana 🍌|hammer 🔨|wrench 🔧|flashlight 🔦|magnifying glass 🔍|bicycle 🚲|kite 🪁|teapot 🫖|mug ☕|glasses 👓|hat 🧢|sock 🧦|crown 👑|diamond 💎|rocket 🚀|anchor ⚓|bell 🔔|candle 🕯️|envelope ✉️|book 📕|globe 🌍|lock 🔒|trophy 🏆|paper airplane 🛩️'),
+  camping: pairs("tent ⛺|campfire 🔥|marshmallow on a stick 🍡|sleeping bag 🛌|camping lantern 🏮|compass 🧭|hiking boot 🥾|canoe 🛶|paddle 🥏|fishing rod 🎣|fish 🐟|pine tree 🌲|mountain ⛰️|pocket knife 🔪|binoculars 🔭|thermos 🍶|camp stove 🍳|hatchet 🪓|rope 🪢|trail map 🗺️|bear 🐻|raccoon 🦝|owl 🦉|firewood 🪵|s'mores 🍫|canteen 🧴|hammock 🏝️|camper van 🚐|walking stick 🦯|log cabin 🛖|mosquito 🦟"),
+  sports: pairs('football 🏈|baseball ⚾|baseball bat 🏏|baseball glove 🧤|basketball hoop 🥅|tennis racket 🏸|tennis ball 🎾|golf club 🏌️|golf ball ⛳|hockey stick 🏒|hockey puck 🥏|boxing glove 🥊|bowling ball 🎳|running shoe 👟|whistle 📯|gold medal 🏅|stopwatch ⏱️|jersey 👕|helmet ⛑️|volleyball 🏐|surfboard 🏄|skis 🎿|ice skate ⛸️|dumbbell 🏋️|archery target 🎯|ping pong paddle 🏓|shuttlecock 🪶|swim goggles 🥽|cleat 🥾|soccer ball ⚽|basketball 🏀'),
+  christmas: pairs('Christmas tree 🎄|star ⭐|ornament 🔮|candy cane 🍬|stocking 🧦|present 🎁|wreath 💐|Santa hat 🎅|snowman ⛄|reindeer 🦌|sleigh 🛷|gingerbread man 🍪|gingerbread house 🏠|bell 🔔|candle 🕯️|holly 🌿|mistletoe 🍃|snowflake ❄️|mittens 🧤|scarf 🧣|hot cocoa ☕|fireplace 🔥|elf hat 🧝|nutcracker 💂|angel 👼|manger 🐑|string lights 💡|milk and cookies 🥛|polar bear 🐻‍❄️|poinsettia 🌺|toy train 🚂'),
+  space: pairs('astronaut 🧑‍🚀|astronaut helmet ⛑️|rocket 🚀|Saturn 🪐|Earth 🌍|Moon 🌙|Sun ☀️|comet ☄️|UFO 🛸|alien 👽|satellite 🛰️|space shuttle 🛩️|Mars rover 🚙|telescope 🔭|space station 🏢|meteor 🌠|galaxy 🌌|Mars 🔴|Jupiter 🟠|Neptune 🔵|shooting star 💫|ray gun 🔫|flag on the Moon 🚩|launch tower 🗼|space food tube 🧃|constellation ✨|asteroid 🪨|nebula 🌫️|space dog 🐕|jetpack 🎒|black hole ⚫'),
+  animals: pairs('lion 🦁|elephant 🐘|giraffe 🦒|zebra 🦓|monkey 🐒|panda 🐼|koala 🐨|kangaroo 🦘|fox 🦊|wolf 🐺|rabbit 🐰|frog 🐸|turtle 🐢|parrot 🦜|flamingo 🦩|dolphin 🐬|whale 🐳|octopus 🐙|shark 🦈|crab 🦀|butterfly 🦋|bee 🐝|ladybug 🐞|snail 🐌|snake 🐍|hedgehog 🦔|pig 🐷|cow 🐮|sloth 🦥|tiger 🐯|penguin 🐧'),
+};
+const classicUnlock = [
   ['ice cream cone','🍦','common'],['popcorn','🍿','common'],['cookie','🍪','common'],['lollipop','🍭','common'],
   ['sunglasses','🕶️','common'],['wristwatch','⌚','common'],['paintbrush','🖌️','common'],['microphone','🎤','common'],
   ['drum','🥁','common'],['trumpet','🎺','common'],['yo-yo','🪀','common'],['rubber boot','🥾','common'],
@@ -27,18 +24,9 @@ const unlock = [
   ['compass','🧭','rare'],['hourglass','⏳','rare'],['treasure chest','🧰','epic'],['top hat','🎩','epic'],
   ['magic wand','🪄','epic'],['piggy bank','🐷','epic'],['toaster','🍞','rare'],['roller skate','🛼','rare'],
 ];
-const price = { base: 0, common: 20, rare: 50, epic: 100 };
-
-if (base.length !== 57 || unlock.length !== 24) throw new Error('Classic must be 57 + 24');
-
-const item = (deck, name, emoji, rarity) => ({
-  id: `${deck}-${slug(name)}`, name: name[0].toUpperCase() + name.slice(1), deck, rarity,
-  price: price[rarity], file: `assets/items/${deck}/${deck}-${slug(name)}.webp`, emoji,
-});
-const items = [
-  ...base.map(([n, e]) => item('classic', n, e, 'base')),
-  ...unlock.map(([n, e, r]) => item('classic', n, e, r)),
-];
+// Themed decks: 26 bonus placeholders each (real names come in a later art pass): 14 common, 8 rare, 4 epic.
+const bonusEmoji = ['🔶','🔷','🟥','🟩','🟦','🟨','🟪','🟫','⬛','🔺','🔻','💠','🔘','🔳','⚜️','♠️','♥️','♦️','♣️','🃏','🀄','🎴','🔱','☯️','☮️','♾️'];
+const bonusRarity = (i) => (i < 14 ? 'common' : i < 22 ? 'rare' : 'epic');
 
 const decks = [
   { id: 'classic',   name: 'Classic',   price: 0,   accent: '#1F63F0', effect: 'sparkles',   baseCount: 57 },
@@ -48,6 +36,26 @@ const decks = [
   { id: 'space',     name: 'Space',     price: 400, accent: '#5B3FD6', effect: 'stars',      baseCount: 31 },
   { id: 'animals',   name: 'Animals',   price: 400, accent: '#FFB22C', effect: 'paws',       baseCount: 31 },
 ];
+
+const item = (deck, id, name, emoji, rarity) => ({
+  id: `${deck}-${id}`, name, deck, rarity, price: price[rarity],
+  file: `assets/items/${deck}/${deck}-${id}.webp`, emoji,
+});
+
+const items = [];
+for (const d of decks) {
+  if (base[d.id].length !== d.baseCount) throw new Error(`${d.id} base count ${base[d.id].length}`);
+  base[d.id].forEach(([n, e]) => items.push(item(d.id, slug(n), cap(n), e, 'base')));
+  if (d.id === 'classic') classicUnlock.forEach(([n, e, r]) => items.push(item('classic', slug(n), cap(n), e, r)));
+  else bonusEmoji.forEach((e, i) => items.push(item(d.id, `bonus-${String(i + 1).padStart(2, '0')}`, `${d.name} bonus ${String(i + 1).padStart(2, '0')}`, e, bonusRarity(i))));
+}
+
+// Sanity: every object inside a deck needs its own emoji and id so two cards never look alike.
+for (const d of decks) {
+  const mine = items.filter((i) => i.deck === d.id);
+  if (new Set(mine.map((i) => i.emoji)).size !== mine.length) throw new Error(`${d.id}: duplicate emoji`);
+  if (new Set(mine.map((i) => i.id)).size !== mine.length) throw new Error(`${d.id}: duplicate id`);
+}
 
 writeFileSync('data/items.json', JSON.stringify(items, null, 1));
 writeFileSync('data/decks.json', JSON.stringify(decks, null, 1));

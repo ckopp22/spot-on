@@ -3,6 +3,8 @@ import { app } from '../state.js';
 import { showTab, onTab } from './nav.js';
 import { openSettings, openFreeReward } from './modals.js';
 import { freeStatus, formatCountdown } from '../economy.js';
+import { goShop, initShop } from './shop-ui.js';
+import { goCustomize, initCustomize } from './customize-ui.js';
 
 let toastTimer;
 export function toast(msg) {
@@ -35,8 +37,8 @@ export function initHome() {
   onTab((tab) => { $('btn-settings').hidden = tab !== 'home'; });
   setInterval(renderFreeTag, 1000);
   $('btn-settings').addEventListener('pointerdown', (e) => { e.preventDefault(); openSettings(); });
-  $('btn-plus').addEventListener('pointerdown', (e) => { e.preventDefault(); showTab('shop'); });
-  $('deck-chip').addEventListener('pointerdown', () => showTab('customize'));
+  $('btn-plus').addEventListener('pointerdown', (e) => { e.preventDefault(); goShop('coins'); });
+  $('deck-chip').addEventListener('pointerdown', () => goCustomize('decks'));
   $('btn-solo-board').addEventListener('pointerdown', () => showTab('leaderboard'));
   document.querySelectorAll('.btn-play').forEach((b) =>
     b.addEventListener('pointerdown', () => {
@@ -45,4 +47,6 @@ export function initHome() {
     }));
   app.store.subscribe(renderHome);
   renderHome();
+  initShop();
+  initCustomize();
 }

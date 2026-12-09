@@ -8,10 +8,13 @@ import { applySurvivorResult } from '../economy.js';
 import { confirmModal } from '../ui/modals.js';
 import { showResults, fmtSec } from './results.js';
 import * as hud from './hud.js';
+import { matchEffect } from './effects.js';
+import { applyLook, resolveLook } from '../looks.js';
 import { GAME, SURVIVOR } from '../config.js';
 
 initScale();
 await initState();
+{ const sv = app.store.get(); applyLook(document.getElementById('app'), resolveLook(sv, app.decks.find((d) => d.id === sv.activeDeck))); }
 
 const $ = (id) => document.getElementById(id);
 const now = () => performance.now();
@@ -51,6 +54,7 @@ function onTap(id, node, view) {
   const res = game.tap(id, now());
   if (res === 'match') {
     top.pulse(id); bottom.pulse(id);
+    matchEffect(node);
     hud.setScore(game.state().cleared);
     advanceAfter(GAME.swapDelayMs);
   } else if (res === 'miss' || res === 'over') {

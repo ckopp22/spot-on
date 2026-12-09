@@ -8,10 +8,13 @@ import { applyVersusResult } from '../economy.js';
 import { confirmModal } from '../ui/modals.js';
 import { fmtSec } from './results.js';
 import * as hud from './hud.js';
+import { matchEffect } from './effects.js';
+import { applyLook, resolveLook } from '../looks.js';
 import { GAME, VERSUS, RESULTS } from '../config.js';
 
 initScale();
 await initState();
+{ const sv = app.store.get(); applyLook(document.getElementById('app'), resolveLook(sv, app.decks.find((d) => d.id === sv.activeDeck))); }
 
 const $ = (id) => document.getElementById(id);
 const now = () => performance.now();
@@ -43,6 +46,7 @@ function onTap(player, id, node, view) {
   const res = game.tap(player, id, now());
   if (res === 'match') {
     top.pulse(id); bottom.pulse(id);
+    matchEffect(node);
     setScores(game.state().scores);
     hud.setPile(game.state().pile);
     advanceAfter(GAME.swapDelayMs);

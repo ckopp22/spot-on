@@ -7,7 +7,7 @@ import { toast } from './screens.js';
 const stack = [];
 const root = () => document.getElementById('modal-root');
 
-function el(tag, cls, text) {
+export function el(tag, cls, text) {
   const e = document.createElement(tag);
   if (cls) e.className = cls;
   if (text != null) e.textContent = text;
@@ -33,7 +33,9 @@ export function openModal(title, build, onClose) {
   backdrop.addEventListener('pointerdown', (e) => { if (e.target === backdrop) closeModal(); });
 }
 
-export function closeModal() { if (stack.length) history.back(); }
+// Closes the top modal. `after` runs once it is gone (safe place to open the next modal).
+let afterClose = null;
+export function closeModal(after) { if (!stack.length) return after?.(); afterClose = after ?? null; history.back(); }
 
 addEventListener('popstate', () => {          // Back button closes the top modal
   const b = stack.pop();
@@ -41,6 +43,8 @@ addEventListener('popstate', () => {          // Back button closes the top moda
   b.classList.remove('open');
   b._onClose?.();
   setTimeout(() => { b.remove(); if (!stack.length) root().style.pointerEvents = 'none'; }, ANIM.modalMs);
+  const next = afterClose; afterClose = null;
+  next?.();
 });
 
 const segLabel = (v) => (v === 0 ? 'None' : `${v}`);
@@ -68,7 +72,7 @@ function toggle(value, onChange) {
   return t;
 }
 
-function button(label, cls, onTap) {
+export function button(label, cls, onTap) {
   const b = el('button', `btn3d ${cls}`, label);
   b.addEventListener('pointerdown', (e) => { e.preventDefault(); onTap(); });
   return b;
