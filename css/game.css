@@ -30,7 +30,7 @@
 .obj.wrong .obj-art { animation: shake var(--shake-ms, 350ms) linear; filter: drop-shadow(0 0 calc(6 * var(--u)) #f33) sepia(1) saturate(6) hue-rotate(-50deg); }
 @keyframes shake { 0%, 100% { transform: translateX(0); } 20% { transform: translateX(calc(-6 * var(--u))); } 40% { transform: translateX(calc(6 * var(--u))); } 60% { transform: translateX(calc(-6 * var(--u))); } 80% { transform: translateX(calc(6 * var(--u))); } }
 
-.score-tab { position: absolute; left: 0; top: calc(45% + var(--st) * .75 * var(--u)); width: 17%; height: 15%; border-radius: 0 calc(22 * var(--u)) calc(22 * var(--u)) 0; background: linear-gradient(#4a8bff, #3a63ee); display: grid; place-items: center; font-size: calc(34 * var(--u)); z-index: 3; }
+.score-tab { position: absolute; left: 0; top: calc(20.5% + (var(--st) * .75 + 178.5) * var(--u));   /* centered on the gap between the two cards */ width: 17%; height: 15%; border-radius: 0 calc(22 * var(--u)) calc(22 * var(--u)) 0; background: linear-gradient(#4a8bff, #3a63ee); display: grid; place-items: center; font-size: calc(34 * var(--u)); z-index: 3; }
 .test-note { position: absolute; z-index: 6; left: 0; right: 0; bottom: calc(14 * var(--u) + env(safe-area-inset-bottom)); text-align: center; font-size: calc(17 * var(--u)); line-height: 1.2; text-shadow: 0 calc(2 * var(--u)) 0 #0a2f8f; pointer-events: none; }
 
 /* HUD: pile, countdown, locked state, results */
@@ -69,7 +69,7 @@
 .res-badge { text-align: center; font-size: calc(26 * var(--u)); color: #ffd34a; margin: calc(-6 * var(--u)) 0 calc(10 * var(--u)); -webkit-text-stroke: calc(5 * var(--u)) #8a4f0c; }
 
 /* 1v1: two scores with sideways labels, sideways pile, split results */
-.score-tab.vs { height: 17%; display: flex; flex-direction: column; justify-content: center; padding: 0; font-size: calc(30 * var(--u)); }
+.score-tab.vs { height: 17%; top: calc(19.5% + (var(--st) * .75 + 178.5) * var(--u)); display: flex; flex-direction: column; justify-content: center; padding: 0; font-size: calc(30 * var(--u)); }
 .vs-row { flex: 1; display: flex; align-items: center; justify-content: center; gap: calc(4 * var(--u)); }
 .vs-row b { font-weight: normal; min-width: calc(24 * var(--u)); text-align: center; }
 .crown { width: calc(30 * var(--u)); text-align: center; font-style: normal; font-size: calc(26 * var(--u)); line-height: 1; transform: rotate(-90deg) scale(.4); opacity: 0; transition: opacity .2s, transform .2s; pointer-events: none; }
