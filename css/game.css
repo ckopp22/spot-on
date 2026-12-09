@@ -52,7 +52,7 @@
 @media (prefers-reduced-motion: reduce) { .card.swap-in, .countdown.pop { animation: none; } .countdown.pop { opacity: 1; } }
 
 /* Survivor ring: white arc along the bottom card's rim that shrinks as time runs out */
-.ring { display: none; position: absolute; z-index: 2; left: 50%; top: 51%; width: var(--d); height: var(--d); margin-left: calc(var(--d) / -2); transform: rotate(-90deg); pointer-events: none; }
+.ring { display: none; position: absolute; z-index: 2; left: 50%; top: 51%; width: var(--d); height: var(--d); margin-left: calc(var(--d) / -2); transform: scaleX(-1) rotate(-90deg); pointer-events: none; }
 .ring.on { display: block; }
 .ring circle { fill: none; stroke: #fff; stroke-width: 2.4; stroke-linecap: round; filter: drop-shadow(0 0 1px #0006); }
 .ring.low circle { stroke: #ff5a6a; }

@@ -64,6 +64,7 @@ export function createSoloGame({ dealer, cards, timeLimitMs, missLockMs, missPen
     pause(now) { if (holdStart === null && endAt === null) { hold(now); pausedByUser = true; } },
     resume(now) { if (pausedByUser) { release(now); pausedByUser = false; } },
 
+    timeLimitMs,
     cardRemainingMs: (now) => (timeLimitMs ? Math.max(0, timeLimitMs - cardElapsed(now)) : null),
     totalMs,
     isLocked: (now) => now < lockedUntil,

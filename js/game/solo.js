@@ -76,6 +76,7 @@ function frame() {
   }
   const rem = game.cardRemainingMs(t);
   hud.lowTimeTick(rem, SOLO.lowTimeMs);
+  hud.setRing(rem === null ? 1 : rem / (game.timeLimitMs), rem);
   if (rem === null) hud.setChip(hud.formatClock(game.totalMs(t)));
   else hud.setChip(hud.formatClock(Math.ceil(rem / 1000) * 1000), rem <= SOLO.lowTimeMs);
   requestAnimationFrame(frame);

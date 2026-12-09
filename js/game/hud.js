@@ -38,6 +38,14 @@ export function runCountdown() {
   });
 }
 
+// Ring timer along the bottom card's rim. f = fraction left (0..1); lowMs = ms left that turns it red.
+export function setRing(f, remMs, lowMs = SOLO.lowTimeMs) {
+  const r = $('ring');
+  r.classList.add('on');
+  r.querySelector('circle').setAttribute('stroke-dasharray', `${f} 2`);
+  r.classList.toggle('low', remMs !== null && remMs <= lowMs);
+}
+
 // Ticking sound each second during the last `lowMs` of a timer (MDD section 12).
 let lastTick = null;
 export function lowTimeTick(remMs, lowMs) {

@@ -18,11 +18,12 @@ const make = (lives = 1) => {
 };
 const wrong = (d) => d.state().top.ids.find((id) => id !== d.state().answer);
 
-test('ring ramp: 5.0 s, -0.1 s per card, floor 1.5 s', () => {
-  assert.equal(ringMsFor(0), 5000);
-  assert.equal(ringMsFor(10), 4000);
-  assert.equal(ringMsFor(35), 1500);
-  assert.equal(ringMsFor(500), 1500);
+test('ring ramp: 25 s, -5 s every 5 cards, floor 5 s', () => {
+  assert.equal(ringMsFor(0), 25000);
+  assert.equal(ringMsFor(4), 25000);
+  assert.equal(ringMsFor(5), 20000);
+  assert.equal(ringMsFor(10), 15000);
+  assert.equal(ringMsFor(500), 5000);
 });
 
 test('clearing cards shortens the ring', () => {
@@ -49,19 +50,18 @@ test('a wrong tap ends the run', () => {
 
 test('ring running out ends the run, and not a moment before', () => {
   const { game } = make();
-  assert.equal(game.tick(4999), null);
-  assert.ok(game.ringFraction(2500) > 0.49 && game.ringFraction(2500) < 0.51);
-  assert.equal(game.tick(5000), 'over');
+  assert.equal(game.tick(24999), null);
+  assert.ok(game.ringFraction(12500) > 0.49 && game.ringFraction(12500) < 0.51);
+  assert.equal(game.tick(25000), 'over');
   assert.equal(game.state().reason, 'time');
-  assert.equal(game.ringFraction(6000), 0);
+  assert.equal(game.ringFraction(26000), 0);
 });
 
 test('the shrunken ring applies to the next card, animation time not counted', () => {
   const { dealer, game } = make();
-  game.tap(dealer.state().answer, 1000);
-  game.next(1400);                                   // 400 ms animation
-  assert.equal(game.tick(1400 + 4899), null);        // ring is now 4.9 s
-  assert.equal(game.tick(1400 + 4900), 'over');
+  for (let i = 0; i < 5; i++) { game.tap(dealer.state().answer, 1000); game.next(1400); }   // 5 cleared, 400 ms animation each
+  assert.equal(game.tick(1400 + 19999), null);       // ring is now 20 s
+  assert.equal(game.tick(1400 + 20000), 'over');
 });
 
 test('with extra lives a mistake locks input instead of ending', () => {
@@ -70,18 +70,18 @@ test('with extra lives a mistake locks input instead of ending', () => {
   assert.equal(game.tap(dealer.state().answer, 500), 'locked');
   assert.equal(game.tap(dealer.state().answer, 1200), 'match');
   game.next(1300);
-  assert.equal(game.tick(1300 + 4899), null);
-  assert.equal(game.tick(1300 + 4900), 'skip');      // ring (4.9 s) spends a life, card skipped
+  assert.equal(game.tick(1300 + 24999), null);
+  assert.equal(game.tick(1300 + 25000), 'skip');     // ring (25 s) spends a life, card skipped
   assert.equal(game.state().cleared, 1);
-  game.next(7000);
-  assert.equal(game.tap(wrong(dealer), 7100), 'over');
+  game.next(27000);
+  assert.equal(game.tap(wrong(dealer), 27100), 'over');
 });
 
 test('pause stops the ring', () => {
   const { game } = make();
   game.pause(1000); game.resume(61000);
   assert.equal(game.tick(61000), null);
-  assert.ok(Math.abs(game.ringFraction(61000) - 0.8) < 1e-9);
+  assert.ok(Math.abs(game.ringFraction(61000) - 0.96) < 1e-9);
 });
 
 test('rewards: 1 per card, +5 every 10th, failed run still pays; best updates', () => {

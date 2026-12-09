@@ -66,9 +66,10 @@ export const SOLO = {
 
 // Survivor mode (MDD section 6).
 export const SURVIVOR = {
-  startMs: 5000,             // ring length at the first card
-  stepMs: 100,               // ring shortens by this per cleared card
-  floorMs: 1500,
+  startMs: 25000,            // ring length at the first card
+  stepMs: 5000,              // ring shortens by this every `stepEvery` cleared cards
+  stepEvery: 5,
+  floorMs: 5000,
   lives: 1,                  // SURVIVOR_LIVES: wrong taps / empty rings allowed before the run ends
   endDelayMs: 900,           // pause on the mistake before Results
   sadDelayMs: 250,           // sad tones start this long after the wrong-tap buzz

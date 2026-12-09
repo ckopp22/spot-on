@@ -70,6 +70,7 @@ export function createVersusGame({ dealer, cards, timeLimitMs, lockMs }) {
     pause(now) { if (holdStart === null && endAt === null) { hold(now); pausedByUser = true; } },
     resume(now) { if (pausedByUser) { release(now); pausedByUser = false; } },
 
+    timeLimitMs,
     cardRemainingMs: (now) => (timeLimitMs ? Math.max(0, timeLimitMs - cardElapsed(now)) : null),
     totalMs: (now) => eff(now) - startAt - paused,
     isLocked: (player, now) => now < lockedUntil[player],

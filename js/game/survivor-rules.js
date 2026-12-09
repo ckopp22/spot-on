@@ -8,7 +8,7 @@
 import { SURVIVOR } from '../config.js';
 
 export const ringMsFor = (cleared, cfg = SURVIVOR) =>
-  Math.max(cfg.floorMs, cfg.startMs - cfg.stepMs * cleared);
+  Math.max(cfg.floorMs, cfg.startMs - cfg.stepMs * Math.floor(cleared / cfg.stepEvery));
 
 export function createSurvivorGame({ dealer, missLockMs, cfg = SURVIVOR }) {
   let started = false, startAt = 0, endAt = null;

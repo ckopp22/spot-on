@@ -85,6 +85,7 @@ function frame() {
   if (game.tick(t) === 'timeout') { lockCards(true); advanceAfter(VERSUS.timeoutPauseMs); }
   const rem = game.cardRemainingMs(t);
   hud.lowTimeTick(rem, 3000);
+  hud.setRing(rem === null ? 1 : rem / game.timeLimitMs, rem, 3000);
   if (rem === null) hud.setChip(hud.formatClock(game.totalMs(t)));
   else hud.setChip(hud.formatClock(Math.ceil(rem / 1000) * 1000), rem <= 3000);
   requestAnimationFrame(frame);
