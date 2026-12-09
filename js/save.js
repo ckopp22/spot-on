@@ -23,11 +23,11 @@ export function defaultSave(startItemIds) {
 // One function per old version: MIGRATIONS[v] upgrades a version-v save to v+1.
 const MIGRATIONS = {};
 
-export function migrate(save) {
-  while (save.version < SAVE.version) {
-    const step = MIGRATIONS[save.version];
+export function migrate(save, migrations = MIGRATIONS, target = SAVE.version) {
+  while (save.version < target) {
+    const step = migrations[save.version];
     if (!step) throw new Error(`No migration from version ${save.version}`);
-    save = step(save);
+    save = { ...step(save), version: save.version + 1 };
   }
   return save;
 }

@@ -83,6 +83,7 @@ export const VERSUS = {
 };
 
 export const ECONOMY = {
+  free: { coins: 25, intervalMs: 4 * 60 * 60 * 1000 },   // free reward every 4 hours
   versus: { perPoint: 1, finishBonus: 5, cap: 25 },
   survivor: { perCard: 1, bonusEvery: 10, bonus: 5 },
   solo: { perMatch: 1, perfectBonus: 5, fastAvgMs: 3000, fastBonus: 3 },
@@ -102,5 +103,6 @@ export const ANIM = {
 export const UI = {
   freeTag: 'Free',
   toastMs: 2500,
+  burstParticles: 14,        // coin burst on the free reward (max 40, MDD section 12)
   navButtons: ['customize', 'home', 'leaderboard', 'shop'],
 };

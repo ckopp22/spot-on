@@ -1,4 +1,5 @@
-import { ANIM, PROFILE, SETTINGS_OPTIONS } from '../config.js';
+import { ANIM, ECONOMY, PROFILE, SETTINGS_OPTIONS, UI } from '../config.js';
+import { claimFree, freeStatus, formatCountdown } from '../economy.js';
 import { app } from '../state.js';
 import { toast } from './screens.js';
 
@@ -169,4 +170,38 @@ export function confirmModal({ title, text, cancelLabel, confirmLabel, onConfirm
       button(confirmLabel, 'btn-cyan btn-red', () => { confirmed = true; onConfirm(); }));
     m.append(row);
   }, () => { if (!confirmed) onCancel?.(); });
+}
+
+// Free reward: claim 25 coins every 4 hours, with a countdown while waiting.
+export function openFreeReward() {
+  let timer;
+  openModal('Free Coins', (m) => {
+    const art = el('div', 'reward-art');
+    art.innerHTML = '<span class="coin"></span>' + Array.from({ length: UI.burstParticles }, (_, i) => {
+      const a = (i / UI.burstParticles) * Math.PI * 2, r = 70 + (i % 3) * 18;
+      return `<i class="spark" style="--dx:calc(${Math.cos(a) * r} * var(--u));--dy:calc(${Math.sin(a) * r} * var(--u))"></i>`;
+    }).join('');
+    const body = el('div');
+    m.append(art, body);
+
+    const render = () => {
+      const st = freeStatus(app.store.get(), Date.now());
+      body.replaceChildren();
+      if (st.available) {
+        body.append(el('p', 'reward-line outlined', `+${ECONOMY.free.coins} coins ready!`));
+        const b = el('button', 'btn3d reward-btn', 'CLAIM');
+        b.addEventListener('pointerdown', (e) => {
+          e.preventDefault();
+          app.store.update((d) => { claimFree(d, Date.now()); });
+          art.classList.remove('burst'); void art.offsetWidth; art.classList.add('burst');
+          render();
+        });
+        body.append(b);
+      } else {
+        body.append(el('p', 'reward-line outlined', 'Next reward in'), el('p', 'reward-wait outlined', formatCountdown(st.remainingMs)));
+      }
+    };
+    render();
+    timer = setInterval(render, 1000);
+  }, () => clearInterval(timer));
 }

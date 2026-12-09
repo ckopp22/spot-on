@@ -98,3 +98,16 @@
 
 #toast { position: absolute; z-index: 60; left: 50%; bottom: calc(130 * var(--u)); transform: translate(-50%, calc(10 * var(--u))); max-width: 80%; text-align: center; background: #0a2f8f; border: calc(3 * var(--u)) solid #5aa0ff; border-radius: calc(12 * var(--u)); padding: calc(8 * var(--u)) calc(14 * var(--u)); font-size: calc(16 * var(--u)); opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; }
 #toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+.free-tag { cursor: pointer; }
+.free-tag.wait { background: linear-gradient(#7d8fc0, #55679c); -webkit-text-stroke-color: #2a3763; font-size: calc(12 * var(--u)); }
+.reward-art { position: relative; height: calc(150 * var(--u)); display: grid; place-items: center; }
+.reward-art .coin { width: calc(96 * var(--u)); height: calc(96 * var(--u)); border-width: calc(7 * var(--u)); animation: coin-bounce .6s cubic-bezier(.3, 1.6, .5, 1); }
+.reward-art .spark { position: absolute; left: 50%; top: 50%; width: calc(14 * var(--u)); height: calc(14 * var(--u)); margin: calc(-7 * var(--u)); border-radius: 50%; background: #ffd34a; opacity: 0; transform: translate(0, 0); }
+.reward-art.burst .spark { animation: spark-fly 1s ease-out forwards; }
+@keyframes coin-bounce { from { transform: scale(.3); } to { transform: scale(1); } }
+@keyframes spark-fly { 0% { opacity: 1; transform: translate(0, 0) scale(1); } 100% { opacity: 0; transform: translate(var(--dx), var(--dy)) scale(.4); } }
+.reward-line { text-align: center; font-size: calc(24 * var(--u)); margin: calc(4 * var(--u)) 0 calc(10 * var(--u)); }
+.reward-btn { display: block; width: 100%; height: calc(50 * var(--u)); font-size: calc(26 * var(--u)); --top: #7cf064; --bot: #3fcb3a; --lip: #25891f; color: #fff; -webkit-text-stroke: calc(4 * var(--u)) #14661c; paint-order: stroke fill; }
+.reward-wait { text-align: center; font-size: calc(30 * var(--u)); padding: calc(8 * var(--u)) 0; }
+.free-tag { position: relative; } .free-tag::before { content: ""; position: absolute; inset: calc(-12 * var(--u)) calc(-8 * var(--u)); }

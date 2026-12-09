@@ -54,3 +54,45 @@ export function applySoloResult(save, result) {
   save.stats.totalCoinsEarned += coins;
   return coins;
 }
+
+// ---- Wallet rules (MDD section 8) ----
+
+// Free reward: available when never claimed, or at least intervalMs after the last claim.
+// If the clock moved backwards (last claim in the future) it stays unavailable.
+export function freeStatus(save, now) {
+  const last = save.lastFreeClaim;
+  const available = last === 0 || (now >= last && now - last >= ECONOMY.free.intervalMs);
+  return { available, remainingMs: available ? 0 : last + ECONOMY.free.intervalMs - now };
+}
+
+// Returns the coins granted (0 if not yet available).
+export function claimFree(save, now) {
+  if (!freeStatus(save, now).available) return 0;
+  const c = ECONOMY.free.coins;
+  save.coins += c;
+  save.stats.totalCoinsEarned += c;
+  save.lastFreeClaim = now;
+  return c;
+}
+
+// Takes coins out of the wallet. Never goes below zero; returns false and changes nothing if short.
+export function spend(save, price) {
+  if (!Number.isInteger(price) || price < 0 || save.coins < price) return false;
+  save.coins -= price;
+  return true;
+}
+
+// Atomic purchase: checks the price first, then applies the unlock and deducts together.
+// Run it inside store.update() so both changes land in one save.
+export function purchase(save, price, applyUnlock) {
+  if (!Number.isInteger(price) || price < 0 || save.coins < price) return false;
+  applyUnlock(save);
+  save.coins -= price;
+  return true;
+}
+
+export const formatCountdown = (ms) => {
+  const s = Math.ceil(ms / 1000);
+  const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), sec = s % 60;
+  return `${h}:${String(m).padStart(2, '0')}:${String(sec).padStart(2, '0')}`;
+};

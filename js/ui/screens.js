@@ -1,7 +1,8 @@
 import { UI } from '../config.js';
 import { app } from '../state.js';
-import { showTab } from './nav.js';
-import { openSettings } from './modals.js';
+import { showTab, onTab } from './nav.js';
+import { openSettings, openFreeReward } from './modals.js';
+import { freeStatus, formatCountdown } from '../economy.js';
 
 let toastTimer;
 export function toast(msg) {
@@ -18,11 +19,21 @@ export function renderHome() {
   const d = app.store.get();
   $('coin-count').textContent = d.coins;
   $('deck-name').textContent = app.decks.find((x) => x.id === d.activeDeck)?.name ?? 'Classic';
+  renderFreeTag();
   $('best-survivor').textContent = d.bests.survivor?.[d.activeDeck] ?? 0;
 }
 
+// Free tag: "Free" when claimable, otherwise the countdown.
+function renderFreeTag() {
+  const st = freeStatus(app.store.get(), Date.now());
+  $('free-tag').textContent = st.available ? UI.freeTag : formatCountdown(st.remainingMs);
+  $('free-tag').classList.toggle('wait', !st.available);
+}
+
 export function initHome() {
-  $('free-tag').textContent = UI.freeTag;
+  $('free-tag').addEventListener('pointerdown', (e) => { e.preventDefault(); openFreeReward(); });
+  onTab((tab) => { $('btn-settings').hidden = tab !== 'home'; });
+  setInterval(renderFreeTag, 1000);
   $('btn-settings').addEventListener('pointerdown', (e) => { e.preventDefault(); openSettings(); });
   $('btn-plus').addEventListener('pointerdown', (e) => { e.preventDefault(); showTab('shop'); });
   $('deck-chip').addEventListener('pointerdown', () => showTab('customize'));
