@@ -103,7 +103,8 @@ export const ANIM = {
   navMs: 200,
   modalMs: 220,
   matchPulseMs: 300,
-  flyToPileMs: 450,          // matched card flies to the pile
+  flyToPileMs: 450,          // 1v1: the winner's old card flies to the scoreboard
+  moveUpMs: 400,             // Solo/Survivor: bottom card slides up to the top
   wrongShakeMs: 350,
   cardSwapMs: 250,
   coinFlyMs: 600,

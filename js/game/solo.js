@@ -1,6 +1,6 @@
 import { initScale } from '../ui/scale.js';
 import { initState, app, poolFor } from '../state.js';
-import { createCardView, preloadArt } from './card-view.js';
+import { advanceCards, createCardView, preloadArt } from './card-view.js';
 import { createDealer } from '../engine/dealer.js';
 import { createRng } from '../engine/rng.js';
 import { createSoloGame } from './solo-rules.js';
@@ -31,10 +31,9 @@ const bottom = createCardView($('card-bottom'), cardOpts);
 
 function show(swap) {
   const { top: t, bottom: b } = dealer.state();
-  if (swap) { top.flyToPile(t.ids); bottom.flyToPile(b.ids); }
+  if (swap) { advanceCards(top, bottom, t, b); play('swap'); return; }
   top.render(t.ids, t.seed);
   bottom.render(b.ids, b.seed);
-  if (swap) { top.swapIn(); bottom.swapIn(); play('swap'); }
 }
 
 function onTap(id, node, view) {

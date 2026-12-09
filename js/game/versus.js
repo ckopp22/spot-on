@@ -47,10 +47,13 @@ const lockCards = (on) => Object.values(cardEl).forEach((c) => c.classList.toggl
 
 function show(swap) {
   const { top: t, bottom: b } = dealer.state();
-  if (swap) { top.flyToPile(t.ids); bottom.flyToPile(b.ids); }
+  const [topNew, botNew] = swap ? [top.changed(t.ids), bottom.changed(b.ids)] : [false, false];
+  if (swap) { top.flyTo($('score'), t.ids); bottom.flyTo($('score'), b.ids); }
   top.render(t.ids, t.seed);
   bottom.render(b.ids, b.seed);
-  if (swap) { top.swapIn(); bottom.swapIn(); play('swap'); }
+  if (topNew) top.swapIn();
+  if (botNew) bottom.swapIn();
+  if (swap) play('swap');
 }
 
 function onTap(player, id, node, view) {

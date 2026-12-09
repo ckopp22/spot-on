@@ -7,6 +7,38 @@ import { ANIM, ART } from '../config.js';
  * (percent units, so it scales with the card). Uses pointerdown for instant response.
  * Shows the object's image when `useArt` is true, otherwise its emoji placeholder.
  */
+const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// A non-interactive copy of a card, placed exactly over it.
+function ghost(el, z) {
+  const c = el.cloneNode(true);
+  c.classList.remove('swap-in', 'locked', 'hurt');
+  Object.assign(c.style, { left: `${el.offsetLeft}px`, top: `${el.offsetTop}px`, width: `${el.offsetWidth}px`, height: `${el.offsetHeight}px`, margin: '0', zIndex: z, pointerEvents: 'none' });
+  el.parentElement.append(c);
+  return c;
+}
+
+/*
+ * Solo / Survivor: the bottom card slides up to become the top card (same objects), while a new
+ * bottom card slides in. The new top is rendered at once (so taps work) but stays invisible until
+ * the moving copy lands on it.
+ */
+export function advanceCards(topView, bottomView, t, b) {
+  const [topEl, botEl] = [topView.el, bottomView.el];
+  const animate = !reduced() && bottomView.ids.length;
+  const oldTop = animate ? ghost(topEl, 1) : null;
+  const moving = animate ? ghost(botEl, 2) : null;
+  topView.render(t.ids, t.seed);
+  bottomView.render(b.ids, b.seed);
+  bottomView.swapIn();
+  if (!animate) { topView.swapIn(); return; }
+  topEl.style.opacity = '0';
+  const dy = topEl.offsetTop - botEl.offsetTop;     // layout positions: the new bottom card is mid swap-in, so its rect is offset
+  const done = () => { topEl.style.opacity = ''; oldTop.remove(); moving.remove(); };
+  moving.animate([{ transform: 'none' }, { transform: `translateY(${dy}px)` }],
+    { duration: ANIM.moveUpMs, easing: 'ease-in-out', fill: 'forwards' }).finished.then(done, done);
+}
+
 export function createCardView(el, { onTap, itemsById, useArt = ART.enabled }) {
   let placements = [];
   let ids = [];
@@ -58,17 +90,14 @@ export function createCardView(el, { onTap, itemsById, useArt = ART.enabled }) {
     reveal(id) { view.nodeFor(id)?.classList.add('reveal'); },   // grows the answer; cleared when the card re-renders
     pulse(id) { const n = view.nodeFor(id); if (n) view.flash(n, 'pulse', ANIM.matchPulseMs); },
     shake(node) { view.flash(node, 'wrong', ANIM.wrongShakeMs); },
-    // Old card flies to the pile (a clone, so the real card can re-render at once). Skipped if unchanged or reduced motion.
-    flyToPile(newIds) {
-      const pile = document.getElementById('pile');
-      if (!pile || !ids.length || newIds.join() === ids.join() || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-      const r = el.getBoundingClientRect(), t = pile.getBoundingClientRect();
-      const c = el.cloneNode(true);
-      c.classList.remove('swap-in', 'locked', 'hurt');
-      Object.assign(c.style, { left: `${el.offsetLeft}px`, top: `${el.offsetTop}px`, width: `${el.offsetWidth}px`, height: `${el.offsetHeight}px`, margin: '0', zIndex: 2, pointerEvents: 'none' });
-      el.parentElement.append(c);
+    changed: (newIds) => newIds.join() !== ids.join(),
+    // 1v1: the old card flies to `target` (a clone, so the real card can re-render at once).
+    flyTo(target, newIds) {
+      if (!target || !ids.length || !view.changed(newIds) || reduced()) return;
+      const r = el.getBoundingClientRect(), t = target.getBoundingClientRect();
+      const c = ghost(el, 2);
       const dx = t.left + t.width / 2 - (r.left + r.width / 2), dy = t.top + t.height / 2 - (r.top + r.height / 2);
-      c.animate([{ transform: 'none', opacity: 1 }, { transform: `translate(${dx}px, ${dy}px) scale(.2) rotate(12deg)`, opacity: .85 }],
+      c.animate([{ transform: 'none', opacity: 1 }, { transform: `translate(${dx}px, ${dy}px) scale(.2) rotate(-12deg)`, opacity: .85 }],
         { duration: ANIM.flyToPileMs, easing: 'cubic-bezier(.5,0,.8,.5)', fill: 'forwards' }).finished.then(() => c.remove(), () => c.remove());
     },
     swapIn() { el.classList.remove('swap-in'); void el.offsetWidth; el.classList.add('swap-in'); },
