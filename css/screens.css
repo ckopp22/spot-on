@@ -92,7 +92,7 @@
 .item-cell { position: relative; aspect-ratio: 1; border-radius: calc(12 * var(--u)); background: linear-gradient(#fff, #dcdcdc); border: calc(3 * var(--u)) solid #bdbdbd; display: grid; place-items: center; }
 .item-cell.r-rare { border-color: #3b8bff; }
 .item-cell.r-epic { border-color: #b266ff; box-shadow: 0 0 calc(10 * var(--u)) #b266ffcc; }
-.item-art { font-size: calc(36 * var(--u)); line-height: 1; }
+.item-art { font-size: calc(50 * var(--u)); line-height: 1; }
 .item-cell.locked { background: linear-gradient(#26366f, #14214f); }
 .item-cell.locked .item-art { filter: brightness(0) opacity(.55); }
 .item-cell .price { position: absolute; left: 50%; bottom: calc(-6 * var(--u)); transform: translateX(-50%); background: #0a2f8f; border: calc(2 * var(--u)) solid #5aa0ff; border-radius: 99px; padding: 0 calc(6 * var(--u)); font-size: calc(12 * var(--u)); white-space: nowrap; }

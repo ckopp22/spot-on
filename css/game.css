@@ -3,6 +3,7 @@
 .game { position: absolute; inset: 0; }
 .back-btn { position: absolute; z-index: 5; left: calc(10 * var(--u)); top: calc(10 * var(--u) + env(safe-area-inset-top)); }
 .back-btn svg { width: 60%; height: 60%; }
+.back-btn { background: radial-gradient(circle at 35% 25%, #ff8a8a, #e0262f 70%); box-shadow: 0 calc(5 * var(--u)) 0 #8f0f18, inset 0 calc(2 * var(--u)) 0 #fff6; }
 .hud-chip { position: absolute; z-index: 5; right: calc(14 * var(--u)); top: calc(16 * var(--u) + env(safe-area-inset-top)); height: calc(36 * var(--u)); padding: 0 calc(14 * var(--u)); border-radius: calc(10 * var(--u)); background: #5a82ff; border: calc(2 * var(--u)) solid #9fb8ff; font-size: calc(22 * var(--u)); display: grid; place-items: center; }
 
 .game { --d: calc(357 * var(--u)); }
