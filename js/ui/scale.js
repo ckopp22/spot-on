@@ -19,7 +19,7 @@ export function initScale() {
     const st = (parseFloat(getComputedStyle(probe).paddingTop) || 0) / u * 0.56;
     probe.remove();
     root.style.setProperty('--st', st.toFixed(2));
-    root.style.setProperty('--pk', (1 - st / 300).toFixed(3));
+    root.style.setProperty('--pk', (1 - st / 235).toFixed(3));
   };
   apply();
   addEventListener('resize', apply);
