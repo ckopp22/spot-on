@@ -156,6 +156,8 @@ export const LEADERBOARD = { maxEntries: 10 };
 
 // Art: switch to true once real .webp art exists in assets/items (MDD section 15). Until then emoji are shown.
 export const ART = { enabled: false };
+// How big object art looks on a card, per deck (1 = full slot). Silly's art is drawn a little small, the rest a little large.
+export const ART_SCALE = { default: 0.94, silly: 1.06 };
 
 // Sound effects (MDD section 12), built from oscillators. Note: f Hz, to = slide target Hz, t = start (s),
 // d = duration (s), type = wave, vol = 0..1 relative to master.

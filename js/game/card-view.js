@@ -1,7 +1,7 @@
 import { layoutCard, hitTest } from '../engine/layout.js';
 import { createRng } from '../engine/rng.js';
 import { setArt } from '../art/svg-art.js';
-import { ANIM, ART } from '../config.js';
+import { ANIM, ART, ART_SCALE } from '../config.js';
 
 /*
  * One round card: a circular div with each object as an absolutely positioned element
@@ -67,6 +67,7 @@ export function createCardView(el, { onTap, itemsById, useArt = ART.enabled }) {
         const item = itemsById.get(cardIds[i]);
         const node = document.createElement('div');
         node.className = 'obj';
+        node.style.setProperty('--art-scale', ART_SCALE[item?.deck] ?? ART_SCALE.default);
         node.style.left = `${50 + p.x * 50}%`;
         node.style.top = `${50 + p.y * 50}%`;
         node.style.setProperty('--s', p.size * 50);

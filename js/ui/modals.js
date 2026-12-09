@@ -140,6 +140,7 @@ function importSave() {
 export function confirmModal({ title, text, cancelLabel, confirmLabel, onConfirm, onCancel }) {
   let confirmed = false;
   openModal(title, (m) => {
+    m.querySelector('.modal-close')?.remove();   // Leave / Stay are the only choices here
     m.append(el('p', 'confirm-text', text));
     const row = el('div', 'btn-row');
     row.style.justifyContent = 'center';
