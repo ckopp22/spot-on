@@ -67,11 +67,9 @@
 /* 1v1: two scores with sideways labels, sideways pile, split results */
 .score-tab.vs { height: 17%; display: flex; flex-direction: column; justify-content: center; padding: 0; font-size: calc(30 * var(--u)); }
 .vs-row { flex: 1; display: flex; align-items: center; justify-content: center; gap: calc(4 * var(--u)); }
-.vs-row b { position: relative; font-weight: normal; min-width: calc(24 * var(--u)); text-align: center; }
-.vs-row b em { font-style: normal; }
-.crown { position: absolute; left: 50%; top: calc(-16 * var(--u)); transform: translateX(-50%) scale(.4); opacity: 0; font-style: normal; font-size: calc(18 * var(--u)); line-height: 1; transition: opacity .2s, transform .2s; pointer-events: none; }
-.lead .crown { opacity: 1; transform: translateX(-50%) scale(1); }
-.vs-label { writing-mode: vertical-rl; transform: rotate(180deg); font-size: calc(11 * var(--u)); -webkit-text-stroke: calc(3 * var(--u)) #0a2f8f; paint-order: stroke fill; }
+.vs-row b { font-weight: normal; min-width: calc(24 * var(--u)); text-align: center; }
+.crown { width: calc(30 * var(--u)); text-align: center; font-style: normal; font-size: calc(26 * var(--u)); line-height: 1; transform: rotate(-90deg) scale(.4); opacity: 0; transition: opacity .2s, transform .2s; pointer-events: none; }
+.lead .crown { opacity: 1; transform: rotate(-90deg) scale(1); }
 .vs-divider { height: calc(3 * var(--u)); background: #ffffff66; margin: 0 calc(10 * var(--u)) 0 calc(6 * var(--u)); border-radius: 2px; }
 .pile.sideways b { transform: rotate(-90deg); }
 .vs-results { display: flex; flex-direction: column; }
