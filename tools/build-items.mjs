@@ -81,7 +81,7 @@ const decks = [
   { id: 'space',     name: 'Space',     price: 400, accent: '#5B3FD6', effect: 'stars',      baseCount: 57 },
   { id: 'animals',   name: 'Animals',   price: 400, accent: '#FFB22C', effect: 'paws',       baseCount: 57 },
   { id: 'glossy',    name: 'Kids',      price: 400, accent: '#E8458B', effect: 'sparkles',   baseCount: 57 },
-  { id: 'original', name: 'Original', price: 400, accent: '#2FA8A0', effect: 'sparkles',   baseCount: 57 },
+  { id: 'original', name: 'Everyday', price: 400, accent: '#2FA8A0', effect: 'sparkles',   baseCount: 57 },
   { id: 'silly',    name: 'Silly',     price: 400, accent: '#8B4FE0', effect: 'sparkles',   baseCount: 57 },
 ];
 
