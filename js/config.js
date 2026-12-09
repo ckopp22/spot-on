@@ -15,7 +15,7 @@ export const START = {
   avatarItemId: 'classic-robot',
   activeDeck: 'classic',
   settings: { cardsPerRound: 15, timeLimit: 30, vibration: true, sound: true }, // timeLimit 0 = None
-  looks: { owned: ['rim-gray', 'bg-sky'], equipped: { rim: 'rim-gray', bg: 'bg-sky' } },
+  looks: { owned: ['rim-gray', 'bg-sun'], equipped: { rim: 'rim-gray', bg: 'bg-sun' } },
 };
 
 export const SETTINGS_OPTIONS = {
@@ -128,7 +128,8 @@ export const LOOKS = {
     { id: 'rim-wood',  name: 'Wood',       color: '#D2A66A', price: PRICES.rim },
   ],
   backgrounds: [
-    { id: 'bg-sky',    name: 'Sky',       top: '#14DAFF', bottom: '#4A5CFF', price: 0 },
+    { id: 'bg-sun',    name: 'Sunburst',  top: '#FFD95A', bottom: '#F59A1B', price: 0 },
+    { id: 'bg-sky',    name: 'Sky',       top: '#14DAFF', bottom: '#4A5CFF', price: PRICES.bg },
     { id: 'bg-sunset', name: 'Sunset',    top: '#FFB347', bottom: '#B53A8F', price: PRICES.bg },
     { id: 'bg-night',  name: 'Night sky', top: '#27388F', bottom: '#0A0F2E', price: PRICES.bg },
     { id: 'bg-mint',   name: 'Mint',      top: '#7DF2C8', bottom: '#2BAA9A', price: PRICES.bg },

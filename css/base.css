@@ -15,7 +15,13 @@ h1, h2, p { margin: 0; font-weight: normal; }
 #app {
   position: relative; overflow: hidden;
   width: 100vw; height: 100dvh; margin: 0 auto;
-  background: linear-gradient(#1F63F0, #0A3FBF);
+  isolation: isolate;
+}
+/* Menu screens: rays over the equipped table background, softly blurred (the game screen uses the plain gradient) */
+#app:not(.game-bg)::before {
+  content: ''; position: absolute; inset: -5%; z-index: -1; pointer-events: none; filter: blur(calc(3 * var(--u)));
+  background: radial-gradient(circle at 50% 42%, #fff6b0aa 0, #fff6b000 55%), repeating-conic-gradient(from 0deg at 50% 42%, #ffffff2e 0 7.5deg, #0000 7.5deg 15deg),
+    linear-gradient(var(--bg-top, #FFD95A), var(--bg-bottom, #F59A1B));
 }
 @media (min-width: 560px) {
   body { display: grid; place-items: center; background: radial-gradient(#0b1c46, #040b1f); }

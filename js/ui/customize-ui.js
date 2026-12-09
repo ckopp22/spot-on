@@ -31,7 +31,7 @@ function decksView(host) {
     c.addEventListener('pointerdown', () => app.store.update((s) => { setActiveDeck(s, d.id); }));
     host.append(c);
   });
-  host.append(el('p', 'hint', 'Buy more decks in the Shop. The active deck is used by every mode.'));
+  host.append(el('p', 'hint bubble', 'Buy more decks in the Shop. The active deck is used by every mode.'));
 }
 
 function collectionView(host) {
@@ -75,7 +75,7 @@ function looksView(host) {
     });
     host.append(grid);
   }
-  host.append(el('p', 'hint', 'Buy more looks in the Shop.'));
+  host.append(el('p', 'hint bubble', 'Buy more looks in the Shop.'));
 }
 
 export function render() {

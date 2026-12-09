@@ -14,7 +14,7 @@ test('manifest: PWA requirements from the MDD', () => {
   assert.equal(m.name, 'Spot On'); assert.equal(m.short_name, 'Spot On');
   assert.equal(m.display, 'standalone'); assert.equal(m.orientation, 'portrait');
   assert.equal(m.start_url, './'); assert.equal(m.scope, './');
-  assert.equal(m.background_color, '#0A3FBF'); assert.equal(m.theme_color, '#1F63F0');
+  assert.equal(m.background_color, '#F7B52A'); assert.equal(m.theme_color, '#F7B52A');
   const has = (size, purpose) => m.icons.some((i) => i.sizes === size && i.purpose === purpose);
   assert.ok(has('192x192', 'any')); assert.ok(has('512x512', 'any')); assert.ok(has('512x512', 'maskable'));
   for (const i of m.icons) {

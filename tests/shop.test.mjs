@@ -101,7 +101,7 @@ test('looks: buy then equip, only owned can be equipped', () => {
   assert.equal(shop.equipLook(s, gold), true);
   assert.equal(s.looks.equipped.rim, 'rim-gold');
   assert.equal(shop.looksOfKind('rim').length, 5);
-  assert.equal(shop.looksOfKind('bg').length, 5);
+  assert.equal(shop.looksOfKind('bg').length, 6);
 });
 
 test('collection: progress and NEW dots', () => {

@@ -1,5 +1,5 @@
 /* Cards, objects and the engine test page. */
-.game-bg { background: linear-gradient(var(--bg-top, #14DAFF), var(--bg-bottom, #4A5CFF)); }
+.game-bg { background: linear-gradient(var(--bg-top, #FFD95A), var(--bg-bottom, #F59A1B)); }
 .game { position: absolute; inset: 0; }
 .back-btn { position: absolute; z-index: 5; left: calc(10 * var(--u)); top: calc(10 * var(--u) + env(safe-area-inset-top)); }
 .back-btn svg { width: 60%; height: 60%; }

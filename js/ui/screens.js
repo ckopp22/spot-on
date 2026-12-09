@@ -1,4 +1,5 @@
 import { UI } from '../config.js';
+import { applyLook, resolveLook } from '../looks.js';
 import { app } from '../state.js';
 import { showTab, onTab } from './nav.js';
 import { openSettings, openFreeReward } from './modals.js';
@@ -20,6 +21,7 @@ const $ = (id) => document.getElementById(id);
 export function renderHome() {
   const d = app.store.get();
   $('coin-count').textContent = d.coins;
+  applyLook($('app'), resolveLook(d, app.decks.find((x) => x.id === d.activeDeck)));   // menu follows the equipped table background
   $('deck-name').textContent = app.decks.find((x) => x.id === d.activeDeck)?.name ?? 'Classic';
   renderFreeTag();
   $('best-survivor').textContent = d.bests.survivor?.[d.activeDeck] ?? 0;
