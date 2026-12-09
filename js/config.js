@@ -36,8 +36,8 @@ export const DECK_ORDERS = [
 export const LAYOUT = {
   ringRadius: 0.64,
   baseSize: 0.40,
-  scaleMin: 0.8,
-  scaleMax: 1.2,
+  scaleMin: 0.7,
+  scaleMax: 1.3,
   jitter: 0.05,
   relaxPasses: 30,
   edgeLimit: 0.90,        // objects stay inside this distance from the center

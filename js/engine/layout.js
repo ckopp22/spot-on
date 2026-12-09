@@ -4,15 +4,18 @@ import { randRange } from './rng.js';
 /*
  * Places `count` objects on a card. Units are card radius R, origin at card center, y down.
  * One object in the center, the rest on a ring at ringRadius with a random start angle.
- * Each gets a random size scale and rotation plus a little jitter, then relaxation passes
+ * Each gets a size scale (spread evenly from small to big, shuffled) and rotation plus a little jitter, then relaxation passes
  * push overlaps apart and keep everything inside edgeLimit.
  * Returns [{ x, y, size, rot }] (size = diameter in R, rot = degrees).
  */
 export function layoutCard(count, rng, cfg = LAYOUT) {
   const items = [];
   const start = rng() * Math.PI * 2;
+  // Stratified sizes: one per equal slice of [scaleMin, scaleMax], shuffled, so every card mixes bigger and smaller objects.
+  const slots = Array.from({ length: count }, (_, i) => i);
+  for (let i = count - 1; i > 0; i--) { const j = Math.floor(rng() * (i + 1)); [slots[i], slots[j]] = [slots[j], slots[i]]; }
   for (let i = 0; i < count; i++) {
-    const size = cfg.baseSize * randRange(rng, cfg.scaleMin, cfg.scaleMax);
+    const size = cfg.baseSize * (cfg.scaleMin + ((slots[i] + rng()) / count) * (cfg.scaleMax - cfg.scaleMin));
     let x = 0, y = 0;
     if (i > 0) {
       const ang = start + ((i - 1) / (count - 1)) * Math.PI * 2;
