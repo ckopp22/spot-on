@@ -60,6 +60,7 @@ export const SOLO = {
   countdownStepMs: 700,
   goMs: 500,                 // how long "GO!" shows
   missPenaltyMs: 2000,       // added to total time on a wrong tap
+  missTimerMs: 5000,         // also taken off the card's timer on a wrong tap (when a time limit is set)
   skipPauseMs: 1300,         // card shows greyed out, answer enlarged, after its timer expires
   lowTimeMs: 3000,           // chip turns red below this
 };
@@ -70,7 +71,8 @@ export const SURVIVOR = {
   stepMs: 5000,              // ring shortens by this every `stepEvery` cleared cards
   stepEvery: 5,
   floorMs: 5000,
-  lives: 1,                  // SURVIVOR_LIVES: wrong taps / empty rings allowed before the run ends
+  missTimerMs: 5000,         // a wrong tap takes this much off the card's ring
+  lives: 1,                  // SURVIVOR_LIVES: empty rings allowed before the run ends
   endDelayMs: 1500,         // pause on the mistake before Results
   sadDelayMs: 250,           // sad tones start this long after the wrong-tap buzz
   skipPauseMs: 1300,         // greyed-out pause (answer enlarged) when the ring runs out but a life remains
@@ -117,11 +119,11 @@ export const UI = {
 // Cosmetic looks (MDD section 11). Purely visual. First entry of each list is the free default.
 export const LOOKS = {
   rims: [
-    { id: 'rim-gray',  name: 'Classic',    color: '#BDBDBD', price: 0 },
-    { id: 'rim-gold',  name: 'Gold',       color: '#F2B91A', price: PRICES.rim },
-    { id: 'rim-pink',  name: 'Candy pink', color: '#FF8FC8', price: PRICES.rim },
-    { id: 'rim-green', name: 'Neon green', color: '#39F06A', price: PRICES.rim },
-    { id: 'rim-wood',  name: 'Wood',       color: '#A8743A', price: PRICES.rim },
+    { id: 'rim-gray',  name: 'Classic',    color: '#D9D9D9', price: 0 },      // card colours: the whole card face (ids kept for saves)
+    { id: 'rim-gold',  name: 'Gold',       color: '#FFD84D', price: PRICES.rim },
+    { id: 'rim-pink',  name: 'Candy pink', color: '#FFB3DA', price: PRICES.rim },
+    { id: 'rim-green', name: 'Neon green', color: '#8CF5A6', price: PRICES.rim },
+    { id: 'rim-wood',  name: 'Wood',       color: '#D2A66A', price: PRICES.rim },
   ],
   backgrounds: [
     { id: 'bg-sky',    name: 'Sky',       top: '#14DAFF', bottom: '#4A5CFF', price: 0 },

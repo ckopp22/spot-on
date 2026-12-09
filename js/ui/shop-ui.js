@@ -64,14 +64,14 @@ function objectsView(host) {
 
 function looksView(host) {
   const save = app.store.get();
-  for (const [kind, title] of [['rim', 'Card rims'], ['bg', 'Table backgrounds']]) {
+  for (const [kind, title] of [['rim', 'Card colors'], ['bg', 'Table backgrounds']]) {
     host.append(el('h3', 'outlined sect', title));
     const grid = el('div', 'look-grid');
     looksOfKind(kind).forEach((l) => {
       const owned = save.looks.owned.includes(l.id);
       const cell = el('button', 'look-cell');
       const prev = el('div', `look-prev ${kind}`);
-      if (kind === 'rim') prev.style.borderColor = l.color; else prev.style.background = `linear-gradient(${l.top}, ${l.bottom})`;
+      if (kind === 'rim') prev.style.background = l.color; else prev.style.background = `linear-gradient(${l.top}, ${l.bottom})`;
       cell.append(prev, el('span', 'look-name', l.name));
       if (owned) cell.append(el('span', 'owned-tag sm', 'Owned'));
       else { cell.append(priceTag(l.price)); if (save.coins < l.price) cell.classList.add('cant'); }

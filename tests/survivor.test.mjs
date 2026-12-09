@@ -39,13 +39,13 @@ test('clearing cards shortens the ring', () => {
   assert.equal(game.state().over, false);
 });
 
-test('a wrong tap ends the run', () => {
+test('a wrong tap takes 5 s off the ring and does not end the run', () => {
   const { dealer, game } = make();
-  game.tap(dealer.state().answer, 500); game.next(500);
-  assert.equal(game.tap(wrong(dealer), 900), 'over');
-  const s = game.state();
-  assert.ok(s.over); assert.equal(s.reason, 'miss'); assert.equal(s.cleared, 1);
-  assert.equal(game.tap(dealer.state().answer, 1000), 'ignored');
+  assert.equal(game.tap(wrong(dealer), 100), 'miss');
+  assert.equal(game.state().over, false);
+  assert.equal(game.tick(19999), null);
+  assert.equal(game.tick(20000), 'over');      // 25 s ring - 5 s penalty
+  assert.equal(game.state().reason, 'time');
 });
 
 test('ring running out ends the run, and not a moment before', () => {
@@ -64,7 +64,7 @@ test('the shrunken ring applies to the next card, animation time not counted', (
   assert.equal(game.tick(1400 + 20000), 'over');
 });
 
-test('with extra lives a mistake locks input instead of ending', () => {
+test('with extra lives an empty ring skips the card instead of ending', () => {
   const { dealer, game } = make(3);
   assert.equal(game.tap(wrong(dealer), 100), 'miss');
   assert.equal(game.tap(dealer.state().answer, 500), 'locked');
@@ -73,8 +73,6 @@ test('with extra lives a mistake locks input instead of ending', () => {
   assert.equal(game.tick(1300 + 24999), null);
   assert.equal(game.tick(1300 + 25000), 'skip');     // ring (25 s) spends a life, card skipped
   assert.equal(game.state().cleared, 1);
-  game.next(27000);
-  assert.equal(game.tap(wrong(dealer), 27100), 'over');
 });
 
 test('pause stops the ring', () => {

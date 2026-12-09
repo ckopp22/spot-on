@@ -67,10 +67,9 @@ function onTap(id, node, view) {
     const c = game.state().cleared;
     if (c % SURVIVOR.stepEvery === 0 && ringMsFor(c) < ringMsFor(c - 1)) hud.flash(`TIMER: ${ringMsFor(c) / 1000}s`, 56);
     advanceAfter(GAME.swapDelayMs);
-  } else if (res === 'miss' || res === 'over') {
+  } else if (res === 'miss') {
     view.shake(node);
     play('wrong'); vibrate('wrong');
-    if (res === 'over') return endRun();
     hud.setLocked(true);
     setTimeout(() => { if (!game.isLocked(now())) hud.setLocked(false); }, GAME.missLockMs + 20);
   }

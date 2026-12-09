@@ -124,10 +124,10 @@ test('seasonal badge only for Christmas in December', () => {
 test('looks: classic is untinted, themed decks tint, equipped rim wins over the tint', () => {
   const s = fresh();
   const c = resolveLook(s, deck('classic'));
-  assert.equal(c.rim, '#BDBDBD'); assert.equal(c.bgTop, LOOKS.backgrounds[0].top); assert.equal(c.pile, '#ffffff');
+  assert.equal(c.rim, '#D9D9D9'); assert.equal(c.bgTop, LOOKS.backgrounds[0].top); assert.equal(c.pile, '#ffffff');
   const t = resolveLook(s, deck('camping'));
-  assert.notEqual(t.rim, '#BDBDBD'); assert.notEqual(t.bgTop, LOOKS.backgrounds[0].top);
+  assert.notEqual(t.rim, '#D9D9D9'); assert.notEqual(t.bgTop, LOOKS.backgrounds[0].top);
   s.looks.equipped.rim = 'rim-gold';
-  assert.equal(resolveLook(s, deck('camping')).rim, '#F2B91A');
+  assert.equal(resolveLook(s, deck('camping')).rim, '#FFD84D');
   assert.equal(mixHex('#000000', '#ffffff', 0.5), '#808080');
 });

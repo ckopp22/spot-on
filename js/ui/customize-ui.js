@@ -62,13 +62,13 @@ function looksView(host) {
   applyLook(prev, resolveLook(save, deck));
   prev.append(el('div', 'look-card'));
   host.append(prev);
-  for (const [kind, title] of [['rim', 'Card rim'], ['bg', 'Table background']]) {
+  for (const [kind, title] of [['rim', 'Card color'], ['bg', 'Table background']]) {
     host.append(el('h3', 'outlined sect', title));
     const grid = el('div', 'look-grid');
     looksOfKind(kind).filter((l) => save.looks.owned.includes(l.id)).forEach((l) => {
       const cell = el('button', `look-cell${save.looks.equipped[kind] === l.id ? ' on' : ''}`);
       const p = el('div', `look-prev ${kind}`);
-      if (kind === 'rim') p.style.borderColor = l.color; else p.style.background = `linear-gradient(${l.top}, ${l.bottom})`;
+      if (kind === 'rim') p.style.background = l.color; else p.style.background = `linear-gradient(${l.top}, ${l.bottom})`;
       cell.append(p, el('span', 'look-name', l.name));
       cell.addEventListener('pointerdown', () => app.store.update((s) => { equipLook(s, l); }));
       grid.append(cell);

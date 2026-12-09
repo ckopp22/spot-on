@@ -13,7 +13,7 @@ const pool = items.filter((i) => i.rarity === 'base').map((i) => i.id);
 
 const make = (cards, limitS, seed = 1) => {
   const dealer = createDealer(pool, createRng(seed));
-  const game = createSoloGame({ dealer, cards, timeLimitMs: limitS * 1000, missLockMs: GAME.missLockMs, missPenaltyMs: SOLO.missPenaltyMs });
+  const game = createSoloGame({ dealer, cards, timeLimitMs: limitS * 1000, missLockMs: GAME.missLockMs, missPenaltyMs: SOLO.missPenaltyMs, missTimerMs: SOLO.missTimerMs });
   game.start(0);
   return { dealer, game };
 };
@@ -101,4 +101,11 @@ test('rewards follow the table', () => {
   assert.equal(coins, 15);
   assert.equal(save.coins, 100 + 15);
   assert.equal(save.stats.gamesPlayed, 1);
+});
+
+test('a wrong tap takes 5 s off the card timer', () => {
+  const { dealer, game } = make(5, 10);
+  const wrongId = dealer.state().top.ids.find((id) => id !== dealer.state().answer);
+  game.tap(wrongId, 100);
+  assert.equal(game.cardRemainingMs(100), 10000 - 100 - SOLO.missTimerMs);
 });

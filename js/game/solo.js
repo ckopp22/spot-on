@@ -90,7 +90,7 @@ async function startRound() {
   dealer = createDealer(poolFor(app.store.get().activeDeck), createRng());
   game = createSoloGame({
     dealer, cards: cardsPerRound, timeLimitMs: timeLimit * 1000,
-    missLockMs: GAME.missLockMs, missPenaltyMs: SOLO.missPenaltyMs,
+    missLockMs: GAME.missLockMs, missPenaltyMs: SOLO.missPenaltyMs, missTimerMs: SOLO.missTimerMs,
   });
   top.clear(); bottom.clear();                        // blank cards during the countdown
   hud.setScore(0); hud.setPile(cardsPerRound); hud.setLocked(false);

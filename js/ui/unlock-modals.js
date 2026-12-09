@@ -51,7 +51,7 @@ export function openUnlocked(what) {
       name = what.item.name; equipLabel = 'Equip as avatar';
       equip = (d) => setAvatar(d, what.item.id);
     } else {
-      art.textContent = what.look.kind === 'rim' ? '⭕' : '🖼️';
+      art.textContent = what.look.kind === 'rim' ? '🎨' : '🖼️';
       art.style.color = what.look.color ?? '';
       name = what.look.name; equipLabel = 'Equip';
       equip = (d) => equipLook(d, what.look);

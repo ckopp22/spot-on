@@ -9,17 +9,17 @@
  *  - After a match or skip the game waits (held) until next() so the UI can animate;
  *    that wait, and any pause(), is not counted in the time.
  */
-export function createSoloGame({ dealer, cards, timeLimitMs, missLockMs, missPenaltyMs }) {
+export function createSoloGame({ dealer, cards, timeLimitMs, missLockMs, missPenaltyMs, missTimerMs = 0 }) {
   let started = false, startAt = 0, endAt = null;
   let paused = 0, holdStart = null, pausedByUser = false;
   let pile = cards, matches = 0, misses = 0, skips = 0, streak = 0, bestStreak = 0;
   let lockedUntil = 0, pending = null;
-  let cardStart = 0, cardPausedBase = 0;
+  let cardStart = 0, cardPausedBase = 0, cardPenalty = 0;
 
   const eff = (now) => endAt ?? holdStart ?? now;               // clock frozen while held or done
   const hold = (now) => { if (holdStart === null) holdStart = now; };
   const release = (now) => { if (holdStart !== null) { paused += now - holdStart; holdStart = null; } };
-  const cardElapsed = (now) => eff(now) - cardStart - (paused - cardPausedBase);
+  const cardElapsed = (now) => eff(now) - cardStart - (paused - cardPausedBase) + cardPenalty;
   const totalMs = (now) => eff(now) - startAt - paused + misses * missPenaltyMs;
 
   function resolve(kind, now) {
@@ -39,7 +39,7 @@ export function createSoloGame({ dealer, cards, timeLimitMs, missLockMs, missPen
       if (!started || endAt !== null || holdStart !== null) return 'ignored';
       if (now < lockedUntil) return 'locked';
       if (id === dealer.state().answer) { resolve('match', now); return 'match'; }
-      misses++; streak = 0; lockedUntil = now + missLockMs;
+      misses++; streak = 0; cardPenalty += missTimerMs; lockedUntil = now + missLockMs;
       return 'miss';
     },
 
@@ -57,7 +57,7 @@ export function createSoloGame({ dealer, cards, timeLimitMs, missLockMs, missPen
       release(now);
       lockedUntil = 0;
       dealer.advance();
-      cardStart = now; cardPausedBase = paused;
+      cardStart = now; cardPausedBase = paused; cardPenalty = 0;
       return game.state();
     },
 

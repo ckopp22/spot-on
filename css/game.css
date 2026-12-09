@@ -8,7 +8,7 @@
 .game { --d: calc(357 * var(--u)); }
 .card {
   position: absolute; left: 50%; width: var(--d); height: var(--d); margin-left: calc(var(--d) / -2); border-radius: 50%;
-  background: radial-gradient(circle at 50% 45%, #fff 55%, #d9d9d9 100%); border: calc(6 * var(--u)) solid var(--rim, #bdbdbd);
+  background: radial-gradient(circle at 50% 45%, color-mix(in srgb, var(--rim, #d9d9d9) 20%, #fff) 55%, var(--rim, #d9d9d9) 100%); border: calc(6 * var(--u)) solid color-mix(in srgb, var(--rim, #d9d9d9) 85%, #000);
   box-shadow: 0 calc(6 * var(--u)) calc(14 * var(--u)) #0003; container-type: inline-size; touch-action: manipulation;
 }
 .card.top { top: 5%; } .card.bottom { top: 51%; }
