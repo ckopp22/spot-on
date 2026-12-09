@@ -12,6 +12,14 @@ export function initScale() {
     const u = Math.min(w / DESIGN.width, h / DESIGN.height);
     root.style.setProperty('--u', `${u}px`);
     root.style.setProperty('--app-h', `${h}px`);
+    // Notch / Dynamic Island: --st = how far (in design px) to push content down so it clears the status bar; --pk shrinks the mode panels to make room.
+    const probe = Object.assign(document.createElement('div'), {});
+    probe.style.cssText = 'position:fixed;top:0;visibility:hidden;padding-top:env(safe-area-inset-top)';
+    document.body.append(probe);
+    const st = (parseFloat(getComputedStyle(probe).paddingTop) || 0) / u * 0.56;
+    probe.remove();
+    root.style.setProperty('--st', st.toFixed(2));
+    root.style.setProperty('--pk', (1 - st / 300).toFixed(3));
   };
   apply();
   addEventListener('resize', apply);

@@ -1,6 +1,7 @@
 @font-face { font-family: 'Lilita One'; src: url('../assets/fonts/LilitaOne-Regular.ttf') format('truetype'); font-display: swap; }
 
 :root {
+  --st: 0; --pk: 1;                 /* safe-top shift and panel shrink, set by scale.js */
   --u: 1px;                         /* set by js/ui/scale.js: min(innerWidth/393, innerHeight/852) */
   --nav-ms: 200ms; --modal-ms: 220ms; --btn-ms: 80ms;
   --font: 'Lilita One', 'Fredoka', system-ui, sans-serif;

@@ -12,7 +12,7 @@
   background: radial-gradient(circle at 50% 45%, color-mix(in srgb, var(--rim, #f2f2f2) 70%, #fff) 55%, var(--rim, #f2f2f2) 100%); border: calc(6 * var(--u)) solid color-mix(in srgb, var(--rim, #f2f2f2) 85%, #000);
   box-shadow: 0 calc(6 * var(--u)) calc(14 * var(--u)) #0003, inset 0 0 calc(16 * var(--u)) #0005; container-type: inline-size; touch-action: manipulation;
 }
-.card.top { top: 5%; } .card.bottom { top: 51%; }
+.card.top { top: calc(5% + var(--st) * var(--u)); } .card.bottom { top: calc(51% + var(--st) * .5 * var(--u)); }   /* --st pushes both cards below the status bar */
 .card.swap-in { animation: swap-in var(--swap-ms, 250ms) ease-out; }
 @keyframes swap-in { from { transform: translateY(40%); opacity: .2; } to { transform: none; opacity: 1; } }
 
@@ -30,17 +30,17 @@
 .obj.wrong .obj-art { animation: shake var(--shake-ms, 350ms) linear; filter: drop-shadow(0 0 calc(6 * var(--u)) #f33) sepia(1) saturate(6) hue-rotate(-50deg); }
 @keyframes shake { 0%, 100% { transform: translateX(0); } 20% { transform: translateX(calc(-6 * var(--u))); } 40% { transform: translateX(calc(6 * var(--u))); } 60% { transform: translateX(calc(-6 * var(--u))); } 80% { transform: translateX(calc(6 * var(--u))); } }
 
-.score-tab { position: absolute; left: 0; top: 45%; width: 17%; height: 15%; border-radius: 0 calc(22 * var(--u)) calc(22 * var(--u)) 0; background: linear-gradient(#4a8bff, #3a63ee); display: grid; place-items: center; font-size: calc(34 * var(--u)); z-index: 3; }
+.score-tab { position: absolute; left: 0; top: calc(45% + var(--st) * .75 * var(--u)); width: 17%; height: 15%; border-radius: 0 calc(22 * var(--u)) calc(22 * var(--u)) 0; background: linear-gradient(#4a8bff, #3a63ee); display: grid; place-items: center; font-size: calc(34 * var(--u)); z-index: 3; }
 .test-note { position: absolute; z-index: 6; left: 0; right: 0; bottom: calc(14 * var(--u) + env(safe-area-inset-bottom)); text-align: center; font-size: calc(17 * var(--u)); line-height: 1.2; text-shadow: 0 calc(2 * var(--u)) 0 #0a2f8f; pointer-events: none; }
 
 /* HUD: pile, countdown, locked state, results */
 .hud-chip.low { background: #e9475b; border-color: #ffb0ba; }
-.pile { position: absolute; right: calc(-8 * var(--u)); top: 45.5%; width: calc(66 * var(--u)); height: calc(76 * var(--u)); z-index: 3; }
+.pile { position: absolute; right: calc(-8 * var(--u)); top: calc(45.5% + var(--st) * .75 * var(--u)); width: calc(66 * var(--u)); height: calc(76 * var(--u)); z-index: 3; }
 .pile i { position: absolute; inset: 0; border-radius: calc(14 * var(--u)); background: linear-gradient(var(--pile-tint, #fff), #d4d4d4); border: calc(3 * var(--u)) solid #bdbdbd; }
 .pile i:nth-child(1) { transform: translate(calc(8 * var(--u)), calc(-6 * var(--u))) rotate(6deg); }
 .pile i:nth-child(2) { transform: translate(calc(4 * var(--u)), calc(-3 * var(--u))) rotate(3deg); }
 .pile b { position: absolute; inset: 0; display: grid; place-items: center; font-weight: normal; font-size: calc(30 * var(--u)); color: #6b6b6b; }
-.countdown { position: absolute; z-index: 8; left: 0; right: 0; top: 50%; text-align: center; font-size: calc(150 * var(--u)); line-height: 0; pointer-events: none; opacity: 0; }
+.countdown { position: absolute; z-index: 8; left: 0; right: 0; top: calc(50% + var(--st) * .75 * var(--u)); text-align: center; font-size: calc(150 * var(--u)); line-height: 0; pointer-events: none; opacity: 0; }
 .countdown.pop { animation: count-pop var(--count-ms, 700ms) ease-out forwards; }
 @keyframes count-pop { 0% { opacity: 1; transform: translateY(-50%) scale(1.6); } 60% { opacity: 1; transform: translateY(-50%) scale(1); } 100% { opacity: 0; transform: translateY(-50%) scale(.85); } }
 .card.hurt::before { content: ''; position: absolute; inset: 0; z-index: 4; border-radius: 50%; background: #ff2a3acc; pointer-events: none; animation: hurt .5s ease-out forwards; }
@@ -59,7 +59,7 @@
 @media (prefers-reduced-motion: reduce) { .card.swap-in, .countdown.pop { animation: none; } .countdown.pop { opacity: 1; } }
 
 /* Survivor ring: white arc along the bottom card's rim that shrinks as time runs out */
-.ring { display: none; position: absolute; z-index: 2; left: 50%; top: 51%; width: var(--d); height: var(--d); margin-left: calc(var(--d) / -2); transform: scaleX(-1) rotate(-90deg); pointer-events: none; }
+.ring { display: none; position: absolute; z-index: 2; left: 50%; top: calc(51% + var(--st) * .5 * var(--u)); width: var(--d); height: var(--d); margin-left: calc(var(--d) / -2); transform: scaleX(-1) rotate(-90deg); pointer-events: none; }
 .ring.on { display: block; }
 .ring circle { fill: none; stroke: #fff; stroke-width: 2.4; stroke-linecap: round; filter: drop-shadow(0 0 calc(2 * var(--u)) #000a); }
 .ring .loss { stroke: #ff2a3a; opacity: 0; }
