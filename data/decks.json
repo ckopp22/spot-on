@@ -46,5 +46,13 @@
   "accent": "#FFB22C",
   "effect": "paws",
   "baseCount": 31
+ },
+ {
+  "id": "glossy",
+  "name": "Kids",
+  "price": 400,
+  "accent": "#E8458B",
+  "effect": "sparkles",
+  "baseCount": 31
  }
 ]

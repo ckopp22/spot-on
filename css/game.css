@@ -107,3 +107,6 @@
   .fx, .confetti, .fly-coin, .reward-art .spark { display: none; }
   .btn3d, .nav-btn, .icon-btn { transition: none; }
 }
+
+/* Vector art (Glossy deck) scales with the surrounding font-size, like emoji. */
+svg.art { width: 1em; height: 1em; display: block; overflow: visible; }

@@ -693,15 +693,6 @@
   "emoji": "🎩"
  },
  {
-  "id": "classic-magic-wand",
-  "name": "Magic wand",
-  "deck": "classic",
-  "rarity": "epic",
-  "price": 100,
-  "file": "assets/items/classic/classic-magic-wand.webp",
-  "emoji": "🪄"
- },
- {
   "id": "classic-piggy-bank",
   "name": "Piggy bank",
   "deck": "classic",
@@ -1242,6 +1233,213 @@
   "emoji": "🤠"
  },
  {
+  "id": "camping-bonus-27",
+  "name": "Campsite",
+  "deck": "camping",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/camping/camping-bonus-27.webp",
+  "emoji": "🏕️"
+ },
+ {
+  "id": "camping-bonus-28",
+  "name": "Mountain sunrise",
+  "deck": "camping",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/camping/camping-bonus-28.webp",
+  "emoji": "🌄"
+ },
+ {
+  "id": "camping-bonus-29",
+  "name": "Scarf",
+  "deck": "camping",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/camping/camping-bonus-29.webp",
+  "emoji": "🧣"
+ },
+ {
+  "id": "camping-bonus-30",
+  "name": "Ball cap",
+  "deck": "camping",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/camping/camping-bonus-30.webp",
+  "emoji": "🧢"
+ },
+ {
+  "id": "camping-bonus-31",
+  "name": "Sandwich",
+  "deck": "camping",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/camping/camping-bonus-31.webp",
+  "emoji": "🥪"
+ },
+ {
+  "id": "camping-bonus-32",
+  "name": "Coffee",
+  "deck": "camping",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/camping/camping-bonus-32.webp",
+  "emoji": "☕"
+ },
+ {
+  "id": "camping-bonus-33",
+  "name": "Canned beans",
+  "deck": "camping",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/camping/camping-bonus-33.webp",
+  "emoji": "🥫"
+ },
+ {
+  "id": "camping-bonus-34",
+  "name": "Beaver",
+  "deck": "camping",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/camping/camping-bonus-34.webp",
+  "emoji": "🦫"
+ },
+ {
+  "id": "camping-bonus-35",
+  "name": "Hedgehog",
+  "deck": "camping",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/camping/camping-bonus-35.webp",
+  "emoji": "🦔"
+ },
+ {
+  "id": "camping-bonus-36",
+  "name": "Otter",
+  "deck": "camping",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/camping/camping-bonus-36.webp",
+  "emoji": "🦦"
+ },
+ {
+  "id": "camping-bonus-37",
+  "name": "Bandage",
+  "deck": "camping",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/camping/camping-bonus-37.webp",
+  "emoji": "🩹"
+ },
+ {
+  "id": "camping-bonus-38",
+  "name": "Fire extinguisher",
+  "deck": "camping",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/camping/camping-bonus-38.webp",
+  "emoji": "🧯"
+ },
+ {
+  "id": "camping-bonus-39",
+  "name": "Pickup truck",
+  "deck": "camping",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/camping/camping-bonus-39.webp",
+  "emoji": "🛻"
+ },
+ {
+  "id": "camping-bonus-40",
+  "name": "Thermometer",
+  "deck": "camping",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/camping/camping-bonus-40.webp",
+  "emoji": "🌡️"
+ },
+ {
+  "id": "camping-bonus-41",
+  "name": "Hamburger",
+  "deck": "camping",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/camping/camping-bonus-41.webp",
+  "emoji": "🍔"
+ },
+ {
+  "id": "camping-bonus-42",
+  "name": "Pancakes",
+  "deck": "camping",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/camping/camping-bonus-42.webp",
+  "emoji": "🥞"
+ },
+ {
+  "id": "camping-bonus-43",
+  "name": "Bacon",
+  "deck": "camping",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/camping/camping-bonus-43.webp",
+  "emoji": "🥓"
+ },
+ {
+  "id": "camping-bonus-44",
+  "name": "Pie",
+  "deck": "camping",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/camping/camping-bonus-44.webp",
+  "emoji": "🥧"
+ },
+ {
+  "id": "camping-bonus-45",
+  "name": "Wolf",
+  "deck": "camping",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/camping/camping-bonus-45.webp",
+  "emoji": "🐺"
+ },
+ {
+  "id": "camping-bonus-46",
+  "name": "Fox",
+  "deck": "camping",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/camping/camping-bonus-46.webp",
+  "emoji": "🦊"
+ },
+ {
+  "id": "camping-bonus-47",
+  "name": "Eagle",
+  "deck": "camping",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/camping/camping-bonus-47.webp",
+  "emoji": "🦅"
+ },
+ {
+  "id": "camping-bonus-48",
+  "name": "Duck",
+  "deck": "camping",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/camping/camping-bonus-48.webp",
+  "emoji": "🦆"
+ },
+ {
+  "id": "camping-bonus-49",
+  "name": "Snake",
+  "deck": "camping",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/camping/camping-bonus-49.webp",
+  "emoji": "🐍"
+ },
+ {
   "id": "sports-football",
   "name": "Football",
   "deck": "sports",
@@ -1753,6 +1951,213 @@
   "price": 100,
   "file": "assets/items/sports/sports-bonus-26.webp",
   "emoji": "🥤"
+ },
+ {
+  "id": "sports-bonus-27",
+  "name": "Snowboarder",
+  "deck": "sports",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/sports/sports-bonus-27.webp",
+  "emoji": "🏂"
+ },
+ {
+  "id": "sports-bonus-28",
+  "name": "Yoga pose",
+  "deck": "sports",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/sports/sports-bonus-28.webp",
+  "emoji": "🧘"
+ },
+ {
+  "id": "sports-bonus-29",
+  "name": "Rower",
+  "deck": "sports",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/sports/sports-bonus-29.webp",
+  "emoji": "🚣"
+ },
+ {
+  "id": "sports-bonus-30",
+  "name": "Diving mask",
+  "deck": "sports",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/sports/sports-bonus-30.webp",
+  "emoji": "🤿"
+ },
+ {
+  "id": "sports-bonus-31",
+  "name": "Running shirt",
+  "deck": "sports",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/sports/sports-bonus-31.webp",
+  "emoji": "🎽"
+ },
+ {
+  "id": "sports-bonus-32",
+  "name": "Parachute",
+  "deck": "sports",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/sports/sports-bonus-32.webp",
+  "emoji": "🪂"
+ },
+ {
+  "id": "sports-bonus-33",
+  "name": "Boomerang",
+  "deck": "sports",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/sports/sports-bonus-33.webp",
+  "emoji": "🪃"
+ },
+ {
+  "id": "sports-bonus-34",
+  "name": "Canoe",
+  "deck": "sports",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/sports/sports-bonus-34.webp",
+  "emoji": "🛶"
+ },
+ {
+  "id": "sports-bonus-35",
+  "name": "Ticket",
+  "deck": "sports",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/sports/sports-bonus-35.webp",
+  "emoji": "🎫"
+ },
+ {
+  "id": "sports-bonus-36",
+  "name": "Bicycle",
+  "deck": "sports",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/sports/sports-bonus-36.webp",
+  "emoji": "🚲"
+ },
+ {
+  "id": "sports-bonus-37",
+  "name": "Scooter",
+  "deck": "sports",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/sports/sports-bonus-37.webp",
+  "emoji": "🛴"
+ },
+ {
+  "id": "sports-bonus-38",
+  "name": "Bow and arrow",
+  "deck": "sports",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/sports/sports-bonus-38.webp",
+  "emoji": "🏹"
+ },
+ {
+  "id": "sports-bonus-39",
+  "name": "Fishing rod",
+  "deck": "sports",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/sports/sports-bonus-39.webp",
+  "emoji": "🎣"
+ },
+ {
+  "id": "sports-bonus-40",
+  "name": "Skier",
+  "deck": "sports",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/sports/sports-bonus-40.webp",
+  "emoji": "⛷️"
+ },
+ {
+  "id": "sports-bonus-41",
+  "name": "Runner",
+  "deck": "sports",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/sports/sports-bonus-41.webp",
+  "emoji": "🏃"
+ },
+ {
+  "id": "sports-bonus-42",
+  "name": "Mountain biker",
+  "deck": "sports",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/sports/sports-bonus-42.webp",
+  "emoji": "🚵"
+ },
+ {
+  "id": "sports-bonus-43",
+  "name": "Medal",
+  "deck": "sports",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/sports/sports-bonus-43.webp",
+  "emoji": "🎖️"
+ },
+ {
+  "id": "sports-bonus-44",
+  "name": "Cap",
+  "deck": "sports",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/sports/sports-bonus-44.webp",
+  "emoji": "🧢"
+ },
+ {
+  "id": "sports-bonus-45",
+  "name": "Sunglasses",
+  "deck": "sports",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/sports/sports-bonus-45.webp",
+  "emoji": "🕶️"
+ },
+ {
+  "id": "sports-bonus-46",
+  "name": "Juice box",
+  "deck": "sports",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/sports/sports-bonus-46.webp",
+  "emoji": "🧃"
+ },
+ {
+  "id": "sports-bonus-47",
+  "name": "Apple",
+  "deck": "sports",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/sports/sports-bonus-47.webp",
+  "emoji": "🍎"
+ },
+ {
+  "id": "sports-bonus-48",
+  "name": "Banana",
+  "deck": "sports",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/sports/sports-bonus-48.webp",
+  "emoji": "🍌"
+ },
+ {
+  "id": "sports-bonus-49",
+  "name": "Orange",
+  "deck": "sports",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/sports/sports-bonus-49.webp",
+  "emoji": "🍊"
  },
  {
   "id": "christmas-christmas-tree",
@@ -2268,6 +2673,213 @@
   "emoji": "🌲"
  },
  {
+  "id": "christmas-bonus-27",
+  "name": "Clinking glasses",
+  "deck": "christmas",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/christmas/christmas-bonus-27.webp",
+  "emoji": "🥂"
+ },
+ {
+  "id": "christmas-bonus-28",
+  "name": "Champagne",
+  "deck": "christmas",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/christmas/christmas-bonus-28.webp",
+  "emoji": "🍾"
+ },
+ {
+  "id": "christmas-bonus-29",
+  "name": "Walnut",
+  "deck": "christmas",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/christmas/christmas-bonus-29.webp",
+  "emoji": "🥜"
+ },
+ {
+  "id": "christmas-bonus-30",
+  "name": "Orange",
+  "deck": "christmas",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/christmas/christmas-bonus-30.webp",
+  "emoji": "🍊"
+ },
+ {
+  "id": "christmas-bonus-31",
+  "name": "Apple",
+  "deck": "christmas",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/christmas/christmas-bonus-31.webp",
+  "emoji": "🍎"
+ },
+ {
+  "id": "christmas-bonus-32",
+  "name": "Cake slice",
+  "deck": "christmas",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/christmas/christmas-bonus-32.webp",
+  "emoji": "🍰"
+ },
+ {
+  "id": "christmas-bonus-33",
+  "name": "Teapot",
+  "deck": "christmas",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/christmas/christmas-bonus-33.webp",
+  "emoji": "🫖"
+ },
+ {
+  "id": "christmas-bonus-34",
+  "name": "Service bell",
+  "deck": "christmas",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/christmas/christmas-bonus-34.webp",
+  "emoji": "🛎️"
+ },
+ {
+  "id": "christmas-bonus-35",
+  "name": "Scroll",
+  "deck": "christmas",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/christmas/christmas-bonus-35.webp",
+  "emoji": "📜"
+ },
+ {
+  "id": "christmas-bonus-36",
+  "name": "Pinata",
+  "deck": "christmas",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/christmas/christmas-bonus-36.webp",
+  "emoji": "🪅"
+ },
+ {
+  "id": "christmas-bonus-37",
+  "name": "Carousel",
+  "deck": "christmas",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/christmas/christmas-bonus-37.webp",
+  "emoji": "🎠"
+ },
+ {
+  "id": "christmas-bonus-38",
+  "name": "Ferris wheel",
+  "deck": "christmas",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/christmas/christmas-bonus-38.webp",
+  "emoji": "🎡"
+ },
+ {
+  "id": "christmas-bonus-39",
+  "name": "Village",
+  "deck": "christmas",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/christmas/christmas-bonus-39.webp",
+  "emoji": "🏘️"
+ },
+ {
+  "id": "christmas-bonus-40",
+  "name": "Church",
+  "deck": "christmas",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/christmas/christmas-bonus-40.webp",
+  "emoji": "⛪"
+ },
+ {
+  "id": "christmas-bonus-41",
+  "name": "Camel",
+  "deck": "christmas",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/christmas/christmas-bonus-41.webp",
+  "emoji": "🐪"
+ },
+ {
+  "id": "christmas-bonus-42",
+  "name": "Violin",
+  "deck": "christmas",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/christmas/christmas-bonus-42.webp",
+  "emoji": "🎻"
+ },
+ {
+  "id": "christmas-bonus-43",
+  "name": "Piano",
+  "deck": "christmas",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/christmas/christmas-bonus-43.webp",
+  "emoji": "🎹"
+ },
+ {
+  "id": "christmas-bonus-44",
+  "name": "Accordion",
+  "deck": "christmas",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/christmas/christmas-bonus-44.webp",
+  "emoji": "🪗"
+ },
+ {
+  "id": "christmas-bonus-45",
+  "name": "Drum",
+  "deck": "christmas",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/christmas/christmas-bonus-45.webp",
+  "emoji": "🥁"
+ },
+ {
+  "id": "christmas-bonus-46",
+  "name": "Sparkles",
+  "deck": "christmas",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/christmas/christmas-bonus-46.webp",
+  "emoji": "✨"
+ },
+ {
+  "id": "christmas-bonus-47",
+  "name": "Snow cloud",
+  "deck": "christmas",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/christmas/christmas-bonus-47.webp",
+  "emoji": "🌨️"
+ },
+ {
+  "id": "christmas-bonus-48",
+  "name": "Wine",
+  "deck": "christmas",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/christmas/christmas-bonus-48.webp",
+  "emoji": "🍷"
+ },
+ {
+  "id": "christmas-bonus-49",
+  "name": "Carrot",
+  "deck": "christmas",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/christmas/christmas-bonus-49.webp",
+  "emoji": "🥕"
+ },
+ {
   "id": "space-astronaut",
   "name": "Astronaut",
   "deck": "space",
@@ -2781,6 +3393,213 @@
   "emoji": "👾"
  },
  {
+  "id": "space-bonus-27",
+  "name": "Test tube",
+  "deck": "space",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/space/space-bonus-27.webp",
+  "emoji": "🧪"
+ },
+ {
+  "id": "space-bonus-28",
+  "name": "Flask",
+  "deck": "space",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/space/space-bonus-28.webp",
+  "emoji": "⚗️"
+ },
+ {
+  "id": "space-bonus-29",
+  "name": "Laptop",
+  "deck": "space",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/space/space-bonus-29.webp",
+  "emoji": "💻"
+ },
+ {
+  "id": "space-bonus-30",
+  "name": "Desktop computer",
+  "deck": "space",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/space/space-bonus-30.webp",
+  "emoji": "🖥️"
+ },
+ {
+  "id": "space-bonus-31",
+  "name": "Pager",
+  "deck": "space",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/space/space-bonus-31.webp",
+  "emoji": "📟"
+ },
+ {
+  "id": "space-bonus-32",
+  "name": "Joystick",
+  "deck": "space",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/space/space-bonus-32.webp",
+  "emoji": "🕹️"
+ },
+ {
+  "id": "space-bonus-33",
+  "name": "Robot arm",
+  "deck": "space",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/space/space-bonus-33.webp",
+  "emoji": "🦾"
+ },
+ {
+  "id": "space-bonus-34",
+  "name": "Flashlight",
+  "deck": "space",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/space/space-bonus-34.webp",
+  "emoji": "🔦"
+ },
+ {
+  "id": "space-bonus-35",
+  "name": "Helicopter",
+  "deck": "space",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/space/space-bonus-35.webp",
+  "emoji": "🚁"
+ },
+ {
+  "id": "space-bonus-36",
+  "name": "Airplane",
+  "deck": "space",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/space/space-bonus-36.webp",
+  "emoji": "✈️"
+ },
+ {
+  "id": "space-bonus-37",
+  "name": "Ice cube",
+  "deck": "space",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/space/space-bonus-37.webp",
+  "emoji": "🧊"
+ },
+ {
+  "id": "space-bonus-38",
+  "name": "Volcano",
+  "deck": "space",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/space/space-bonus-38.webp",
+  "emoji": "🌋"
+ },
+ {
+  "id": "space-bonus-39",
+  "name": "Alarm clock",
+  "deck": "space",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/space/space-bonus-39.webp",
+  "emoji": "⏰"
+ },
+ {
+  "id": "space-bonus-40",
+  "name": "Night city",
+  "deck": "space",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/space/space-bonus-40.webp",
+  "emoji": "🌃"
+ },
+ {
+  "id": "space-bonus-41",
+  "name": "Crystal ball",
+  "deck": "space",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/space/space-bonus-41.webp",
+  "emoji": "🔮"
+ },
+ {
+  "id": "space-bonus-42",
+  "name": "Star",
+  "deck": "space",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/space/space-bonus-42.webp",
+  "emoji": "⭐"
+ },
+ {
+  "id": "space-bonus-43",
+  "name": "Clipboard",
+  "deck": "space",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/space/space-bonus-43.webp",
+  "emoji": "📋"
+ },
+ {
+  "id": "space-bonus-44",
+  "name": "Map",
+  "deck": "space",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/space/space-bonus-44.webp",
+  "emoji": "🗺️"
+ },
+ {
+  "id": "space-bonus-45",
+  "name": "Compass",
+  "deck": "space",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/space/space-bonus-45.webp",
+  "emoji": "🧭"
+ },
+ {
+  "id": "space-bonus-46",
+  "name": "Hourglass",
+  "deck": "space",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/space/space-bonus-46.webp",
+  "emoji": "⏳"
+ },
+ {
+  "id": "space-bonus-47",
+  "name": "Camera",
+  "deck": "space",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/space/space-bonus-47.webp",
+  "emoji": "📷"
+ },
+ {
+  "id": "space-bonus-48",
+  "name": "Coin",
+  "deck": "space",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/space/space-bonus-48.webp",
+  "emoji": "🪙"
+ },
+ {
+  "id": "space-bonus-49",
+  "name": "Thermometer",
+  "deck": "space",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/space/space-bonus-49.webp",
+  "emoji": "🌡️"
+ },
+ {
   "id": "animals-lion",
   "name": "Lion",
   "deck": "animals",
@@ -3292,5 +4111,1012 @@
   "price": 100,
   "file": "assets/items/animals/animals-bonus-26.webp",
   "emoji": "🦢"
+ },
+ {
+  "id": "animals-bonus-27",
+  "name": "Bird",
+  "deck": "animals",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/animals/animals-bonus-27.webp",
+  "emoji": "🐦"
+ },
+ {
+  "id": "animals-bonus-28",
+  "name": "Peacock",
+  "deck": "animals",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/animals/animals-bonus-28.webp",
+  "emoji": "🦚"
+ },
+ {
+  "id": "animals-bonus-29",
+  "name": "Rooster",
+  "deck": "animals",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/animals/animals-bonus-29.webp",
+  "emoji": "🐓"
+ },
+ {
+  "id": "animals-bonus-30",
+  "name": "Turkey",
+  "deck": "animals",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/animals/animals-bonus-30.webp",
+  "emoji": "🦃"
+ },
+ {
+  "id": "animals-bonus-31",
+  "name": "Dove",
+  "deck": "animals",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/animals/animals-bonus-31.webp",
+  "emoji": "🕊️"
+ },
+ {
+  "id": "animals-bonus-32",
+  "name": "Skunk",
+  "deck": "animals",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/animals/animals-bonus-32.webp",
+  "emoji": "🦨"
+ },
+ {
+  "id": "animals-bonus-33",
+  "name": "Badger",
+  "deck": "animals",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/animals/animals-bonus-33.webp",
+  "emoji": "🦡"
+ },
+ {
+  "id": "animals-bonus-34",
+  "name": "Raccoon",
+  "deck": "animals",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/animals/animals-bonus-34.webp",
+  "emoji": "🦝"
+ },
+ {
+  "id": "animals-bonus-35",
+  "name": "Deer",
+  "deck": "animals",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/animals/animals-bonus-35.webp",
+  "emoji": "🦌"
+ },
+ {
+  "id": "animals-bonus-36",
+  "name": "Bison",
+  "deck": "animals",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/animals/animals-bonus-36.webp",
+  "emoji": "🦬"
+ },
+ {
+  "id": "animals-bonus-37",
+  "name": "Ox",
+  "deck": "animals",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/animals/animals-bonus-37.webp",
+  "emoji": "🐂"
+ },
+ {
+  "id": "animals-bonus-38",
+  "name": "Sheep",
+  "deck": "animals",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/animals/animals-bonus-38.webp",
+  "emoji": "🐑"
+ },
+ {
+  "id": "animals-bonus-39",
+  "name": "Goat",
+  "deck": "animals",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/animals/animals-bonus-39.webp",
+  "emoji": "🐐"
+ },
+ {
+  "id": "animals-bonus-40",
+  "name": "Llama",
+  "deck": "animals",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/animals/animals-bonus-40.webp",
+  "emoji": "🦙"
+ },
+ {
+  "id": "animals-bonus-41",
+  "name": "Boar",
+  "deck": "animals",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/animals/animals-bonus-41.webp",
+  "emoji": "🐗"
+ },
+ {
+  "id": "animals-bonus-42",
+  "name": "Cricket",
+  "deck": "animals",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/animals/animals-bonus-42.webp",
+  "emoji": "🦗"
+ },
+ {
+  "id": "animals-bonus-43",
+  "name": "Jellyfish",
+  "deck": "animals",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/animals/animals-bonus-43.webp",
+  "emoji": "🪼"
+ },
+ {
+  "id": "animals-bonus-44",
+  "name": "Seal",
+  "deck": "animals",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/animals/animals-bonus-44.webp",
+  "emoji": "🦭"
+ },
+ {
+  "id": "animals-bonus-45",
+  "name": "Blowfish",
+  "deck": "animals",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/animals/animals-bonus-45.webp",
+  "emoji": "🐡"
+ },
+ {
+  "id": "animals-bonus-46",
+  "name": "Poodle",
+  "deck": "animals",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/animals/animals-bonus-46.webp",
+  "emoji": "🐩"
+ },
+ {
+  "id": "animals-bonus-47",
+  "name": "Racehorse",
+  "deck": "animals",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/animals/animals-bonus-47.webp",
+  "emoji": "🐎"
+ },
+ {
+  "id": "animals-bonus-48",
+  "name": "Black cat",
+  "deck": "animals",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/animals/animals-bonus-48.webp",
+  "emoji": "🐈‍⬛"
+ },
+ {
+  "id": "animals-bonus-49",
+  "name": "Water buffalo",
+  "deck": "animals",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/animals/animals-bonus-49.webp",
+  "emoji": "🐃"
+ },
+ {
+  "id": "glossy-star",
+  "name": "Star",
+  "deck": "glossy",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/glossy/glossy-star.webp",
+  "emoji": "⭐",
+  "svg": "star"
+ },
+ {
+  "id": "glossy-heart",
+  "name": "Heart",
+  "deck": "glossy",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/glossy/glossy-heart.webp",
+  "emoji": "❤️",
+  "svg": "heart"
+ },
+ {
+  "id": "glossy-leaf",
+  "name": "Leaf",
+  "deck": "glossy",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/glossy/glossy-leaf.webp",
+  "emoji": "🍃",
+  "svg": "leaf"
+ },
+ {
+  "id": "glossy-four-leaf-clover",
+  "name": "Four-leaf clover",
+  "deck": "glossy",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/glossy/glossy-four-leaf-clover.webp",
+  "emoji": "🍀",
+  "svg": "clover"
+ },
+ {
+  "id": "glossy-bird",
+  "name": "Bird",
+  "deck": "glossy",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/glossy/glossy-bird.webp",
+  "emoji": "🐦",
+  "svg": "bird"
+ },
+ {
+  "id": "glossy-car",
+  "name": "Car",
+  "deck": "glossy",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/glossy/glossy-car.webp",
+  "emoji": "🚗",
+  "svg": "car"
+ },
+ {
+  "id": "glossy-sun",
+  "name": "Sun",
+  "deck": "glossy",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/glossy/glossy-sun.webp",
+  "emoji": "🌞",
+  "svg": "sun"
+ },
+ {
+  "id": "glossy-moon",
+  "name": "Moon",
+  "deck": "glossy",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/glossy/glossy-moon.webp",
+  "emoji": "🌙",
+  "svg": "moon"
+ },
+ {
+  "id": "glossy-cloud",
+  "name": "Cloud",
+  "deck": "glossy",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/glossy/glossy-cloud.webp",
+  "emoji": "☁️",
+  "svg": "cloud"
+ },
+ {
+  "id": "glossy-flower",
+  "name": "Flower",
+  "deck": "glossy",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/glossy/glossy-flower.webp",
+  "emoji": "🌸",
+  "svg": "flower"
+ },
+ {
+  "id": "glossy-butterfly",
+  "name": "Butterfly",
+  "deck": "glossy",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/glossy/glossy-butterfly.webp",
+  "emoji": "🦋",
+  "svg": "butterfly"
+ },
+ {
+  "id": "glossy-fish",
+  "name": "Fish",
+  "deck": "glossy",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/glossy/glossy-fish.webp",
+  "emoji": "🐟",
+  "svg": "fish"
+ },
+ {
+  "id": "glossy-cat",
+  "name": "Cat",
+  "deck": "glossy",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/glossy/glossy-cat.webp",
+  "emoji": "🐱",
+  "svg": "cat"
+ },
+ {
+  "id": "glossy-apple",
+  "name": "Apple",
+  "deck": "glossy",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/glossy/glossy-apple.webp",
+  "emoji": "🍎",
+  "svg": "apple"
+ },
+ {
+  "id": "glossy-cherries",
+  "name": "Cherries",
+  "deck": "glossy",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/glossy/glossy-cherries.webp",
+  "emoji": "🍒",
+  "svg": "cherries"
+ },
+ {
+  "id": "glossy-ice-cream",
+  "name": "Ice cream",
+  "deck": "glossy",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/glossy/glossy-ice-cream.webp",
+  "emoji": "🍦",
+  "svg": "ice-cream"
+ },
+ {
+  "id": "glossy-cupcake",
+  "name": "Cupcake",
+  "deck": "glossy",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/glossy/glossy-cupcake.webp",
+  "emoji": "🧁",
+  "svg": "cupcake"
+ },
+ {
+  "id": "glossy-balloon",
+  "name": "Balloon",
+  "deck": "glossy",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/glossy/glossy-balloon.webp",
+  "emoji": "🎈",
+  "svg": "balloon"
+ },
+ {
+  "id": "glossy-key",
+  "name": "Key",
+  "deck": "glossy",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/glossy/glossy-key.webp",
+  "emoji": "🔑",
+  "svg": "key"
+ },
+ {
+  "id": "glossy-bell",
+  "name": "Bell",
+  "deck": "glossy",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/glossy/glossy-bell.webp",
+  "emoji": "🔔",
+  "svg": "bell"
+ },
+ {
+  "id": "glossy-crown",
+  "name": "Crown",
+  "deck": "glossy",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/glossy/glossy-crown.webp",
+  "emoji": "👑",
+  "svg": "crown"
+ },
+ {
+  "id": "glossy-rocket",
+  "name": "Rocket",
+  "deck": "glossy",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/glossy/glossy-rocket.webp",
+  "emoji": "🚀",
+  "svg": "rocket"
+ },
+ {
+  "id": "glossy-umbrella",
+  "name": "Umbrella",
+  "deck": "glossy",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/glossy/glossy-umbrella.webp",
+  "emoji": "☂️",
+  "svg": "umbrella"
+ },
+ {
+  "id": "glossy-mushroom",
+  "name": "Mushroom",
+  "deck": "glossy",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/glossy/glossy-mushroom.webp",
+  "emoji": "🍄",
+  "svg": "mushroom"
+ },
+ {
+  "id": "glossy-rainbow",
+  "name": "Rainbow",
+  "deck": "glossy",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/glossy/glossy-rainbow.webp",
+  "emoji": "🌈",
+  "svg": "rainbow"
+ },
+ {
+  "id": "glossy-gift",
+  "name": "Gift",
+  "deck": "glossy",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/glossy/glossy-gift.webp",
+  "emoji": "🎁",
+  "svg": "gift"
+ },
+ {
+  "id": "glossy-light-bulb",
+  "name": "Light bulb",
+  "deck": "glossy",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/glossy/glossy-light-bulb.webp",
+  "emoji": "💡",
+  "svg": "light-bulb"
+ },
+ {
+  "id": "glossy-diamond",
+  "name": "Diamond",
+  "deck": "glossy",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/glossy/glossy-diamond.webp",
+  "emoji": "💎",
+  "svg": "diamond"
+ },
+ {
+  "id": "glossy-magnifying-glass",
+  "name": "Magnifying glass",
+  "deck": "glossy",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/glossy/glossy-magnifying-glass.webp",
+  "emoji": "🔍",
+  "svg": "magnifier"
+ },
+ {
+  "id": "glossy-lollipop",
+  "name": "Lollipop",
+  "deck": "glossy",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/glossy/glossy-lollipop.webp",
+  "emoji": "🍭",
+  "svg": "lollipop"
+ },
+ {
+  "id": "glossy-anchor",
+  "name": "Anchor",
+  "deck": "glossy",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/glossy/glossy-anchor.webp",
+  "emoji": "⚓",
+  "svg": "anchor"
+ },
+ {
+  "id": "glossy-bonus-01",
+  "name": "Strawberry",
+  "deck": "glossy",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/glossy/glossy-bonus-01.webp",
+  "emoji": "🍓",
+  "svg": "strawberry"
+ },
+ {
+  "id": "glossy-bonus-02",
+  "name": "Banana",
+  "deck": "glossy",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/glossy/glossy-bonus-02.webp",
+  "emoji": "🍌",
+  "svg": "banana"
+ },
+ {
+  "id": "glossy-bonus-03",
+  "name": "Carrot",
+  "deck": "glossy",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/glossy/glossy-bonus-03.webp",
+  "emoji": "🥕",
+  "svg": "carrot"
+ },
+ {
+  "id": "glossy-bonus-04",
+  "name": "Tulip",
+  "deck": "glossy",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/glossy/glossy-bonus-04.webp",
+  "emoji": "🌷",
+  "svg": "tulip"
+ },
+ {
+  "id": "glossy-bonus-05",
+  "name": "Pine tree",
+  "deck": "glossy",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/glossy/glossy-bonus-05.webp",
+  "emoji": "🌲",
+  "svg": "pine-tree"
+ },
+ {
+  "id": "glossy-bonus-06",
+  "name": "House",
+  "deck": "glossy",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/glossy/glossy-bonus-06.webp",
+  "emoji": "🏠",
+  "svg": "house"
+ },
+ {
+  "id": "glossy-bonus-07",
+  "name": "Kite",
+  "deck": "glossy",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/glossy/glossy-bonus-07.webp",
+  "emoji": "🪁",
+  "svg": "kite"
+ },
+ {
+  "id": "glossy-bonus-08",
+  "name": "Sailboat",
+  "deck": "glossy",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/glossy/glossy-bonus-08.webp",
+  "emoji": "⛵",
+  "svg": "sailboat"
+ },
+ {
+  "id": "glossy-bonus-09",
+  "name": "Ladybug",
+  "deck": "glossy",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/glossy/glossy-bonus-09.webp",
+  "emoji": "🐞",
+  "svg": "ladybug"
+ },
+ {
+  "id": "glossy-bonus-10",
+  "name": "Rubber duck",
+  "deck": "glossy",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/glossy/glossy-bonus-10.webp",
+  "emoji": "🦆",
+  "svg": "rubber-duck"
+ },
+ {
+  "id": "glossy-bonus-11",
+  "name": "Music note",
+  "deck": "glossy",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/glossy/glossy-bonus-11.webp",
+  "emoji": "🎵",
+  "svg": "music-note"
+ },
+ {
+  "id": "glossy-bonus-12",
+  "name": "Lightning bolt",
+  "deck": "glossy",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/glossy/glossy-bonus-12.webp",
+  "emoji": "⚡",
+  "svg": "lightning-bolt"
+ },
+ {
+  "id": "glossy-bonus-13",
+  "name": "Cookie",
+  "deck": "glossy",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/glossy/glossy-bonus-13.webp",
+  "emoji": "🍪",
+  "svg": "cookie"
+ },
+ {
+  "id": "glossy-bonus-14",
+  "name": "Donut",
+  "deck": "glossy",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/glossy/glossy-bonus-14.webp",
+  "emoji": "🍩",
+  "svg": "donut"
+ },
+ {
+  "id": "glossy-bonus-15",
+  "name": "Owl",
+  "deck": "glossy",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/glossy/glossy-bonus-15.webp",
+  "emoji": "🦉",
+  "svg": "owl"
+ },
+ {
+  "id": "glossy-bonus-16",
+  "name": "Turtle",
+  "deck": "glossy",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/glossy/glossy-bonus-16.webp",
+  "emoji": "🐢",
+  "svg": "turtle"
+ },
+ {
+  "id": "glossy-bonus-17",
+  "name": "Whale",
+  "deck": "glossy",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/glossy/glossy-bonus-17.webp",
+  "emoji": "🐳",
+  "svg": "whale"
+ },
+ {
+  "id": "glossy-bonus-18",
+  "name": "Hot air balloon",
+  "deck": "glossy",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/glossy/glossy-bonus-18.webp",
+  "emoji": "🎐",
+  "svg": "hot-air-balloon"
+ },
+ {
+  "id": "glossy-bonus-19",
+  "name": "Trophy",
+  "deck": "glossy",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/glossy/glossy-bonus-19.webp",
+  "emoji": "🏆",
+  "svg": "trophy"
+ },
+ {
+  "id": "glossy-bonus-20",
+  "name": "Paint palette",
+  "deck": "glossy",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/glossy/glossy-bonus-20.webp",
+  "emoji": "🎨",
+  "svg": "paint-palette"
+ },
+ {
+  "id": "glossy-bonus-21",
+  "name": "Camera",
+  "deck": "glossy",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/glossy/glossy-bonus-21.webp",
+  "emoji": "📷",
+  "svg": "camera"
+ },
+ {
+  "id": "glossy-bonus-22",
+  "name": "Ringed planet",
+  "deck": "glossy",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/glossy/glossy-bonus-22.webp",
+  "emoji": "🪐",
+  "svg": "ringed-planet"
+ },
+ {
+  "id": "glossy-bonus-23",
+  "name": "Treasure chest",
+  "deck": "glossy",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/glossy/glossy-bonus-23.webp",
+  "emoji": "🧰",
+  "svg": "treasure-chest"
+ },
+ {
+  "id": "glossy-bonus-24",
+  "name": "Magic wand",
+  "deck": "glossy",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/glossy/glossy-bonus-24.webp",
+  "emoji": "🪄",
+  "svg": "magic-wand"
+ },
+ {
+  "id": "glossy-bonus-25",
+  "name": "Crystal ball",
+  "deck": "glossy",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/glossy/glossy-bonus-25.webp",
+  "emoji": "🔮",
+  "svg": "crystal-ball"
+ },
+ {
+  "id": "glossy-bonus-26",
+  "name": "Castle",
+  "deck": "glossy",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/glossy/glossy-bonus-26.webp",
+  "emoji": "🏰",
+  "svg": "castle"
+ },
+ {
+  "id": "glossy-bonus-27",
+  "name": "Pear",
+  "deck": "glossy",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/glossy/glossy-bonus-27.webp",
+  "emoji": "🍐",
+  "svg": "pear"
+ },
+ {
+  "id": "glossy-bonus-28",
+  "name": "Grapes",
+  "deck": "glossy",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/glossy/glossy-bonus-28.webp",
+  "emoji": "🍇",
+  "svg": "grapes"
+ },
+ {
+  "id": "glossy-bonus-29",
+  "name": "Watermelon",
+  "deck": "glossy",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/glossy/glossy-bonus-29.webp",
+  "emoji": "🍉",
+  "svg": "watermelon"
+ },
+ {
+  "id": "glossy-bonus-30",
+  "name": "Lemon",
+  "deck": "glossy",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/glossy/glossy-bonus-30.webp",
+  "emoji": "🍋",
+  "svg": "lemon"
+ },
+ {
+  "id": "glossy-bonus-31",
+  "name": "Pizza slice",
+  "deck": "glossy",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/glossy/glossy-bonus-31.webp",
+  "emoji": "🍕",
+  "svg": "pizza-slice"
+ },
+ {
+  "id": "glossy-bonus-32",
+  "name": "Pumpkin",
+  "deck": "glossy",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/glossy/glossy-bonus-32.webp",
+  "emoji": "🎃",
+  "svg": "pumpkin"
+ },
+ {
+  "id": "glossy-bonus-33",
+  "name": "Cactus",
+  "deck": "glossy",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/glossy/glossy-bonus-33.webp",
+  "emoji": "🌵",
+  "svg": "cactus"
+ },
+ {
+  "id": "glossy-bonus-34",
+  "name": "Frog",
+  "deck": "glossy",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/glossy/glossy-bonus-34.webp",
+  "emoji": "🐸",
+  "svg": "frog"
+ },
+ {
+  "id": "glossy-bonus-35",
+  "name": "Panda",
+  "deck": "glossy",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/glossy/glossy-bonus-35.webp",
+  "emoji": "🐼",
+  "svg": "panda"
+ },
+ {
+  "id": "glossy-bonus-36",
+  "name": "Rabbit",
+  "deck": "glossy",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/glossy/glossy-bonus-36.webp",
+  "emoji": "🐰",
+  "svg": "rabbit"
+ },
+ {
+  "id": "glossy-bonus-37",
+  "name": "Dog",
+  "deck": "glossy",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/glossy/glossy-bonus-37.webp",
+  "emoji": "🐶",
+  "svg": "dog"
+ },
+ {
+  "id": "glossy-bonus-38",
+  "name": "Bee",
+  "deck": "glossy",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/glossy/glossy-bonus-38.webp",
+  "emoji": "🐝",
+  "svg": "bee"
+ },
+ {
+  "id": "glossy-bonus-39",
+  "name": "Coffee mug",
+  "deck": "glossy",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/glossy/glossy-bonus-39.webp",
+  "emoji": "☕",
+  "svg": "mug"
+ },
+ {
+  "id": "glossy-bonus-40",
+  "name": "Book",
+  "deck": "glossy",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/glossy/glossy-bonus-40.webp",
+  "emoji": "📖",
+  "svg": "book"
+ },
+ {
+  "id": "glossy-bonus-41",
+  "name": "Wall clock",
+  "deck": "glossy",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/glossy/glossy-bonus-41.webp",
+  "emoji": "🕰️",
+  "svg": "clock"
+ },
+ {
+  "id": "glossy-bonus-42",
+  "name": "Pencil",
+  "deck": "glossy",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/glossy/glossy-bonus-42.webp",
+  "emoji": "✏️",
+  "svg": "pencil"
+ },
+ {
+  "id": "glossy-bonus-43",
+  "name": "Envelope",
+  "deck": "glossy",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/glossy/glossy-bonus-43.webp",
+  "emoji": "✉️",
+  "svg": "envelope"
+ },
+ {
+  "id": "glossy-bonus-44",
+  "name": "Sunflower",
+  "deck": "glossy",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/glossy/glossy-bonus-44.webp",
+  "emoji": "🌻",
+  "svg": "sunflower"
+ },
+ {
+  "id": "glossy-bonus-45",
+  "name": "Top hat",
+  "deck": "glossy",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/glossy/glossy-bonus-45.webp",
+  "emoji": "🎩",
+  "svg": "top-hat"
+ },
+ {
+  "id": "glossy-bonus-46",
+  "name": "Planet Earth",
+  "deck": "glossy",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/glossy/glossy-bonus-46.webp",
+  "emoji": "🌍",
+  "svg": "earth"
+ },
+ {
+  "id": "glossy-bonus-47",
+  "name": "Wizard hat",
+  "deck": "glossy",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/glossy/glossy-bonus-47.webp",
+  "emoji": "🧙",
+  "svg": "wizard-hat"
+ },
+ {
+  "id": "glossy-bonus-48",
+  "name": "Genie lamp",
+  "deck": "glossy",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/glossy/glossy-bonus-48.webp",
+  "emoji": "🪔",
+  "svg": "genie-lamp"
+ },
+ {
+  "id": "glossy-bonus-49",
+  "name": "Unicorn",
+  "deck": "glossy",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/glossy/glossy-bonus-49.webp",
+  "emoji": "🦄",
+  "svg": "unicorn"
  }
 ]

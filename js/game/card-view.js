@@ -1,5 +1,6 @@
 import { layoutCard, hitTest } from '../engine/layout.js';
 import { createRng } from '../engine/rng.js';
+import { setArt } from '../art/svg-art.js';
 import { ANIM, ART } from '../config.js';
 
 /*
@@ -75,7 +76,7 @@ export function createCardView(el, { onTap, itemsById, useArt = ART.enabled }) {
         if (useArt && item?.file) {
           const img = new Image(); img.src = `./${item.file}`; img.alt = item.name; img.draggable = false;
           art.append(img);
-        } else art.textContent = item?.emoji ?? '?';
+        } else setArt(art, item);
         node.append(art);
         el.append(node);
         return node;

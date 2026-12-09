@@ -1,5 +1,6 @@
 import { app } from '../state.js';
 import { el } from './modals.js';
+import { setArt } from '../art/svg-art.js';
 import { onTab, showTab, currentTab } from './nav.js';
 import { baseItems, isDeckOwned, looksOfKind, isSeasonal } from '../shop.js';
 import { claimFree, freeStatus, formatCountdown } from '../economy.js';
@@ -24,7 +25,7 @@ function deckCard(deck) {
   head.append(el('b', 'outlined', deck.name));
   if (isSeasonal(deck)) head.append(el('span', 'badge-season', 'Seasonal'));
   const samples = el('div', 'dc-samples');
-  baseItems(app.items, deck.id).slice(0, 6).forEach((i) => samples.append(el('span', '', i.emoji)));
+  baseItems(app.items, deck.id).slice(0, 6).forEach((i) => { const s = el('span'); setArt(s, i); samples.append(s); });
   const foot = el('div', 'dc-foot');
   if (owned) foot.append(el('span', 'owned-tag', 'Owned'));
   else {

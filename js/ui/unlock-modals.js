@@ -1,4 +1,5 @@
 import { PRICES } from '../config.js';
+import { setArt } from '../art/svg-art.js';
 import { app } from '../state.js';
 import { el, button, openModal, closeModal } from './modals.js';
 import { buyDeck, buyObject, buyLook, equipLook, setActiveDeck, setAvatar, canAfford } from '../shop.js';
@@ -10,7 +11,7 @@ import { vibrate } from '../haptics.js';
 export function openPurchase(item) {
   openModal('Unlock', (m) => {
     const save = app.store.get();
-    const art = el('div', `unlock-art r-${item.rarity}`, item.emoji);
+    const art = el('div', `unlock-art r-${item.rarity}`); setArt(art, item);
     const missing = item.price - save.coins;
     const buy = button(missing > 0 ? `Need ${missing} more` : `Buy  ${item.price}`, 'reward-btn', () => {
       let ok = false;
@@ -43,11 +44,11 @@ export function openUnlocked(what) {
     const art = el('div', 'unlock-art bounce');
     let name = '', equipLabel = '', equip;
     if (what.kind === 'deck') {
-      art.textContent = app.items.find((i) => i.deck === what.deck.id)?.emoji ?? '🃏';
+      setArt(art, app.items.find((i) => i.deck === what.deck.id));
       name = `${what.deck.name} deck`; equipLabel = 'Equip deck';
       equip = (d) => setActiveDeck(d, what.deck.id);
     } else if (what.kind === 'object') {
-      art.textContent = what.item.emoji; art.classList.add(`r-${what.item.rarity}`);
+      setArt(art, what.item); art.classList.add(`r-${what.item.rarity}`);
       name = what.item.name; equipLabel = 'Equip as avatar';
       equip = (d) => setAvatar(d, what.item.id);
     } else {

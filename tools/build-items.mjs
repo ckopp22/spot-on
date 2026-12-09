@@ -16,13 +16,17 @@ const base = {
   space: pairs('astronaut 🧑‍🚀|astronaut helmet ⛑️|rocket 🚀|Saturn 🪐|Earth 🌍|Moon 🌙|Sun ☀️|comet ☄️|UFO 🛸|alien 👽|satellite 🛰️|space shuttle 🛩️|Mars rover 🚙|telescope 🔭|space station 🏢|meteor 🌠|galaxy 🌌|Mars 🔴|Jupiter 🟠|Neptune 🔵|shooting star 💫|ray gun 🔫|flag on the Moon 🚩|launch tower 🗼|space food tube 🧃|constellation ✨|asteroid 🪨|nebula 🌫️|space dog 🐕|jetpack 🎒|black hole ⚫'),
   animals: pairs('lion 🦁|elephant 🐘|giraffe 🦒|zebra 🦓|monkey 🐒|panda 🐼|koala 🐨|kangaroo 🦘|fox 🦊|wolf 🐺|rabbit 🐰|frog 🐸|turtle 🐢|parrot 🦜|flamingo 🦩|dolphin 🐬|whale 🐳|octopus 🐙|shark 🦈|crab 🦀|butterfly 🦋|bee 🐝|ladybug 🐞|snail 🐌|snake 🐍|hedgehog 🦔|pig 🐷|cow 🐮|sloth 🦥|tiger 🐯|penguin 🐧'),
 };
+// Glossy deck: original vector art (js/art/svg-art.js). Key = SVG_ART key, emoji = fallback only.
+const glossy = pairs('star ⭐|heart ❤️|leaf 🍃|four-leaf clover 🍀|bird 🐦|car 🚗|sun 🌞|moon 🌙|cloud ☁️|flower 🌸|butterfly 🦋|fish 🐟|cat 🐱|apple 🍎|cherries 🍒|ice cream 🍦|cupcake 🧁|balloon 🎈|key 🔑|bell 🔔|crown 👑|rocket 🚀|umbrella ☂️|mushroom 🍄|rainbow 🌈|gift 🎁|light bulb 💡|diamond 💎|magnifying glass 🔍|lollipop 🍭|anchor ⚓');
+const glossyKeys = ['star','heart','leaf','clover','bird','car','sun','moon','cloud','flower','butterfly','fish','cat','apple','cherries','ice-cream','cupcake','balloon','key','bell','crown','rocket','umbrella','mushroom','rainbow','gift','light-bulb','diamond','magnifier','lollipop','anchor'];
+base.glossy = glossy;
 const classicUnlock = [
   ['ice cream cone','🍦','common'],['popcorn','🍿','common'],['cookie','🍪','common'],['lollipop','🍭','common'],
   ['sunglasses','🕶️','common'],['wristwatch','⌚','common'],['paintbrush','🖌️','common'],['microphone','🎤','common'],
   ['drum','🥁','common'],['trumpet','🎺','common'],['yo-yo','🪀','common'],['rubber boot','🥾','common'],
   ['bowling pin','🎳','rare'],['dice','🎲','rare'],['chess knight','♞','rare'],['lantern','🏮','rare'],
   ['compass','🧭','rare'],['hourglass','⏳','rare'],['treasure chest','🧰','epic'],['top hat','🎩','epic'],
-  ['magic wand','🪄','epic'],['piggy bank','🐷','epic'],['toaster','🍞','rare'],['roller skate','🛼','rare'],
+  ['piggy bank','🐷','epic'],['toaster','🍞','rare'],['roller skate','🛼','rare'],
 ];
 // Themed decks: 26 bonus objects each (14 common, 8 rare, 4 epic). Ids stay `<deck>-bonus-NN` so saves keep working.
 const bonus = {
@@ -32,7 +36,19 @@ const bonus = {
   space: pairs('Venus 🟡|Mercury 🟤|Uranus 🟣|glowing star 🌟|new moon 🌑|full moon 🌕|half moon 🌗|sunrise 🌅|sun face 🌞|moon face 🌝|Earth Asia 🌏|spiral storm 🌀|satellite dish 📡|radio 📻|control panel 🎛️|robot 🤖|microscope 🔬|atom ⚛️|DNA 🧬|magnet 🧲|battery 🔋|light bulb 💡|rocket fire 🔥|space fireworks 🎆|moon rock 💎|pixel alien 👾'),
   animals: pairs('dog 🐶|cat 🐱|mouse 🐭|hamster 🐹|bear 🐻|horse 🐴|unicorn 🦄|chicken 🐔|duck 🦆|owl 🦉|eagle 🦅|bat 🦇|gorilla 🦍|camel 🐫|rhino 🦏|hippo 🦛|crocodile 🐊|lizard 🦎|dragon 🐉|fish 🐟|tropical fish 🐠|squid 🦑|lobster 🦞|spider 🕷️|scorpion 🦂|swan 🦢'),
 };
-const bonusRarity = (i) => (i < 14 ? 'common' : i < 22 ? 'rare' : 'epic');
+// 26 bonus objects (14 common, 8 rare, 4 epic), same order as the keys.
+bonus.glossy = pairs('strawberry 🍓|banana 🍌|carrot 🥕|tulip 🌷|pine tree 🌲|house 🏠|kite 🪁|sailboat ⛵|ladybug 🐞|rubber duck 🦆|music note 🎵|lightning bolt ⚡|cookie 🍪|donut 🍩|owl 🦉|turtle 🐢|whale 🐳|hot air balloon 🎐|trophy 🏆|paint palette 🎨|camera 📷|ringed planet 🪐|treasure chest 🧰|magic wand 🪄|crystal ball 🔮|castle 🏰');
+const glossyBonusKeys = ['strawberry','banana','carrot','tulip','pine-tree','house','kite','sailboat','ladybug','rubber-duck','music-note','lightning-bolt','cookie','donut','owl','turtle','whale','hot-air-balloon','trophy','paint-palette','camera','ringed-planet','treasure-chest','magic-wand','crystal-ball','castle'];
+// Second batch: 23 more bonus objects per themed deck (12 common, 7 rare, 4 epic), so every deck reaches 80 objects.
+bonus.camping.push(...pairs('campsite 🏕️|mountain sunrise 🌄|scarf 🧣|ball cap 🧢|sandwich 🥪|coffee ☕|canned beans 🥫|beaver 🦫|hedgehog 🦔|otter 🦦|bandage 🩹|fire extinguisher 🧯|pickup truck 🛻|thermometer 🌡️|hamburger 🍔|pancakes 🥞|bacon 🥓|pie 🥧|wolf 🐺|fox 🦊|eagle 🦅|duck 🦆|snake 🐍'));
+bonus.sports.push(...pairs('snowboarder 🏂|yoga pose 🧘|rower 🚣|diving mask 🤿|running shirt 🎽|parachute 🪂|boomerang 🪃|canoe 🛶|ticket 🎫|bicycle 🚲|scooter 🛴|bow and arrow 🏹|fishing rod 🎣|skier ⛷️|runner 🏃|mountain biker 🚵|medal 🎖️|cap 🧢|sunglasses 🕶️|juice box 🧃|apple 🍎|banana 🍌|orange 🍊'));
+bonus.christmas.push(...pairs('clinking glasses 🥂|champagne 🍾|walnut 🥜|orange 🍊|apple 🍎|cake slice 🍰|teapot 🫖|service bell 🛎️|scroll 📜|pinata 🪅|carousel 🎠|ferris wheel 🎡|village 🏘️|church ⛪|camel 🐪|violin 🎻|piano 🎹|accordion 🪗|drum 🥁|sparkles ✨|snow cloud 🌨️|wine 🍷|carrot 🥕'));
+bonus.space.push(...pairs('test tube 🧪|flask ⚗️|laptop 💻|desktop computer 🖥️|pager 📟|joystick 🕹️|robot arm 🦾|flashlight 🔦|helicopter 🚁|airplane ✈️|ice cube 🧊|volcano 🌋|alarm clock ⏰|night city 🌃|crystal ball 🔮|star ⭐|clipboard 📋|map 🗺️|compass 🧭|hourglass ⏳|camera 📷|coin 🪙|thermometer 🌡️'));
+bonus.animals.push(...pairs('bird 🐦|peacock 🦚|rooster 🐓|turkey 🦃|dove 🕊️|skunk 🦨|badger 🦡|raccoon 🦝|deer 🦌|bison 🦬|ox 🐂|sheep 🐑|goat 🐐|llama 🦙|boar 🐗|cricket 🦗|jellyfish 🪼|seal 🦭|blowfish 🐡|poodle 🐩|racehorse 🐎|black cat 🐈‍⬛|water buffalo 🐃'));
+bonus.glossy.push(...pairs('pear 🍐|grapes 🍇|watermelon 🍉|lemon 🍋|pizza slice 🍕|pumpkin 🎃|cactus 🌵|frog 🐸|panda 🐼|rabbit 🐰|dog 🐶|bee 🐝|coffee mug ☕|book 📖|wall clock 🕰️|pencil ✏️|envelope ✉️|sunflower 🌻|top hat 🎩|planet Earth 🌍|wizard hat 🧙|genie lamp 🪔|unicorn 🦄'));
+glossyBonusKeys.push('pear','grapes','watermelon','lemon','pizza-slice','pumpkin','cactus','frog','panda','rabbit','dog','bee','mug','book','clock','pencil','envelope','sunflower','top-hat','earth','wizard-hat','genie-lamp','unicorn');
+// First 26 keep their original split (saves rely on it); the second batch of 23 is 12 / 7 / 4.
+const bonusRarity = (i) => (i < 26 ? (i < 14 ? 'common' : i < 22 ? 'rare' : 'epic') : i < 38 ? 'common' : i < 45 ? 'rare' : 'epic');
 
 const decks = [
   { id: 'classic',   name: 'Classic',   price: 0,   accent: '#1F63F0', effect: 'sparkles',   baseCount: 57 },
@@ -41,6 +57,7 @@ const decks = [
   { id: 'christmas', name: 'Christmas', price: 300, accent: '#D62F3A', effect: 'snowflakes', baseCount: 31 },
   { id: 'space',     name: 'Space',     price: 400, accent: '#5B3FD6', effect: 'stars',      baseCount: 31 },
   { id: 'animals',   name: 'Animals',   price: 400, accent: '#FFB22C', effect: 'paws',       baseCount: 31 },
+  { id: 'glossy',    name: 'Kids',      price: 400, accent: '#E8458B', effect: 'sparkles',   baseCount: 31 },
 ];
 
 const item = (deck, id, name, emoji, rarity) => ({
@@ -51,11 +68,11 @@ const item = (deck, id, name, emoji, rarity) => ({
 const items = [];
 for (const d of decks) {
   if (base[d.id].length !== d.baseCount) throw new Error(`${d.id} base count ${base[d.id].length}`);
-  base[d.id].forEach(([n, e]) => items.push(item(d.id, slug(n), cap(n), e, 'base')));
+  base[d.id].forEach(([n, e], i) => { const it = item(d.id, slug(n), cap(n), e, 'base'); if (d.id === 'glossy') it.svg = glossyKeys[i]; items.push(it); });
   if (d.id === 'classic') classicUnlock.forEach(([n, e, r]) => items.push(item('classic', slug(n), cap(n), e, r)));
-  else {
-    if (bonus[d.id].length !== 26) throw new Error(`${d.id} needs 26 bonus objects`);
-    bonus[d.id].forEach(([n, e], i) => items.push(item(d.id, `bonus-${String(i + 1).padStart(2, '0')}`, cap(n), e, bonusRarity(i))));
+  else if (bonus[d.id]) {
+    if (bonus[d.id].length !== 49) throw new Error(`${d.id} needs 49 bonus objects`);
+    bonus[d.id].forEach(([n, e], i) => { const it = item(d.id, `bonus-${String(i + 1).padStart(2, '0')}`, cap(n), e, bonusRarity(i)); if (d.id === 'glossy') it.svg = glossyBonusKeys[i]; items.push(it); });
   }
 }
 

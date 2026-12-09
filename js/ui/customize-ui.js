@@ -1,5 +1,6 @@
 import { app } from '../state.js';
 import { el } from './modals.js';
+import { setArt } from '../art/svg-art.js';
 import { onTab, showTab, currentTab } from './nav.js';
 import { deckItems, isItemUnlocked, looksOfKind, setActiveDeck, equipLook } from '../shop.js';
 import { deckProgress, newItemIds, markSeen } from '../collection.js';
@@ -26,7 +27,7 @@ function decksView(host) {
     c.style.setProperty('--accent', d.accent);
     const head = el('div', 'dc-head'); head.append(el('b', 'outlined', d.name), el('span', 'owned-tag', d.id === save.activeDeck ? 'Active' : 'Tap to equip'));
     const samples = el('div', 'dc-samples');
-    deckItems(app.items, d.id).filter((i) => isItemUnlocked(save, i.id)).slice(0, 6).forEach((i) => samples.append(el('span', '', i.emoji)));
+    deckItems(app.items, d.id).filter((i) => isItemUnlocked(save, i.id)).slice(0, 6).forEach((i) => { const s = el('span'); setArt(s, i); samples.append(s); });
     c.append(head, samples, el('p', 'hint', `${p.have} / ${p.total} objects`));
     c.addEventListener('pointerdown', () => app.store.update((s) => { setActiveDeck(s, d.id); }));
     host.append(c);

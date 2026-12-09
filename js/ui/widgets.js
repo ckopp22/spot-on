@@ -1,4 +1,5 @@
 import { el } from './modals.js';
+import { setArt } from '../art/svg-art.js';
 
 // Segmented tab bar.
 export function renderTabs(tabs, current, onPick) {
@@ -21,7 +22,7 @@ export function priceTag(n) {
 export function itemCell(item, { locked = false, isNew = false, onTap } = {}) {
   const c = el('button', `item-cell r-${item.rarity}${locked ? ' locked' : ''}`);
   c.setAttribute('aria-label', item.name);
-  c.append(el('span', 'item-art', item.emoji));
+  const art = el('span', 'item-art'); setArt(art, item); c.append(art);
   if (locked) c.append(priceTag(item.price));
   if (isNew) c.append(el('i', 'new-dot'));
   if (onTap) c.addEventListener('pointerdown', onTap);

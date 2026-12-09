@@ -17,20 +17,20 @@ const classicBase = items.filter((i) => i.deck === 'classic' && i.rarity === 'ba
 const fresh = (coins = 100) => { const s = defaultSave(classicBase); s.coins = coins; return s; };
 
 test('data: counts, rarity split, unique emoji per deck, prices', () => {
-  assert.equal(items.length, 81 + 5 * 57);
+  assert.equal(items.length, 80 + 6 * 80);
   for (const d of decks) {
     const mine = items.filter((i) => i.deck === d.id);
-    assert.equal(mine.length, d.id === 'classic' ? 81 : 57);
+    assert.equal(mine.length, d.id === 'classic' ? 80 : 80);
     assert.equal(mine.filter((i) => i.rarity === 'base').length, d.baseCount);
     assert.equal(new Set(mine.map((i) => i.emoji)).size, mine.length);
     assert.equal(new Set(mine.map((i) => i.name)).size, mine.length, 'unique names');
     assert.ok(mine.every((i) => !/bonus/i.test(i.name)), 'no placeholder names');
     const extra = mine.filter((i) => i.rarity !== 'base');
     const n = (r) => extra.filter((i) => i.rarity === r).length;
-    assert.deepEqual(d.id === 'classic' ? [12, 8, 4] : [14, 8, 4], [n('common'), n('rare'), n('epic')]);
+    assert.deepEqual(d.id === 'classic' ? [12, 8, 3] : [26, 15, 8], [n('common'), n('rare'), n('epic')]);
     extra.forEach((i) => assert.equal(i.price, PRICES[i.rarity]));
   }
-  assert.deepEqual(['camping', 'sports', 'christmas', 'space', 'animals'].map((id) => deck(id).price), [300, 300, 300, 400, 400]);
+  assert.deepEqual(['camping', 'sports', 'christmas', 'space', 'animals', 'glossy'].map((id) => deck(id).price), [300, 300, 300, 400, 400, 400]);
 });
 
 test('buying a deck: needs coins, adds 31 base objects, atomic', () => {
@@ -55,12 +55,12 @@ test('a bought deck can be equipped and plays with 6 objects per card', () => {
   assert.equal(createDealer(pool, createRng(1)).perCard, 6);
 });
 
-test('unlocking 26 bonus objects makes a themed deck denser (8 per card)', () => {
+test('unlocking every bonus object makes a themed deck denser (8 per card)', () => {
   const s = fresh(100000);
   shop.buyDeck(s, deck('animals'), items);
   for (const i of shop.lockedObjects(s, items).filter((x) => x.deck === 'animals')) assert.ok(shop.buyObject(s, i));
   const pool = items.filter((i) => i.deck === 'animals' && s.unlockedItems.includes(i.id)).map((i) => i.id);
-  assert.equal(pool.length, 57);
+  assert.equal(pool.length, 80);
   assert.equal(createDealer(pool, createRng(1)).perCard, 8);
 });
 
@@ -78,14 +78,14 @@ test('objects: price check, owned deck only, no double buy', () => {
 test('mystery object: random locked object from the active deck, 40 coins, ends when none left', () => {
   const s = fresh(10000);
   const seen = new Set();
-  for (let n = 0; n < 24; n++) {
+  for (let n = 0; n < 23; n++) {
     const got = shop.buyMystery(s, items, createRng(n + 1));
     assert.ok(got && got.deck === 'classic' && got.rarity !== 'base' && !seen.has(got.id));
     seen.add(got.id);
   }
-  assert.equal(s.coins, 10000 - 24 * PRICES.mystery);
+  assert.equal(s.coins, 10000 - 23 * PRICES.mystery);
   assert.equal(shop.buyMystery(s, items, createRng(1)), null, 'none left');
-  assert.equal(deckProgress(s, items, 'classic').have, 81);
+  assert.equal(deckProgress(s, items, 'classic').have, 80);
   const poor = fresh(39);
   assert.equal(shop.buyMystery(poor, items, createRng(1)), null);
   assert.equal(poor.coins, 39);
@@ -106,7 +106,7 @@ test('looks: buy then equip, only owned can be equipped', () => {
 
 test('collection: progress and NEW dots', () => {
   const s = fresh(1000);
-  assert.deepEqual(deckProgress(s, items, 'classic'), { have: 57, total: 81 });
+  assert.deepEqual(deckProgress(s, items, 'classic'), { have: 57, total: 80 });
   assert.deepEqual(newItemIds(s, items), []);
   const obj = items.find((i) => i.deck === 'classic' && i.rarity === 'common');
   shop.buyObject(s, obj);
