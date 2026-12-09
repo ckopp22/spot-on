@@ -1,16 +1,14 @@
-import { PRICES } from '../config.js';
 import { app } from '../state.js';
 import { el } from './modals.js';
 import { onTab, showTab, currentTab } from './nav.js';
-import { baseItems, isDeckOwned, lockedObjects, looksOfKind, buyMystery, isSeasonal } from '../shop.js';
+import { baseItems, isDeckOwned, looksOfKind, isSeasonal } from '../shop.js';
 import { claimFree, freeStatus, formatCountdown } from '../economy.js';
-import { createRng } from '../engine/rng.js';
-import { openPurchase, openUnlocked, purchaseDeck, purchaseLook } from './unlock-modals.js';
-import { renderTabs, priceTag, itemCell } from './widgets.js';
+import { purchaseDeck, purchaseLook } from './unlock-modals.js';
+import { renderTabs, priceTag } from './widgets.js';
 import { toast } from './screens.js';
 import { play } from '../audio.js';
 
-const TABS = [{ id: 'decks', label: 'Decks' }, { id: 'objects', label: 'Objects' }, { id: 'looks', label: 'Looks' }, { id: 'coins', label: 'Free coins' }];
+const TABS = [{ id: 'decks', label: 'Decks' }, { id: 'looks', label: 'Looks' }, { id: 'coins', label: 'Free coins' }];
 let tab = 'decks';
 
 const screen = () => document.querySelector('[data-screen="shop"]');
@@ -38,28 +36,6 @@ function deckCard(deck) {
   }
   c.append(head, samples, foot);
   return c;
-}
-
-function objectsView(host) {
-  const save = app.store.get();
-  const locked = lockedObjects(save, app.items);
-  const activeLocked = locked.filter((i) => i.deck === save.activeDeck).length;
-  const mystery = el('button', 'btn3d mystery-btn');
-  mystery.append(el('span', '', '🎁 Mystery Object  '), priceTag(PRICES.mystery));
-  mystery.disabled = !activeLocked || save.coins < PRICES.mystery;
-  mystery.addEventListener('pointerdown', (e) => {
-    e.preventDefault();
-    if (mystery.disabled) return;
-    let got = null;
-    app.store.update((d) => { got = buyMystery(d, app.items, createRng()); });
-    if (got) openUnlocked({ kind: 'object', item: got });
-  });
-  host.append(mystery,
-    el('p', 'hint', activeLocked ? `Random locked object from your ${app.decks.find((d) => d.id === save.activeDeck).name} deck` : 'Nothing left to unlock in your active deck'));
-  if (!locked.length) { host.append(el('p', 'hint', 'You own every object. Nice!')); return; }
-  const grid = el('div', 'item-grid');
-  locked.forEach((i) => grid.append(itemCell(i, { locked: true, onTap: () => openPurchase(i) })));
-  host.append(grid);
 }
 
 function looksView(host) {
@@ -103,7 +79,6 @@ export function render() {
   const keep = host.scrollTop;
   host.replaceChildren();
   if (tab === 'decks') app.decks.forEach((d) => host.append(deckCard(d)));
-  else if (tab === 'objects') objectsView(host);
   else if (tab === 'looks') looksView(host);
   else coinsView(host);
   host.scrollTop = keep;
