@@ -21,8 +21,8 @@
 .obj.pulse .obj-art { animation: pulse var(--pulse-ms, 300ms) ease-out; }
 .obj.pulse::after { content: ''; position: absolute; inset: -12%; border-radius: 50%; box-shadow: 0 0 0 calc(4 * var(--u)) #ffd24a, 0 0 calc(18 * var(--u)) #ffd24a; animation: glow var(--pulse-ms, 300ms) ease-out forwards; }
 .obj.reveal { z-index: 3; }
-.obj.reveal .obj-art { animation: reveal .45s ease-out forwards; }
-.obj.reveal::after { content: ''; position: absolute; inset: -14%; border-radius: 50%; box-shadow: 0 0 0 calc(4 * var(--u)) #ffd24a, 0 0 calc(18 * var(--u)) #ffd24a; animation: reveal .45s ease-out forwards; }
+.obj.reveal .obj-art { animation: reveal .9s ease-out forwards; }
+.obj.reveal::after { content: ''; position: absolute; inset: -14%; border-radius: 50%; box-shadow: 0 0 0 calc(4 * var(--u)) #ffd24a, 0 0 calc(18 * var(--u)) #ffd24a; animation: reveal .9s ease-out forwards; }
 @keyframes reveal { from { transform: scale(1); } to { transform: scale(1.8); } }
 @keyframes pulse { 0% { transform: scale(1); } 40% { transform: scale(1.25); } 100% { transform: scale(1); } }
 @keyframes glow { from { opacity: 1; } to { opacity: 0; transform: scale(1.3); } }
