@@ -27,7 +27,7 @@
 .deck-chip { position: absolute; left: 50%; top: calc((282 + var(--st)) * var(--u)); transform: translateX(-50%); height: calc(28 * var(--u)); padding: 0 calc(14 * var(--u)) 0 calc(8 * var(--u)); border-radius: 99px; background: #0a2f8f99; border: calc(2 * var(--u)) solid #5aa0ff; font-size: calc(16 * var(--u)); display: flex; align-items: center; gap: calc(6 * var(--u)); white-space: nowrap; }
 .deck-chip i { width: calc(14 * var(--u)); height: calc(14 * var(--u)); border-radius: 50%; background: #1F63F0; border: calc(2 * var(--u)) solid #fff; }
 
-.mode-panel { position: absolute; left: calc(49 * var(--u)); width: calc(295 * var(--u)); height: calc(101 * var(--u)); border-radius: calc(12 * var(--u)); border: calc(3 * var(--u)) solid; box-shadow: 0 calc(5 * var(--u)) calc(8 * var(--u)) #0004; overflow: hidden; transform: scale(var(--pk)); transform-origin: 50% 0; }
+.mode-panel { position: absolute; left: calc(50% - 147.5 * var(--u));   /* centered on any screen width */ width: calc(295 * var(--u)); height: calc(101 * var(--u)); border-radius: calc(12 * var(--u)); border: calc(3 * var(--u)) solid; box-shadow: 0 calc(5 * var(--u)) calc(8 * var(--u)) #0004; overflow: hidden; transform: scale(var(--pk)); transform-origin: 50% 0; }
 .mode-panel::before { content: ''; position: absolute; inset: 0; background: repeating-linear-gradient(-62deg, #fff0 0 calc(34 * var(--u)), #ffffff14 calc(34 * var(--u)) calc(68 * var(--u))); }
 .mode-panel > * { position: absolute; }
 .mode-panel h2 { font-size: calc(32 * var(--u)); }
@@ -51,7 +51,7 @@
 .nav-btn {
   --c1: #ff7a89; --c2: #d93a4f; --lip: #8d1f31; --w: 74; --cx: 55;
   position: absolute; bottom: calc(40 * var(--u) + env(safe-area-inset-bottom)); pointer-events: auto;
-  width: calc(var(--w) * var(--u)); height: calc(var(--w) * var(--u)); left: calc((var(--cx) - var(--w) / 2) * var(--u)); border-radius: 50%;
+  width: calc(var(--w) * var(--u)); height: calc(var(--w) * var(--u)); left: calc(50% + (var(--cx) - 196.5 - var(--w) / 2) * var(--u)); border-radius: 50%;
   background: radial-gradient(circle at 50% 28%, var(--c1), var(--c2) 75%); border: calc(3 * var(--u)) solid #fff5;
   box-shadow: 0 calc(7 * var(--u)) 0 var(--lip), 0 calc(10 * var(--u)) calc(12 * var(--u)) #0004; display: grid; place-items: center;
   transition: width var(--nav-ms), height var(--nav-ms), left var(--nav-ms), bottom var(--nav-ms), transform var(--btn-ms);
