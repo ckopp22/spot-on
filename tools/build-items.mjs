@@ -20,6 +20,16 @@ const base = {
 const glossy = pairs('star ⭐|heart ❤️|leaf 🍃|four-leaf clover 🍀|bird 🐦|car 🚗|sun 🌞|moon 🌙|cloud ☁️|flower 🌸|butterfly 🦋|fish 🐟|cat 🐱|apple 🍎|cherries 🍒|ice cream 🍦|cupcake 🧁|balloon 🎈|key 🔑|bell 🔔|crown 👑|rocket 🚀|umbrella ☂️|mushroom 🍄|rainbow 🌈|gift 🎁|light bulb 💡|diamond 💎|magnifying glass 🔍|lollipop 🍭|anchor ⚓');
 const glossyKeys = ['star','heart','leaf','clover','bird','car','sun','moon','cloud','flower','butterfly','fish','cat','apple','cherries','ice-cream','cupcake','balloon','key','bell','crown','rocket','umbrella','mushroom','rainbow','gift','light-bulb','diamond','magnifier','lollipop','anchor'];
 base.glossy = glossy;
+// Original deck: Gemini-drawn art sliced by tools/slice-sheets.py into assets/items/original (item.art = 'img').
+const originalBase = pairs('frog 🐸|watermelon 🍉|banana 🍌|penguin 🐧|carrot 🥕|owl 🦉|birthday cake 🎂|hamburger 🍔|panda 🐼|mushroom 🍄|football 🏈|teddy bear 🧸|pineapple 🍍|turtle 🐢|kite 🪁|acorn 🌰|gift 🎁|bee 🐝|apple 🍎|rubber duck 🦆|heart ❤️|soccer ball ⚽|ice cream cone 🍦|alarm clock ⏰|ladybug 🐞|tree 🌳|cheese 🧀|pizza slice 🍕|butterfly 🦋|cat 🐱|dog 🐶');
+// Bonus order follows bonusRarity: 14 common, 8 rare, 4 epic, then 12 common, 7 rare, 4 epic.
+const originalBonus = pairs('sunglasses 🕶️|lightning bolt ⚡|strawberry 🍓|red balloon 🎈|umbrella ☂️|bicycle 🚲|guitar 🎸|spider 🕷️|red car 🚗|target 🎯|dolphin 🐬|campfire 🔥|cactus 🌵|rainbow 🌈'
+  + '|pirate hat 🏴‍☠️|fire truck 🚒|gold medal 🏅|compass 🧭|hourglass ⏳|windmill 🌾|microphone 🎤|high heel 👠'
+  + '|diamond 💎|helicopter 🚁|steam train 🚂|treasure chest 🧰'
+  + '|magnifying glass 🔍|horseshoe 🧲|paint palette 🎨|rocket 🚀|binoculars 🥽|whale 🐳|light bulb 💡|hot air balloon 🎐|chef hat 👨‍🍳|watering can 🚿|teapot 🫖|pretzel 🥨'
+  + '|sailboat ⛵|chameleon 🦎|telescope 🔭|saxophone 🎷|pocket watch ⌚|anchor ⚓|skull and crossbones ☠️'
+  + '|lighthouse 🗼|magic wand 🪄|crown 👑|golden key 🔑');
+base.original = originalBase;
 const classicUnlock = [
   ['ice cream cone','🍦','common'],['popcorn','🍿','common'],['cookie','🍪','common'],['lollipop','🍭','common'],
   ['sunglasses','🕶️','common'],['wristwatch','⌚','common'],['paintbrush','🖌️','common'],['microphone','🎤','common'],
@@ -48,6 +58,7 @@ bonus.animals.push(...pairs('bird 🐦|peacock 🦚|rooster 🐓|turkey 🦃|dov
 bonus.glossy.push(...pairs('pear 🍐|grapes 🍇|watermelon 🍉|lemon 🍋|pizza slice 🍕|pumpkin 🎃|cactus 🌵|frog 🐸|panda 🐼|rabbit 🐰|dog 🐶|bee 🐝|coffee mug ☕|book 📖|wall clock 🕰️|pencil ✏️|envelope ✉️|sunflower 🌻|top hat 🎩|planet Earth 🌍|wizard hat 🧙|genie lamp 🪔|unicorn 🦄'));
 glossyBonusKeys.push('pear','grapes','watermelon','lemon','pizza-slice','pumpkin','cactus','frog','panda','rabbit','dog','bee','mug','book','clock','pencil','envelope','sunflower','top-hat','earth','wizard-hat','genie-lamp','unicorn');
 // First 26 keep their original split (saves rely on it); the second batch of 23 is 12 / 7 / 4.
+bonus.original = originalBonus;
 const bonusRarity = (i) => (i < 26 ? (i < 14 ? 'common' : i < 22 ? 'rare' : 'epic') : i < 38 ? 'common' : i < 45 ? 'rare' : 'epic');
 
 const decks = [
@@ -58,6 +69,7 @@ const decks = [
   { id: 'space',     name: 'Space',     price: 400, accent: '#5B3FD6', effect: 'stars',      baseCount: 31 },
   { id: 'animals',   name: 'Animals',   price: 400, accent: '#FFB22C', effect: 'paws',       baseCount: 31 },
   { id: 'glossy',    name: 'Kids',      price: 400, accent: '#E8458B', effect: 'sparkles',   baseCount: 31 },
+  { id: 'original', name: 'Original', price: 400, accent: '#2FA8A0', effect: 'sparkles',   baseCount: 31 },
 ];
 
 const item = (deck, id, name, emoji, rarity) => ({
@@ -68,11 +80,11 @@ const item = (deck, id, name, emoji, rarity) => ({
 const items = [];
 for (const d of decks) {
   if (base[d.id].length !== d.baseCount) throw new Error(`${d.id} base count ${base[d.id].length}`);
-  base[d.id].forEach(([n, e], i) => { const it = item(d.id, slug(n), cap(n), e, 'base'); if (d.id === 'glossy') it.svg = glossyKeys[i]; items.push(it); });
+  base[d.id].forEach(([n, e], i) => { const it = item(d.id, slug(n), cap(n), e, 'base'); if (d.id === 'glossy') it.svg = glossyKeys[i]; if (d.id === 'original') it.art = 'img'; items.push(it); });
   if (d.id === 'classic') classicUnlock.forEach(([n, e, r]) => items.push(item('classic', slug(n), cap(n), e, r)));
   else if (bonus[d.id]) {
     if (bonus[d.id].length !== 49) throw new Error(`${d.id} needs 49 bonus objects`);
-    bonus[d.id].forEach(([n, e], i) => { const it = item(d.id, `bonus-${String(i + 1).padStart(2, '0')}`, cap(n), e, bonusRarity(i)); if (d.id === 'glossy') it.svg = glossyBonusKeys[i]; items.push(it); });
+    bonus[d.id].forEach(([n, e], i) => { const it = item(d.id, d.id === 'original' ? slug(n) : `bonus-${String(i + 1).padStart(2, '0')}`, cap(n), e, bonusRarity(i)); if (d.id === 'glossy') it.svg = glossyBonusKeys[i]; if (d.id === 'original') it.art = 'img'; items.push(it); });
   }
 }
 

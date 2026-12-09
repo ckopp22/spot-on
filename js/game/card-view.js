@@ -106,10 +106,9 @@ export function createCardView(el, { onTap, itemsById, useArt = ART.enabled }) {
   return view;
 }
 
-// Pre-decode art before a round so nothing pops in mid-game (only when real art is switched on).
+// Pre-decode art before a round so nothing pops in mid-game (Original deck pictures, or every deck when ART is on).
 export async function preloadArt(items) {
-  if (!ART.enabled) return;
-  await Promise.all(items.filter((i) => i.file).map((i) => {
+  await Promise.all(items.filter((i) => i.file && (ART.enabled || i.art === 'img')).map((i) => {
     const img = new Image(); img.src = `./${i.file}`;
     return img.decode().catch(() => {});
   }));

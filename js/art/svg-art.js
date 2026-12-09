@@ -103,10 +103,13 @@ export const SVG_ART = {
 export const svgMarkup = (key) => `<svg class="art" viewBox="0 0 100 100" aria-hidden="true">${SVG_ART[key] ?? ''}</svg>`;
 
 let injected = false;
-// Fills a node with an item's art: its SVG when it has one, otherwise its emoji.
+// Fills a node with an item's art: its SVG or picture when it has one, otherwise its emoji.
 export function setArt(node, item) {
   if (item?.svg && SVG_ART[item.svg]) {
     if (!injected && typeof document !== 'undefined') { document.body.insertAdjacentHTML('afterbegin', ART_DEFS); injected = true; }
     node.innerHTML = svgMarkup(item.svg);
+  } else if (item?.art === 'img' && item.file) {
+    const img = new Image(); img.src = `./${item.file}`; img.alt = ''; img.draggable = false; img.className = 'art';
+    node.replaceChildren(img);
   } else node.textContent = item?.emoji ?? '?';
 }

@@ -5118,5 +5118,805 @@
   "file": "assets/items/glossy/glossy-bonus-49.webp",
   "emoji": "🦄",
   "svg": "unicorn"
+ },
+ {
+  "id": "original-frog",
+  "name": "Frog",
+  "deck": "original",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/original/original-frog.webp",
+  "emoji": "🐸",
+  "art": "img"
+ },
+ {
+  "id": "original-watermelon",
+  "name": "Watermelon",
+  "deck": "original",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/original/original-watermelon.webp",
+  "emoji": "🍉",
+  "art": "img"
+ },
+ {
+  "id": "original-banana",
+  "name": "Banana",
+  "deck": "original",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/original/original-banana.webp",
+  "emoji": "🍌",
+  "art": "img"
+ },
+ {
+  "id": "original-penguin",
+  "name": "Penguin",
+  "deck": "original",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/original/original-penguin.webp",
+  "emoji": "🐧",
+  "art": "img"
+ },
+ {
+  "id": "original-carrot",
+  "name": "Carrot",
+  "deck": "original",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/original/original-carrot.webp",
+  "emoji": "🥕",
+  "art": "img"
+ },
+ {
+  "id": "original-owl",
+  "name": "Owl",
+  "deck": "original",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/original/original-owl.webp",
+  "emoji": "🦉",
+  "art": "img"
+ },
+ {
+  "id": "original-birthday-cake",
+  "name": "Birthday cake",
+  "deck": "original",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/original/original-birthday-cake.webp",
+  "emoji": "🎂",
+  "art": "img"
+ },
+ {
+  "id": "original-hamburger",
+  "name": "Hamburger",
+  "deck": "original",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/original/original-hamburger.webp",
+  "emoji": "🍔",
+  "art": "img"
+ },
+ {
+  "id": "original-panda",
+  "name": "Panda",
+  "deck": "original",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/original/original-panda.webp",
+  "emoji": "🐼",
+  "art": "img"
+ },
+ {
+  "id": "original-mushroom",
+  "name": "Mushroom",
+  "deck": "original",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/original/original-mushroom.webp",
+  "emoji": "🍄",
+  "art": "img"
+ },
+ {
+  "id": "original-football",
+  "name": "Football",
+  "deck": "original",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/original/original-football.webp",
+  "emoji": "🏈",
+  "art": "img"
+ },
+ {
+  "id": "original-teddy-bear",
+  "name": "Teddy bear",
+  "deck": "original",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/original/original-teddy-bear.webp",
+  "emoji": "🧸",
+  "art": "img"
+ },
+ {
+  "id": "original-pineapple",
+  "name": "Pineapple",
+  "deck": "original",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/original/original-pineapple.webp",
+  "emoji": "🍍",
+  "art": "img"
+ },
+ {
+  "id": "original-turtle",
+  "name": "Turtle",
+  "deck": "original",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/original/original-turtle.webp",
+  "emoji": "🐢",
+  "art": "img"
+ },
+ {
+  "id": "original-kite",
+  "name": "Kite",
+  "deck": "original",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/original/original-kite.webp",
+  "emoji": "🪁",
+  "art": "img"
+ },
+ {
+  "id": "original-acorn",
+  "name": "Acorn",
+  "deck": "original",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/original/original-acorn.webp",
+  "emoji": "🌰",
+  "art": "img"
+ },
+ {
+  "id": "original-gift",
+  "name": "Gift",
+  "deck": "original",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/original/original-gift.webp",
+  "emoji": "🎁",
+  "art": "img"
+ },
+ {
+  "id": "original-bee",
+  "name": "Bee",
+  "deck": "original",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/original/original-bee.webp",
+  "emoji": "🐝",
+  "art": "img"
+ },
+ {
+  "id": "original-apple",
+  "name": "Apple",
+  "deck": "original",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/original/original-apple.webp",
+  "emoji": "🍎",
+  "art": "img"
+ },
+ {
+  "id": "original-rubber-duck",
+  "name": "Rubber duck",
+  "deck": "original",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/original/original-rubber-duck.webp",
+  "emoji": "🦆",
+  "art": "img"
+ },
+ {
+  "id": "original-heart",
+  "name": "Heart",
+  "deck": "original",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/original/original-heart.webp",
+  "emoji": "❤️",
+  "art": "img"
+ },
+ {
+  "id": "original-soccer-ball",
+  "name": "Soccer ball",
+  "deck": "original",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/original/original-soccer-ball.webp",
+  "emoji": "⚽",
+  "art": "img"
+ },
+ {
+  "id": "original-ice-cream-cone",
+  "name": "Ice cream cone",
+  "deck": "original",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/original/original-ice-cream-cone.webp",
+  "emoji": "🍦",
+  "art": "img"
+ },
+ {
+  "id": "original-alarm-clock",
+  "name": "Alarm clock",
+  "deck": "original",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/original/original-alarm-clock.webp",
+  "emoji": "⏰",
+  "art": "img"
+ },
+ {
+  "id": "original-ladybug",
+  "name": "Ladybug",
+  "deck": "original",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/original/original-ladybug.webp",
+  "emoji": "🐞",
+  "art": "img"
+ },
+ {
+  "id": "original-tree",
+  "name": "Tree",
+  "deck": "original",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/original/original-tree.webp",
+  "emoji": "🌳",
+  "art": "img"
+ },
+ {
+  "id": "original-cheese",
+  "name": "Cheese",
+  "deck": "original",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/original/original-cheese.webp",
+  "emoji": "🧀",
+  "art": "img"
+ },
+ {
+  "id": "original-pizza-slice",
+  "name": "Pizza slice",
+  "deck": "original",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/original/original-pizza-slice.webp",
+  "emoji": "🍕",
+  "art": "img"
+ },
+ {
+  "id": "original-butterfly",
+  "name": "Butterfly",
+  "deck": "original",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/original/original-butterfly.webp",
+  "emoji": "🦋",
+  "art": "img"
+ },
+ {
+  "id": "original-cat",
+  "name": "Cat",
+  "deck": "original",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/original/original-cat.webp",
+  "emoji": "🐱",
+  "art": "img"
+ },
+ {
+  "id": "original-dog",
+  "name": "Dog",
+  "deck": "original",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/original/original-dog.webp",
+  "emoji": "🐶",
+  "art": "img"
+ },
+ {
+  "id": "original-sunglasses",
+  "name": "Sunglasses",
+  "deck": "original",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/original/original-sunglasses.webp",
+  "emoji": "🕶️",
+  "art": "img"
+ },
+ {
+  "id": "original-lightning-bolt",
+  "name": "Lightning bolt",
+  "deck": "original",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/original/original-lightning-bolt.webp",
+  "emoji": "⚡",
+  "art": "img"
+ },
+ {
+  "id": "original-strawberry",
+  "name": "Strawberry",
+  "deck": "original",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/original/original-strawberry.webp",
+  "emoji": "🍓",
+  "art": "img"
+ },
+ {
+  "id": "original-red-balloon",
+  "name": "Red balloon",
+  "deck": "original",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/original/original-red-balloon.webp",
+  "emoji": "🎈",
+  "art": "img"
+ },
+ {
+  "id": "original-umbrella",
+  "name": "Umbrella",
+  "deck": "original",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/original/original-umbrella.webp",
+  "emoji": "☂️",
+  "art": "img"
+ },
+ {
+  "id": "original-bicycle",
+  "name": "Bicycle",
+  "deck": "original",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/original/original-bicycle.webp",
+  "emoji": "🚲",
+  "art": "img"
+ },
+ {
+  "id": "original-guitar",
+  "name": "Guitar",
+  "deck": "original",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/original/original-guitar.webp",
+  "emoji": "🎸",
+  "art": "img"
+ },
+ {
+  "id": "original-spider",
+  "name": "Spider",
+  "deck": "original",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/original/original-spider.webp",
+  "emoji": "🕷️",
+  "art": "img"
+ },
+ {
+  "id": "original-red-car",
+  "name": "Red car",
+  "deck": "original",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/original/original-red-car.webp",
+  "emoji": "🚗",
+  "art": "img"
+ },
+ {
+  "id": "original-target",
+  "name": "Target",
+  "deck": "original",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/original/original-target.webp",
+  "emoji": "🎯",
+  "art": "img"
+ },
+ {
+  "id": "original-dolphin",
+  "name": "Dolphin",
+  "deck": "original",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/original/original-dolphin.webp",
+  "emoji": "🐬",
+  "art": "img"
+ },
+ {
+  "id": "original-campfire",
+  "name": "Campfire",
+  "deck": "original",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/original/original-campfire.webp",
+  "emoji": "🔥",
+  "art": "img"
+ },
+ {
+  "id": "original-cactus",
+  "name": "Cactus",
+  "deck": "original",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/original/original-cactus.webp",
+  "emoji": "🌵",
+  "art": "img"
+ },
+ {
+  "id": "original-rainbow",
+  "name": "Rainbow",
+  "deck": "original",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/original/original-rainbow.webp",
+  "emoji": "🌈",
+  "art": "img"
+ },
+ {
+  "id": "original-pirate-hat",
+  "name": "Pirate hat",
+  "deck": "original",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/original/original-pirate-hat.webp",
+  "emoji": "🏴‍☠️",
+  "art": "img"
+ },
+ {
+  "id": "original-fire-truck",
+  "name": "Fire truck",
+  "deck": "original",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/original/original-fire-truck.webp",
+  "emoji": "🚒",
+  "art": "img"
+ },
+ {
+  "id": "original-gold-medal",
+  "name": "Gold medal",
+  "deck": "original",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/original/original-gold-medal.webp",
+  "emoji": "🏅",
+  "art": "img"
+ },
+ {
+  "id": "original-compass",
+  "name": "Compass",
+  "deck": "original",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/original/original-compass.webp",
+  "emoji": "🧭",
+  "art": "img"
+ },
+ {
+  "id": "original-hourglass",
+  "name": "Hourglass",
+  "deck": "original",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/original/original-hourglass.webp",
+  "emoji": "⏳",
+  "art": "img"
+ },
+ {
+  "id": "original-windmill",
+  "name": "Windmill",
+  "deck": "original",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/original/original-windmill.webp",
+  "emoji": "🌾",
+  "art": "img"
+ },
+ {
+  "id": "original-microphone",
+  "name": "Microphone",
+  "deck": "original",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/original/original-microphone.webp",
+  "emoji": "🎤",
+  "art": "img"
+ },
+ {
+  "id": "original-high-heel",
+  "name": "High heel",
+  "deck": "original",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/original/original-high-heel.webp",
+  "emoji": "👠",
+  "art": "img"
+ },
+ {
+  "id": "original-diamond",
+  "name": "Diamond",
+  "deck": "original",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/original/original-diamond.webp",
+  "emoji": "💎",
+  "art": "img"
+ },
+ {
+  "id": "original-helicopter",
+  "name": "Helicopter",
+  "deck": "original",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/original/original-helicopter.webp",
+  "emoji": "🚁",
+  "art": "img"
+ },
+ {
+  "id": "original-steam-train",
+  "name": "Steam train",
+  "deck": "original",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/original/original-steam-train.webp",
+  "emoji": "🚂",
+  "art": "img"
+ },
+ {
+  "id": "original-treasure-chest",
+  "name": "Treasure chest",
+  "deck": "original",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/original/original-treasure-chest.webp",
+  "emoji": "🧰",
+  "art": "img"
+ },
+ {
+  "id": "original-magnifying-glass",
+  "name": "Magnifying glass",
+  "deck": "original",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/original/original-magnifying-glass.webp",
+  "emoji": "🔍",
+  "art": "img"
+ },
+ {
+  "id": "original-horseshoe",
+  "name": "Horseshoe",
+  "deck": "original",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/original/original-horseshoe.webp",
+  "emoji": "🧲",
+  "art": "img"
+ },
+ {
+  "id": "original-paint-palette",
+  "name": "Paint palette",
+  "deck": "original",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/original/original-paint-palette.webp",
+  "emoji": "🎨",
+  "art": "img"
+ },
+ {
+  "id": "original-rocket",
+  "name": "Rocket",
+  "deck": "original",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/original/original-rocket.webp",
+  "emoji": "🚀",
+  "art": "img"
+ },
+ {
+  "id": "original-binoculars",
+  "name": "Binoculars",
+  "deck": "original",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/original/original-binoculars.webp",
+  "emoji": "🥽",
+  "art": "img"
+ },
+ {
+  "id": "original-whale",
+  "name": "Whale",
+  "deck": "original",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/original/original-whale.webp",
+  "emoji": "🐳",
+  "art": "img"
+ },
+ {
+  "id": "original-light-bulb",
+  "name": "Light bulb",
+  "deck": "original",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/original/original-light-bulb.webp",
+  "emoji": "💡",
+  "art": "img"
+ },
+ {
+  "id": "original-hot-air-balloon",
+  "name": "Hot air balloon",
+  "deck": "original",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/original/original-hot-air-balloon.webp",
+  "emoji": "🎐",
+  "art": "img"
+ },
+ {
+  "id": "original-chef-hat",
+  "name": "Chef hat",
+  "deck": "original",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/original/original-chef-hat.webp",
+  "emoji": "👨‍🍳",
+  "art": "img"
+ },
+ {
+  "id": "original-watering-can",
+  "name": "Watering can",
+  "deck": "original",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/original/original-watering-can.webp",
+  "emoji": "🚿",
+  "art": "img"
+ },
+ {
+  "id": "original-teapot",
+  "name": "Teapot",
+  "deck": "original",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/original/original-teapot.webp",
+  "emoji": "🫖",
+  "art": "img"
+ },
+ {
+  "id": "original-pretzel",
+  "name": "Pretzel",
+  "deck": "original",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/original/original-pretzel.webp",
+  "emoji": "🥨",
+  "art": "img"
+ },
+ {
+  "id": "original-sailboat",
+  "name": "Sailboat",
+  "deck": "original",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/original/original-sailboat.webp",
+  "emoji": "⛵",
+  "art": "img"
+ },
+ {
+  "id": "original-chameleon",
+  "name": "Chameleon",
+  "deck": "original",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/original/original-chameleon.webp",
+  "emoji": "🦎",
+  "art": "img"
+ },
+ {
+  "id": "original-telescope",
+  "name": "Telescope",
+  "deck": "original",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/original/original-telescope.webp",
+  "emoji": "🔭",
+  "art": "img"
+ },
+ {
+  "id": "original-saxophone",
+  "name": "Saxophone",
+  "deck": "original",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/original/original-saxophone.webp",
+  "emoji": "🎷",
+  "art": "img"
+ },
+ {
+  "id": "original-pocket-watch",
+  "name": "Pocket watch",
+  "deck": "original",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/original/original-pocket-watch.webp",
+  "emoji": "⌚",
+  "art": "img"
+ },
+ {
+  "id": "original-anchor",
+  "name": "Anchor",
+  "deck": "original",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/original/original-anchor.webp",
+  "emoji": "⚓",
+  "art": "img"
+ },
+ {
+  "id": "original-skull-and-crossbones",
+  "name": "Skull and crossbones",
+  "deck": "original",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/original/original-skull-and-crossbones.webp",
+  "emoji": "☠️",
+  "art": "img"
+ },
+ {
+  "id": "original-lighthouse",
+  "name": "Lighthouse",
+  "deck": "original",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/original/original-lighthouse.webp",
+  "emoji": "🗼",
+  "art": "img"
+ },
+ {
+  "id": "original-magic-wand",
+  "name": "Magic wand",
+  "deck": "original",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/original/original-magic-wand.webp",
+  "emoji": "🪄",
+  "art": "img"
+ },
+ {
+  "id": "original-crown",
+  "name": "Crown",
+  "deck": "original",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/original/original-crown.webp",
+  "emoji": "👑",
+  "art": "img"
+ },
+ {
+  "id": "original-golden-key",
+  "name": "Golden key",
+  "deck": "original",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/original/original-golden-key.webp",
+  "emoji": "🔑",
+  "art": "img"
  }
 ]

@@ -54,5 +54,13 @@
   "accent": "#E8458B",
   "effect": "sparkles",
   "baseCount": 31
+ },
+ {
+  "id": "original",
+  "name": "Original",
+  "price": 400,
+  "accent": "#2FA8A0",
+  "effect": "sparkles",
+  "baseCount": 31
  }
 ]
