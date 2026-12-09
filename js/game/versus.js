@@ -32,10 +32,16 @@ const cardEl = { p1: $('card-bottom'), p2: $('card-top') };
 // Score tab with two scores and sideways labels (Player 2 above Player 1); sideways pile number.
 const tab = $('score');
 tab.classList.add('vs');
-tab.innerHTML = ['p2', 'p1'].map((p) => `<div class="vs-row"><span class="vs-label">${VERSUS.labels[p]}</span><b id="s-${p}">0</b></div>`)
+tab.innerHTML = ['p2', 'p1'].map((p) => `<div class="vs-row"><span class="vs-label">${VERSUS.labels[p]}</span><b id="s-${p}"><i class="crown">👑</i><em>0</em></b></div>`)
   .join('<div class="vs-divider"></div>');
 $('pile').classList.add('sideways');
-const setScores = (s) => { $('s-p1').textContent = s.p1; $('s-p2').textContent = s.p2; };
+const setScores = (s) => {
+  for (const p of ['p1', 'p2']) {
+    const b = $(`s-${p}`);
+    b.querySelector('em').textContent = s[p];
+    b.classList.toggle('lead', s[p] > s[p === 'p1' ? 'p2' : 'p1']);   // crown over the leader
+  }
+};
 
 const lockCards = (on) => Object.values(cardEl).forEach((c) => c.classList.toggle('locked', on));
 
@@ -60,6 +66,7 @@ function onTap(player, id, node, view) {
     view.shake(node);
     cardEl[player].classList.add('locked');                 // grey overlay on that player's card only
     setTimeout(() => { if (!game.isLocked(player, now())) cardEl[player].classList.remove('locked'); }, VERSUS.lockMs + 20);
+    setScores(game.state().scores);
     play('wrong'); vibrate('wrong');
   }
 }

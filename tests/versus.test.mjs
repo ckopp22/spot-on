@@ -62,6 +62,16 @@ test('a wrong tap locks only that player for 1 s', () => {
   assert.ok(!game.isLocked('p1', 1000), 'locks clear on the next card');
 });
 
+test('a wrong tap subtracts a point but never goes below 0', () => {
+  const { dealer, game } = make(10);
+  game.tap('p1', wrong(dealer), 100);
+  assert.deepEqual(game.state().scores, { p1: 0, p2: 0 });
+  game.tap('p2', ans(dealer), 700);
+  game.next(1000);
+  game.tap('p2', wrong(dealer), 1100);
+  assert.deepEqual(game.state().scores, { p1: 0, p2: 0 });
+});
+
 test('time running out: nobody scores, new card, pile goes down', () => {
   const { dealer, game } = make(3, 10);
   const before = dealer.state();

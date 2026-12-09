@@ -2,7 +2,7 @@
  * 1v1 rules (MDD section 6), free of the DOM so they can be tested.
  * Player 1 sits at the bottom and taps the bottom card; Player 2 at the top.
  *  - First correct tap wins the point; the winner's card is replaced, the loser keeps theirs.
- *  - A wrong tap locks only that player for lockMs.
+ *  - A wrong tap costs that player a point (never below 0) and locks only them for lockMs.
  *  - If the per-card time runs out nobody scores and a new card is dealt.
  *  - A card is used up by a point or a timeout; at 0 the higher score wins. A tie plays
  *    sudden death: cards are dealt until someone scores.
@@ -44,6 +44,7 @@ export function createVersusGame({ dealer, cards, timeLimitMs, lockMs }) {
       if (now < lockedUntil[player]) return 'locked';
       if (id === dealer.state().answer) { resolve(player, now); return 'match'; }
       misses[player]++;
+      scores[player] = Math.max(0, scores[player] - 1);
       lockedUntil[player] = now + lockMs;
       return 'miss';
     },
