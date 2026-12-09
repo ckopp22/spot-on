@@ -69,6 +69,7 @@ function onTap(id, node, view) {
     advanceAfter(GAME.swapDelayMs);
   } else if (res === 'miss') {
     view.shake(node);
+    hud.penaltyFlash(SURVIVOR.missTimerMs / 1000);
     play('wrong'); vibrate('wrong');
     hud.setLocked(true);
     setTimeout(() => { if (!game.isLocked(now())) hud.setLocked(false); }, GAME.missLockMs + 20);

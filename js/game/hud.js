@@ -38,6 +38,14 @@ export function runCountdown() {
   });
 }
 
+// Wrong tap in Solo/Survivor: red flash on the bottom card and a "-5s" popup (secs = 0 skips the popup).
+export function penaltyFlash(secs) {
+  const c = $('card-bottom');
+  c.classList.remove('hurt'); void c.offsetWidth; c.classList.add('hurt');
+  setTimeout(() => c.classList.remove('hurt'), 500);
+  if (secs) flash(`-${secs}s`, 64);
+}
+
 // Ring timer along the bottom card's rim. f = fraction left (0..1); lowMs = ms left that turns it red.
 export function setRing(f, remMs, lowMs = SOLO.lowTimeMs) {
   const r = $('ring');
