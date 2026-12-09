@@ -16,7 +16,7 @@ export function initScale() {
     const probe = Object.assign(document.createElement('div'), {});
     probe.style.cssText = 'position:fixed;top:0;visibility:hidden;padding-top:env(safe-area-inset-top)';
     document.body.append(probe);
-    const st = (parseFloat(getComputedStyle(probe).paddingTop) || 0) / u * 0.56;
+    const st = (parseFloat(getComputedStyle(probe).paddingTop) || 0) / u * 0.64;
     probe.remove();
     root.style.setProperty('--st', st.toFixed(2));
     root.style.setProperty('--pk', (1 - st / 235).toFixed(3));
