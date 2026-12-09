@@ -3,7 +3,7 @@ import { initState, app, poolFor } from '../state.js';
 import { createCardView, preloadArt } from './card-view.js';
 import { createDealer } from '../engine/dealer.js';
 import { createRng } from '../engine/rng.js';
-import { createSurvivorGame } from './survivor-rules.js';
+import { createSurvivorGame, ringMsFor } from './survivor-rules.js';
 import { applySurvivorResult } from '../economy.js';
 import { recordSurvivor } from '../leaderboard.js';
 import { confirmModal } from '../ui/modals.js';
@@ -64,6 +64,8 @@ function onTap(id, node, view) {
     flyCoin(node, $('score'));
     play('match'); playCoin(game.state().cleared); vibrate('match');
     hud.setScore(game.state().cleared);
+    const c = game.state().cleared;
+    if (c % SURVIVOR.stepEvery === 0 && ringMsFor(c) < ringMsFor(c - 1)) hud.flash(`TIMER: ${ringMsFor(c) / 1000}s`, 56);
     advanceAfter(GAME.swapDelayMs);
   } else if (res === 'miss' || res === 'over') {
     view.shake(node);
@@ -107,6 +109,7 @@ async function startRound() {
   await hud.runCountdown();
   if (mine !== round) return;
   show(false);
+  hud.flash(`TIMER: ${ringMsFor(0) / 1000}s`, 56);
   game.start(now());
   if (modalOpen) game.pause(now());
   running = true;
