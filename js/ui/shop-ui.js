@@ -69,7 +69,7 @@ function coinsView(host) {
     b.addEventListener('pointerdown', (e) => { e.preventDefault(); let n = 0; app.store.update((d) => { n = claimFree(d, Date.now()); }); if (n) { play('coin'); toast(`+${n} coins!`); } });
     p.append(b);
   } else p.append(el('p', 'reward-wait outlined', formatCountdown(st.remainingMs)), el('p', 'hint', 'until your next free reward'));
-  host.append(p, el('p', 'hint', 'Coins are earned by playing. Finish rounds in Solo, Survivor and 1v1 to earn more.'));
+  host.append(p, el('p', 'hint bubble', 'Coins are earned by playing. Finish rounds in Solo, Survivor and 1v1 to earn more.'));
 }
 
 export function render() {
