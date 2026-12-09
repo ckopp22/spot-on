@@ -46,11 +46,20 @@ export function penaltyFlash(secs) {
   if (secs) flash(`-${secs}s`, 64);
 }
 
+// Shows the lost slice of the ring (fractions to..from) in red, then fades it out.
+export function ringLoss(from, to) {
+  const c = $('ring').querySelector('.loss');
+  if (from <= to) return;
+  c.setAttribute('stroke-dasharray', `${from - to} 2`);
+  c.setAttribute('stroke-dashoffset', -to);
+  c.classList.remove('show'); void c.getBoundingClientRect(); c.classList.add('show');
+}
+
 // Ring timer along the bottom card's rim. f = fraction left (0..1); lowMs = ms left that turns it red.
 export function setRing(f, remMs, lowMs = SOLO.lowTimeMs) {
   const r = $('ring');
   r.classList.add('on');
-  r.querySelector('circle').setAttribute('stroke-dasharray', `${f} 2`);
+  r.querySelector('circle:not(.loss)').setAttribute('stroke-dasharray', `${f} 2`);
   r.classList.toggle('low', remMs !== null && remMs <= lowMs);
 }
 

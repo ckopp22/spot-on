@@ -37,6 +37,7 @@ function show(swap) {
 }
 
 function onTap(id, node, view) {
+  const before = game.cardRemainingMs(now());
   const res = game.tap(id, now());
   if (res === 'match') {
     top.pulse(id); bottom.pulse(id);
@@ -48,6 +49,7 @@ function onTap(id, node, view) {
     advanceAfter(GAME.swapDelayMs);
   } else if (res === 'miss') {
     view.shake(node);
+    if (before !== null) hud.ringLoss(before / game.timeLimitMs, Math.max(0, game.cardRemainingMs(now())) / game.timeLimitMs);
     hud.penaltyFlash(game.timeLimitMs ? SOLO.missTimerMs / 1000 : 0);
     hud.setLocked(true);
     setTimeout(() => { if (!game.isLocked(now())) hud.setLocked(false); }, GAME.missLockMs + 20);

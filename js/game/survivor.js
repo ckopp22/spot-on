@@ -57,6 +57,7 @@ function endRun() {
 }
 
 function onTap(id, node, view) {
+  const before = game.ringFraction(now());
   const res = game.tap(id, now());
   if (res === 'match') {
     top.pulse(id); bottom.pulse(id);
@@ -69,6 +70,7 @@ function onTap(id, node, view) {
     advanceAfter(GAME.swapDelayMs);
   } else if (res === 'miss') {
     view.shake(node);
+    hud.ringLoss(before, game.ringFraction(now()));
     hud.penaltyFlash(SURVIVOR.missTimerMs / 1000);
     play('wrong'); vibrate('wrong');
     hud.setLocked(true);
