@@ -23,6 +23,8 @@ test('data: counts, rarity split, unique emoji per deck, prices', () => {
     assert.equal(mine.length, d.id === 'classic' ? 81 : 57);
     assert.equal(mine.filter((i) => i.rarity === 'base').length, d.baseCount);
     assert.equal(new Set(mine.map((i) => i.emoji)).size, mine.length);
+    assert.equal(new Set(mine.map((i) => i.name)).size, mine.length, 'unique names');
+    assert.ok(mine.every((i) => !/bonus/i.test(i.name)), 'no placeholder names');
     const extra = mine.filter((i) => i.rarity !== 'base');
     const n = (r) => extra.filter((i) => i.rarity === r).length;
     assert.deepEqual(d.id === 'classic' ? [12, 8, 4] : [14, 8, 4], [n('common'), n('rare'), n('epic')]);

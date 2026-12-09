@@ -1009,237 +1009,237 @@
  },
  {
   "id": "camping-bonus-01",
-  "name": "Camping bonus 01",
+  "name": "Sunrise",
   "deck": "camping",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/camping/camping-bonus-01.webp",
-  "emoji": "🔶"
+  "emoji": "🌅"
  },
  {
   "id": "camping-bonus-02",
-  "name": "Camping bonus 02",
+  "name": "Starry night",
   "deck": "camping",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/camping/camping-bonus-02.webp",
-  "emoji": "🔷"
+  "emoji": "🌃"
  },
  {
   "id": "camping-bonus-03",
-  "name": "Camping bonus 03",
+  "name": "Moon",
   "deck": "camping",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/camping/camping-bonus-03.webp",
-  "emoji": "🟥"
+  "emoji": "🌙"
  },
  {
   "id": "camping-bonus-04",
-  "name": "Camping bonus 04",
+  "name": "Shooting star",
   "deck": "camping",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/camping/camping-bonus-04.webp",
-  "emoji": "🟩"
+  "emoji": "🌠"
  },
  {
   "id": "camping-bonus-05",
-  "name": "Camping bonus 05",
+  "name": "Rain cloud",
   "deck": "camping",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/camping/camping-bonus-05.webp",
-  "emoji": "🟦"
+  "emoji": "🌧️"
  },
  {
   "id": "camping-bonus-06",
-  "name": "Camping bonus 06",
+  "name": "Rainbow",
   "deck": "camping",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/camping/camping-bonus-06.webp",
-  "emoji": "🟨"
+  "emoji": "🌈"
  },
  {
   "id": "camping-bonus-07",
-  "name": "Camping bonus 07",
+  "name": "Lightning",
   "deck": "camping",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/camping/camping-bonus-07.webp",
-  "emoji": "🟪"
+  "emoji": "⚡"
  },
  {
   "id": "camping-bonus-08",
-  "name": "Camping bonus 08",
+  "name": "Deer",
   "deck": "camping",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/camping/camping-bonus-08.webp",
-  "emoji": "🟫"
+  "emoji": "🦌"
  },
  {
   "id": "camping-bonus-09",
-  "name": "Camping bonus 09",
+  "name": "Squirrel",
   "deck": "camping",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/camping/camping-bonus-09.webp",
-  "emoji": "⬛"
+  "emoji": "🐿️"
  },
  {
   "id": "camping-bonus-10",
-  "name": "Camping bonus 10",
+  "name": "Frog",
   "deck": "camping",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/camping/camping-bonus-10.webp",
-  "emoji": "🔺"
+  "emoji": "🐸"
  },
  {
   "id": "camping-bonus-11",
-  "name": "Camping bonus 11",
+  "name": "Butterfly",
   "deck": "camping",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/camping/camping-bonus-11.webp",
-  "emoji": "🔻"
+  "emoji": "🦋"
  },
  {
   "id": "camping-bonus-12",
-  "name": "Camping bonus 12",
+  "name": "Beetle",
   "deck": "camping",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/camping/camping-bonus-12.webp",
-  "emoji": "💠"
+  "emoji": "🪲"
  },
  {
   "id": "camping-bonus-13",
-  "name": "Camping bonus 13",
+  "name": "Mushroom",
   "deck": "camping",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/camping/camping-bonus-13.webp",
-  "emoji": "🔘"
+  "emoji": "🍄"
  },
  {
   "id": "camping-bonus-14",
-  "name": "Camping bonus 14",
+  "name": "Acorn",
   "deck": "camping",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/camping/camping-bonus-14.webp",
-  "emoji": "🔳"
+  "emoji": "🌰"
  },
  {
   "id": "camping-bonus-15",
-  "name": "Camping bonus 15",
+  "name": "Leaf",
   "deck": "camping",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/camping/camping-bonus-15.webp",
-  "emoji": "⚜️"
+  "emoji": "🍃"
  },
  {
   "id": "camping-bonus-16",
-  "name": "Camping bonus 16",
+  "name": "Daisy",
   "deck": "camping",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/camping/camping-bonus-16.webp",
-  "emoji": "♠️"
+  "emoji": "🌼"
  },
  {
   "id": "camping-bonus-17",
-  "name": "Camping bonus 17",
+  "name": "Cactus",
   "deck": "camping",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/camping/camping-bonus-17.webp",
-  "emoji": "♥️"
+  "emoji": "🌵"
  },
  {
   "id": "camping-bonus-18",
-  "name": "Camping bonus 18",
+  "name": "Wave",
   "deck": "camping",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/camping/camping-bonus-18.webp",
-  "emoji": "♦️"
+  "emoji": "🌊"
  },
  {
   "id": "camping-bonus-19",
-  "name": "Camping bonus 19",
+  "name": "Guitar",
   "deck": "camping",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/camping/camping-bonus-19.webp",
-  "emoji": "♣️"
+  "emoji": "🎸"
  },
  {
   "id": "camping-bonus-20",
-  "name": "Camping bonus 20",
+  "name": "Backpack",
   "deck": "camping",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/camping/camping-bonus-20.webp",
-  "emoji": "🃏"
+  "emoji": "🎒"
  },
  {
   "id": "camping-bonus-21",
-  "name": "Camping bonus 21",
+  "name": "Sunglasses",
   "deck": "camping",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/camping/camping-bonus-21.webp",
-  "emoji": "🀄"
+  "emoji": "🕶️"
  },
  {
   "id": "camping-bonus-22",
-  "name": "Camping bonus 22",
+  "name": "Hot dog",
   "deck": "camping",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/camping/camping-bonus-22.webp",
-  "emoji": "🎴"
+  "emoji": "🌭"
  },
  {
   "id": "camping-bonus-23",
-  "name": "Camping bonus 23",
+  "name": "Corn",
   "deck": "camping",
   "rarity": "epic",
   "price": 100,
   "file": "assets/items/camping/camping-bonus-23.webp",
-  "emoji": "🔱"
+  "emoji": "🌽"
  },
  {
   "id": "camping-bonus-24",
-  "name": "Camping bonus 24",
+  "name": "Water drop",
   "deck": "camping",
   "rarity": "epic",
   "price": 100,
   "file": "assets/items/camping/camping-bonus-24.webp",
-  "emoji": "☯️"
+  "emoji": "💧"
  },
  {
   "id": "camping-bonus-25",
-  "name": "Camping bonus 25",
+  "name": "First aid kit",
   "deck": "camping",
   "rarity": "epic",
   "price": 100,
   "file": "assets/items/camping/camping-bonus-25.webp",
-  "emoji": "☮️"
+  "emoji": "🧰"
  },
  {
   "id": "camping-bonus-26",
-  "name": "Camping bonus 26",
+  "name": "Ranger hat",
   "deck": "camping",
   "rarity": "epic",
   "price": 100,
   "file": "assets/items/camping/camping-bonus-26.webp",
-  "emoji": "♾️"
+  "emoji": "🤠"
  },
  {
   "id": "sports-football",
@@ -1522,237 +1522,237 @@
  },
  {
   "id": "sports-bonus-01",
-  "name": "Sports bonus 01",
+  "name": "Trophy",
   "deck": "sports",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/sports/sports-bonus-01.webp",
-  "emoji": "🔶"
+  "emoji": "🏆"
  },
  {
   "id": "sports-bonus-02",
-  "name": "Sports bonus 02",
+  "name": "Silver medal",
   "deck": "sports",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/sports/sports-bonus-02.webp",
-  "emoji": "🔷"
+  "emoji": "🥈"
  },
  {
   "id": "sports-bonus-03",
-  "name": "Sports bonus 03",
+  "name": "Bronze medal",
   "deck": "sports",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/sports/sports-bonus-03.webp",
-  "emoji": "🟥"
+  "emoji": "🥉"
  },
  {
   "id": "sports-bonus-04",
-  "name": "Sports bonus 04",
+  "name": "First place",
   "deck": "sports",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/sports/sports-bonus-04.webp",
-  "emoji": "🟩"
+  "emoji": "🥇"
  },
  {
   "id": "sports-bonus-05",
-  "name": "Sports bonus 05",
+  "name": "Checkered flag",
   "deck": "sports",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/sports/sports-bonus-05.webp",
-  "emoji": "🟦"
+  "emoji": "🏁"
  },
  {
   "id": "sports-bonus-06",
-  "name": "Sports bonus 06",
+  "name": "Racing car",
   "deck": "sports",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/sports/sports-bonus-06.webp",
-  "emoji": "🟨"
+  "emoji": "🏎️"
  },
  {
   "id": "sports-bonus-07",
-  "name": "Sports bonus 07",
+  "name": "Motorcycle",
   "deck": "sports",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/sports/sports-bonus-07.webp",
-  "emoji": "🟪"
+  "emoji": "🏍️"
  },
  {
   "id": "sports-bonus-08",
-  "name": "Sports bonus 08",
+  "name": "Cyclist",
   "deck": "sports",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/sports/sports-bonus-08.webp",
-  "emoji": "🟫"
+  "emoji": "🚴"
  },
  {
   "id": "sports-bonus-09",
-  "name": "Sports bonus 09",
+  "name": "Swimmer",
   "deck": "sports",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/sports/sports-bonus-09.webp",
-  "emoji": "⬛"
+  "emoji": "🏊"
  },
  {
   "id": "sports-bonus-10",
-  "name": "Sports bonus 10",
+  "name": "Rugby ball",
   "deck": "sports",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/sports/sports-bonus-10.webp",
-  "emoji": "🔺"
+  "emoji": "🏉"
  },
  {
   "id": "sports-bonus-11",
-  "name": "Sports bonus 11",
+  "name": "Lacrosse stick",
   "deck": "sports",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/sports/sports-bonus-11.webp",
-  "emoji": "🔻"
+  "emoji": "🥍"
  },
  {
   "id": "sports-bonus-12",
-  "name": "Sports bonus 12",
+  "name": "Martial arts uniform",
   "deck": "sports",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/sports/sports-bonus-12.webp",
-  "emoji": "💠"
+  "emoji": "🥋"
  },
  {
   "id": "sports-bonus-13",
-  "name": "Sports bonus 13",
+  "name": "Fencer",
   "deck": "sports",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/sports/sports-bonus-13.webp",
-  "emoji": "🔘"
+  "emoji": "🤺"
  },
  {
   "id": "sports-bonus-14",
-  "name": "Sports bonus 14",
+  "name": "Horse racing",
   "deck": "sports",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/sports/sports-bonus-14.webp",
-  "emoji": "🔳"
+  "emoji": "🏇"
  },
  {
   "id": "sports-bonus-15",
-  "name": "Sports bonus 15",
+  "name": "Wrestlers",
   "deck": "sports",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/sports/sports-bonus-15.webp",
-  "emoji": "⚜️"
+  "emoji": "🤼"
  },
  {
   "id": "sports-bonus-16",
-  "name": "Sports bonus 16",
+  "name": "Gymnast",
   "deck": "sports",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/sports/sports-bonus-16.webp",
-  "emoji": "♠️"
+  "emoji": "🤸"
  },
  {
   "id": "sports-bonus-17",
-  "name": "Sports bonus 17",
+  "name": "Handball player",
   "deck": "sports",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/sports/sports-bonus-17.webp",
-  "emoji": "♥️"
+  "emoji": "🤾"
  },
  {
   "id": "sports-bonus-18",
-  "name": "Sports bonus 18",
+  "name": "Water polo",
   "deck": "sports",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/sports/sports-bonus-18.webp",
-  "emoji": "♦️"
+  "emoji": "🤽"
  },
  {
   "id": "sports-bonus-19",
-  "name": "Sports bonus 19",
+  "name": "Rock climber",
   "deck": "sports",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/sports/sports-bonus-19.webp",
-  "emoji": "♣️"
+  "emoji": "🧗"
  },
  {
   "id": "sports-bonus-20",
-  "name": "Sports bonus 20",
+  "name": "Skateboard",
   "deck": "sports",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/sports/sports-bonus-20.webp",
-  "emoji": "🃏"
+  "emoji": "🛹"
  },
  {
   "id": "sports-bonus-21",
-  "name": "Sports bonus 21",
+  "name": "Roller skate",
   "deck": "sports",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/sports/sports-bonus-21.webp",
-  "emoji": "🀄"
+  "emoji": "🛼"
  },
  {
   "id": "sports-bonus-22",
-  "name": "Sports bonus 22",
+  "name": "Sled",
   "deck": "sports",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/sports/sports-bonus-22.webp",
-  "emoji": "🎴"
+  "emoji": "🛷"
  },
  {
   "id": "sports-bonus-23",
-  "name": "Sports bonus 23",
+  "name": "Curling stone",
   "deck": "sports",
   "rarity": "epic",
   "price": 100,
   "file": "assets/items/sports/sports-bonus-23.webp",
-  "emoji": "🔱"
+  "emoji": "🥌"
  },
  {
   "id": "sports-bonus-24",
-  "name": "Sports bonus 24",
+  "name": "Billiard ball",
   "deck": "sports",
   "rarity": "epic",
   "price": 100,
   "file": "assets/items/sports/sports-bonus-24.webp",
-  "emoji": "☯️"
+  "emoji": "🎱"
  },
  {
   "id": "sports-bonus-25",
-  "name": "Sports bonus 25",
+  "name": "Cheer megaphone",
   "deck": "sports",
   "rarity": "epic",
   "price": 100,
   "file": "assets/items/sports/sports-bonus-25.webp",
-  "emoji": "☮️"
+  "emoji": "📣"
  },
  {
   "id": "sports-bonus-26",
-  "name": "Sports bonus 26",
+  "name": "Sports drink",
   "deck": "sports",
   "rarity": "epic",
   "price": 100,
   "file": "assets/items/sports/sports-bonus-26.webp",
-  "emoji": "♾️"
+  "emoji": "🥤"
  },
  {
   "id": "christmas-christmas-tree",
@@ -2035,237 +2035,237 @@
  },
  {
   "id": "christmas-bonus-01",
-  "name": "Christmas bonus 01",
+  "name": "Mrs Claus",
   "deck": "christmas",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/christmas/christmas-bonus-01.webp",
-  "emoji": "🔶"
+  "emoji": "🤶"
  },
  {
   "id": "christmas-bonus-02",
-  "name": "Christmas bonus 02",
+  "name": "Fireworks",
   "deck": "christmas",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/christmas/christmas-bonus-02.webp",
-  "emoji": "🔷"
+  "emoji": "🎆"
  },
  {
   "id": "christmas-bonus-03",
-  "name": "Christmas bonus 03",
+  "name": "Sparkler",
   "deck": "christmas",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/christmas/christmas-bonus-03.webp",
-  "emoji": "🟥"
+  "emoji": "🎇"
  },
  {
   "id": "christmas-bonus-04",
-  "name": "Christmas bonus 04",
+  "name": "Ribbon",
   "deck": "christmas",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/christmas/christmas-bonus-04.webp",
-  "emoji": "🟩"
+  "emoji": "🎀"
  },
  {
   "id": "christmas-bonus-05",
-  "name": "Christmas bonus 05",
+  "name": "Party popper",
   "deck": "christmas",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/christmas/christmas-bonus-05.webp",
-  "emoji": "🟦"
+  "emoji": "🎉"
  },
  {
   "id": "christmas-bonus-06",
-  "name": "Christmas bonus 06",
+  "name": "Confetti ball",
   "deck": "christmas",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/christmas/christmas-bonus-06.webp",
-  "emoji": "🟨"
+  "emoji": "🎊"
  },
  {
   "id": "christmas-bonus-07",
-  "name": "Christmas bonus 07",
+  "name": "Balloon",
   "deck": "christmas",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/christmas/christmas-bonus-07.webp",
-  "emoji": "🟪"
+  "emoji": "🎈"
  },
  {
   "id": "christmas-bonus-08",
-  "name": "Christmas bonus 08",
+  "name": "Shopping bags",
   "deck": "christmas",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/christmas/christmas-bonus-08.webp",
-  "emoji": "🟫"
+  "emoji": "🛍️"
  },
  {
   "id": "christmas-bonus-09",
-  "name": "Christmas bonus 09",
+  "name": "Chocolate",
   "deck": "christmas",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/christmas/christmas-bonus-09.webp",
-  "emoji": "⬛"
+  "emoji": "🍫"
  },
  {
   "id": "christmas-bonus-10",
-  "name": "Christmas bonus 10",
+  "name": "Lollipop",
   "deck": "christmas",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/christmas/christmas-bonus-10.webp",
-  "emoji": "🔺"
+  "emoji": "🍭"
  },
  {
   "id": "christmas-bonus-11",
-  "name": "Christmas bonus 11",
+  "name": "Pie",
   "deck": "christmas",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/christmas/christmas-bonus-11.webp",
-  "emoji": "🔻"
+  "emoji": "🥧"
  },
  {
   "id": "christmas-bonus-12",
-  "name": "Christmas bonus 12",
+  "name": "Roast turkey",
   "deck": "christmas",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/christmas/christmas-bonus-12.webp",
-  "emoji": "💠"
+  "emoji": "🍗"
  },
  {
   "id": "christmas-bonus-13",
-  "name": "Christmas bonus 13",
+  "name": "Cake",
   "deck": "christmas",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/christmas/christmas-bonus-13.webp",
-  "emoji": "🔘"
+  "emoji": "🎂"
  },
  {
   "id": "christmas-bonus-14",
-  "name": "Christmas bonus 14",
+  "name": "Juice box",
   "deck": "christmas",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/christmas/christmas-bonus-14.webp",
-  "emoji": "🔳"
+  "emoji": "🧃"
  },
  {
   "id": "christmas-bonus-15",
-  "name": "Christmas bonus 15",
+  "name": "Mailbox",
   "deck": "christmas",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/christmas/christmas-bonus-15.webp",
-  "emoji": "⚜️"
+  "emoji": "📬"
  },
  {
   "id": "christmas-bonus-16",
-  "name": "Christmas bonus 16",
+  "name": "Envelope",
   "deck": "christmas",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/christmas/christmas-bonus-16.webp",
-  "emoji": "♠️"
+  "emoji": "✉️"
  },
  {
   "id": "christmas-bonus-17",
-  "name": "Christmas bonus 17",
+  "name": "Music note",
   "deck": "christmas",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/christmas/christmas-bonus-17.webp",
-  "emoji": "♥️"
+  "emoji": "🎵"
  },
  {
   "id": "christmas-bonus-18",
-  "name": "Christmas bonus 18",
+  "name": "Carols",
   "deck": "christmas",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/christmas/christmas-bonus-18.webp",
-  "emoji": "♦️"
+  "emoji": "🎶"
  },
  {
   "id": "christmas-bonus-19",
-  "name": "Christmas bonus 19",
+  "name": "Ice skate",
   "deck": "christmas",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/christmas/christmas-bonus-19.webp",
-  "emoji": "♣️"
+  "emoji": "⛸️"
  },
  {
   "id": "christmas-bonus-20",
-  "name": "Christmas bonus 20",
+  "name": "Snowboard",
   "deck": "christmas",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/christmas/christmas-bonus-20.webp",
-  "emoji": "🃏"
+  "emoji": "🏂"
  },
  {
   "id": "christmas-bonus-21",
-  "name": "Christmas bonus 21",
+  "name": "Snowy mountain",
   "deck": "christmas",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/christmas/christmas-bonus-21.webp",
-  "emoji": "🀄"
+  "emoji": "🏔️"
  },
  {
   "id": "christmas-bonus-22",
-  "name": "Christmas bonus 22",
+  "name": "Cozy house",
   "deck": "christmas",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/christmas/christmas-bonus-22.webp",
-  "emoji": "🎴"
+  "emoji": "🏡"
  },
  {
   "id": "christmas-bonus-23",
-  "name": "Christmas bonus 23",
+  "name": "Woolly cap",
   "deck": "christmas",
   "rarity": "epic",
   "price": 100,
   "file": "assets/items/christmas/christmas-bonus-23.webp",
-  "emoji": "🔱"
+  "emoji": "🧢"
  },
  {
   "id": "christmas-bonus-24",
-  "name": "Christmas bonus 24",
+  "name": "Penguin",
   "deck": "christmas",
   "rarity": "epic",
   "price": 100,
   "file": "assets/items/christmas/christmas-bonus-24.webp",
-  "emoji": "☯️"
+  "emoji": "🐧"
  },
  {
   "id": "christmas-bonus-25",
-  "name": "Christmas bonus 25",
+  "name": "Owl",
   "deck": "christmas",
   "rarity": "epic",
   "price": 100,
   "file": "assets/items/christmas/christmas-bonus-25.webp",
-  "emoji": "☮️"
+  "emoji": "🦉"
  },
  {
   "id": "christmas-bonus-26",
-  "name": "Christmas bonus 26",
+  "name": "Evergreen",
   "deck": "christmas",
   "rarity": "epic",
   "price": 100,
   "file": "assets/items/christmas/christmas-bonus-26.webp",
-  "emoji": "♾️"
+  "emoji": "🌲"
  },
  {
   "id": "space-astronaut",
@@ -2548,237 +2548,237 @@
  },
  {
   "id": "space-bonus-01",
-  "name": "Space bonus 01",
+  "name": "Venus",
   "deck": "space",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/space/space-bonus-01.webp",
-  "emoji": "🔶"
+  "emoji": "🟡"
  },
  {
   "id": "space-bonus-02",
-  "name": "Space bonus 02",
+  "name": "Mercury",
   "deck": "space",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/space/space-bonus-02.webp",
-  "emoji": "🔷"
+  "emoji": "🟤"
  },
  {
   "id": "space-bonus-03",
-  "name": "Space bonus 03",
+  "name": "Uranus",
   "deck": "space",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/space/space-bonus-03.webp",
-  "emoji": "🟥"
+  "emoji": "🟣"
  },
  {
   "id": "space-bonus-04",
-  "name": "Space bonus 04",
+  "name": "Glowing star",
   "deck": "space",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/space/space-bonus-04.webp",
-  "emoji": "🟩"
+  "emoji": "🌟"
  },
  {
   "id": "space-bonus-05",
-  "name": "Space bonus 05",
+  "name": "New moon",
   "deck": "space",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/space/space-bonus-05.webp",
-  "emoji": "🟦"
+  "emoji": "🌑"
  },
  {
   "id": "space-bonus-06",
-  "name": "Space bonus 06",
+  "name": "Full moon",
   "deck": "space",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/space/space-bonus-06.webp",
-  "emoji": "🟨"
+  "emoji": "🌕"
  },
  {
   "id": "space-bonus-07",
-  "name": "Space bonus 07",
+  "name": "Half moon",
   "deck": "space",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/space/space-bonus-07.webp",
-  "emoji": "🟪"
+  "emoji": "🌗"
  },
  {
   "id": "space-bonus-08",
-  "name": "Space bonus 08",
+  "name": "Sunrise",
   "deck": "space",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/space/space-bonus-08.webp",
-  "emoji": "🟫"
+  "emoji": "🌅"
  },
  {
   "id": "space-bonus-09",
-  "name": "Space bonus 09",
+  "name": "Sun face",
   "deck": "space",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/space/space-bonus-09.webp",
-  "emoji": "⬛"
+  "emoji": "🌞"
  },
  {
   "id": "space-bonus-10",
-  "name": "Space bonus 10",
+  "name": "Moon face",
   "deck": "space",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/space/space-bonus-10.webp",
-  "emoji": "🔺"
+  "emoji": "🌝"
  },
  {
   "id": "space-bonus-11",
-  "name": "Space bonus 11",
+  "name": "Earth Asia",
   "deck": "space",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/space/space-bonus-11.webp",
-  "emoji": "🔻"
+  "emoji": "🌏"
  },
  {
   "id": "space-bonus-12",
-  "name": "Space bonus 12",
+  "name": "Spiral storm",
   "deck": "space",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/space/space-bonus-12.webp",
-  "emoji": "💠"
+  "emoji": "🌀"
  },
  {
   "id": "space-bonus-13",
-  "name": "Space bonus 13",
+  "name": "Satellite dish",
   "deck": "space",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/space/space-bonus-13.webp",
-  "emoji": "🔘"
+  "emoji": "📡"
  },
  {
   "id": "space-bonus-14",
-  "name": "Space bonus 14",
+  "name": "Radio",
   "deck": "space",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/space/space-bonus-14.webp",
-  "emoji": "🔳"
+  "emoji": "📻"
  },
  {
   "id": "space-bonus-15",
-  "name": "Space bonus 15",
+  "name": "Control panel",
   "deck": "space",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/space/space-bonus-15.webp",
-  "emoji": "⚜️"
+  "emoji": "🎛️"
  },
  {
   "id": "space-bonus-16",
-  "name": "Space bonus 16",
+  "name": "Robot",
   "deck": "space",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/space/space-bonus-16.webp",
-  "emoji": "♠️"
+  "emoji": "🤖"
  },
  {
   "id": "space-bonus-17",
-  "name": "Space bonus 17",
+  "name": "Microscope",
   "deck": "space",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/space/space-bonus-17.webp",
-  "emoji": "♥️"
+  "emoji": "🔬"
  },
  {
   "id": "space-bonus-18",
-  "name": "Space bonus 18",
+  "name": "Atom",
   "deck": "space",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/space/space-bonus-18.webp",
-  "emoji": "♦️"
+  "emoji": "⚛️"
  },
  {
   "id": "space-bonus-19",
-  "name": "Space bonus 19",
+  "name": "DNA",
   "deck": "space",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/space/space-bonus-19.webp",
-  "emoji": "♣️"
+  "emoji": "🧬"
  },
  {
   "id": "space-bonus-20",
-  "name": "Space bonus 20",
+  "name": "Magnet",
   "deck": "space",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/space/space-bonus-20.webp",
-  "emoji": "🃏"
+  "emoji": "🧲"
  },
  {
   "id": "space-bonus-21",
-  "name": "Space bonus 21",
+  "name": "Battery",
   "deck": "space",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/space/space-bonus-21.webp",
-  "emoji": "🀄"
+  "emoji": "🔋"
  },
  {
   "id": "space-bonus-22",
-  "name": "Space bonus 22",
+  "name": "Light bulb",
   "deck": "space",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/space/space-bonus-22.webp",
-  "emoji": "🎴"
+  "emoji": "💡"
  },
  {
   "id": "space-bonus-23",
-  "name": "Space bonus 23",
+  "name": "Rocket fire",
   "deck": "space",
   "rarity": "epic",
   "price": 100,
   "file": "assets/items/space/space-bonus-23.webp",
-  "emoji": "🔱"
+  "emoji": "🔥"
  },
  {
   "id": "space-bonus-24",
-  "name": "Space bonus 24",
+  "name": "Space fireworks",
   "deck": "space",
   "rarity": "epic",
   "price": 100,
   "file": "assets/items/space/space-bonus-24.webp",
-  "emoji": "☯️"
+  "emoji": "🎆"
  },
  {
   "id": "space-bonus-25",
-  "name": "Space bonus 25",
+  "name": "Moon rock",
   "deck": "space",
   "rarity": "epic",
   "price": 100,
   "file": "assets/items/space/space-bonus-25.webp",
-  "emoji": "☮️"
+  "emoji": "💎"
  },
  {
   "id": "space-bonus-26",
-  "name": "Space bonus 26",
+  "name": "Pixel alien",
   "deck": "space",
   "rarity": "epic",
   "price": 100,
   "file": "assets/items/space/space-bonus-26.webp",
-  "emoji": "♾️"
+  "emoji": "👾"
  },
  {
   "id": "animals-lion",
@@ -3061,236 +3061,236 @@
  },
  {
   "id": "animals-bonus-01",
-  "name": "Animals bonus 01",
+  "name": "Dog",
   "deck": "animals",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/animals/animals-bonus-01.webp",
-  "emoji": "🔶"
+  "emoji": "🐶"
  },
  {
   "id": "animals-bonus-02",
-  "name": "Animals bonus 02",
+  "name": "Cat",
   "deck": "animals",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/animals/animals-bonus-02.webp",
-  "emoji": "🔷"
+  "emoji": "🐱"
  },
  {
   "id": "animals-bonus-03",
-  "name": "Animals bonus 03",
+  "name": "Mouse",
   "deck": "animals",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/animals/animals-bonus-03.webp",
-  "emoji": "🟥"
+  "emoji": "🐭"
  },
  {
   "id": "animals-bonus-04",
-  "name": "Animals bonus 04",
+  "name": "Hamster",
   "deck": "animals",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/animals/animals-bonus-04.webp",
-  "emoji": "🟩"
+  "emoji": "🐹"
  },
  {
   "id": "animals-bonus-05",
-  "name": "Animals bonus 05",
+  "name": "Bear",
   "deck": "animals",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/animals/animals-bonus-05.webp",
-  "emoji": "🟦"
+  "emoji": "🐻"
  },
  {
   "id": "animals-bonus-06",
-  "name": "Animals bonus 06",
+  "name": "Horse",
   "deck": "animals",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/animals/animals-bonus-06.webp",
-  "emoji": "🟨"
+  "emoji": "🐴"
  },
  {
   "id": "animals-bonus-07",
-  "name": "Animals bonus 07",
+  "name": "Unicorn",
   "deck": "animals",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/animals/animals-bonus-07.webp",
-  "emoji": "🟪"
+  "emoji": "🦄"
  },
  {
   "id": "animals-bonus-08",
-  "name": "Animals bonus 08",
+  "name": "Chicken",
   "deck": "animals",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/animals/animals-bonus-08.webp",
-  "emoji": "🟫"
+  "emoji": "🐔"
  },
  {
   "id": "animals-bonus-09",
-  "name": "Animals bonus 09",
+  "name": "Duck",
   "deck": "animals",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/animals/animals-bonus-09.webp",
-  "emoji": "⬛"
+  "emoji": "🦆"
  },
  {
   "id": "animals-bonus-10",
-  "name": "Animals bonus 10",
+  "name": "Owl",
   "deck": "animals",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/animals/animals-bonus-10.webp",
-  "emoji": "🔺"
+  "emoji": "🦉"
  },
  {
   "id": "animals-bonus-11",
-  "name": "Animals bonus 11",
+  "name": "Eagle",
   "deck": "animals",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/animals/animals-bonus-11.webp",
-  "emoji": "🔻"
+  "emoji": "🦅"
  },
  {
   "id": "animals-bonus-12",
-  "name": "Animals bonus 12",
+  "name": "Bat",
   "deck": "animals",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/animals/animals-bonus-12.webp",
-  "emoji": "💠"
+  "emoji": "🦇"
  },
  {
   "id": "animals-bonus-13",
-  "name": "Animals bonus 13",
+  "name": "Gorilla",
   "deck": "animals",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/animals/animals-bonus-13.webp",
-  "emoji": "🔘"
+  "emoji": "🦍"
  },
  {
   "id": "animals-bonus-14",
-  "name": "Animals bonus 14",
+  "name": "Camel",
   "deck": "animals",
   "rarity": "common",
   "price": 20,
   "file": "assets/items/animals/animals-bonus-14.webp",
-  "emoji": "🔳"
+  "emoji": "🐫"
  },
  {
   "id": "animals-bonus-15",
-  "name": "Animals bonus 15",
+  "name": "Rhino",
   "deck": "animals",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/animals/animals-bonus-15.webp",
-  "emoji": "⚜️"
+  "emoji": "🦏"
  },
  {
   "id": "animals-bonus-16",
-  "name": "Animals bonus 16",
+  "name": "Hippo",
   "deck": "animals",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/animals/animals-bonus-16.webp",
-  "emoji": "♠️"
+  "emoji": "🦛"
  },
  {
   "id": "animals-bonus-17",
-  "name": "Animals bonus 17",
+  "name": "Crocodile",
   "deck": "animals",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/animals/animals-bonus-17.webp",
-  "emoji": "♥️"
+  "emoji": "🐊"
  },
  {
   "id": "animals-bonus-18",
-  "name": "Animals bonus 18",
+  "name": "Lizard",
   "deck": "animals",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/animals/animals-bonus-18.webp",
-  "emoji": "♦️"
+  "emoji": "🦎"
  },
  {
   "id": "animals-bonus-19",
-  "name": "Animals bonus 19",
+  "name": "Dragon",
   "deck": "animals",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/animals/animals-bonus-19.webp",
-  "emoji": "♣️"
+  "emoji": "🐉"
  },
  {
   "id": "animals-bonus-20",
-  "name": "Animals bonus 20",
+  "name": "Fish",
   "deck": "animals",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/animals/animals-bonus-20.webp",
-  "emoji": "🃏"
+  "emoji": "🐟"
  },
  {
   "id": "animals-bonus-21",
-  "name": "Animals bonus 21",
+  "name": "Tropical fish",
   "deck": "animals",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/animals/animals-bonus-21.webp",
-  "emoji": "🀄"
+  "emoji": "🐠"
  },
  {
   "id": "animals-bonus-22",
-  "name": "Animals bonus 22",
+  "name": "Squid",
   "deck": "animals",
   "rarity": "rare",
   "price": 50,
   "file": "assets/items/animals/animals-bonus-22.webp",
-  "emoji": "🎴"
+  "emoji": "🦑"
  },
  {
   "id": "animals-bonus-23",
-  "name": "Animals bonus 23",
+  "name": "Lobster",
   "deck": "animals",
   "rarity": "epic",
   "price": 100,
   "file": "assets/items/animals/animals-bonus-23.webp",
-  "emoji": "🔱"
+  "emoji": "🦞"
  },
  {
   "id": "animals-bonus-24",
-  "name": "Animals bonus 24",
+  "name": "Spider",
   "deck": "animals",
   "rarity": "epic",
   "price": 100,
   "file": "assets/items/animals/animals-bonus-24.webp",
-  "emoji": "☯️"
+  "emoji": "🕷️"
  },
  {
   "id": "animals-bonus-25",
-  "name": "Animals bonus 25",
+  "name": "Scorpion",
   "deck": "animals",
   "rarity": "epic",
   "price": 100,
   "file": "assets/items/animals/animals-bonus-25.webp",
-  "emoji": "☮️"
+  "emoji": "🦂"
  },
  {
   "id": "animals-bonus-26",
-  "name": "Animals bonus 26",
+  "name": "Swan",
   "deck": "animals",
   "rarity": "epic",
   "price": 100,
   "file": "assets/items/animals/animals-bonus-26.webp",
-  "emoji": "♾️"
+  "emoji": "🦢"
  }
 ]

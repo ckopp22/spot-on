@@ -24,8 +24,14 @@ const classicUnlock = [
   ['compass','🧭','rare'],['hourglass','⏳','rare'],['treasure chest','🧰','epic'],['top hat','🎩','epic'],
   ['magic wand','🪄','epic'],['piggy bank','🐷','epic'],['toaster','🍞','rare'],['roller skate','🛼','rare'],
 ];
-// Themed decks: 26 bonus placeholders each (real names come in a later art pass): 14 common, 8 rare, 4 epic.
-const bonusEmoji = ['🔶','🔷','🟥','🟩','🟦','🟨','🟪','🟫','⬛','🔺','🔻','💠','🔘','🔳','⚜️','♠️','♥️','♦️','♣️','🃏','🀄','🎴','🔱','☯️','☮️','♾️'];
+// Themed decks: 26 bonus objects each (14 common, 8 rare, 4 epic). Ids stay `<deck>-bonus-NN` so saves keep working.
+const bonus = {
+  camping: pairs('sunrise 🌅|starry night 🌃|moon 🌙|shooting star 🌠|rain cloud 🌧️|rainbow 🌈|lightning ⚡|deer 🦌|squirrel 🐿️|frog 🐸|butterfly 🦋|beetle 🪲|mushroom 🍄|acorn 🌰|leaf 🍃|daisy 🌼|cactus 🌵|wave 🌊|guitar 🎸|backpack 🎒|sunglasses 🕶️|hot dog 🌭|corn 🌽|water drop 💧|first aid kit 🧰|ranger hat 🤠'),
+  sports: pairs('trophy 🏆|silver medal 🥈|bronze medal 🥉|first place 🥇|checkered flag 🏁|racing car 🏎️|motorcycle 🏍️|cyclist 🚴|swimmer 🏊|rugby ball 🏉|lacrosse stick 🥍|martial arts uniform 🥋|fencer 🤺|horse racing 🏇|wrestlers 🤼|gymnast 🤸|handball player 🤾|water polo 🤽|rock climber 🧗|skateboard 🛹|roller skate 🛼|sled 🛷|curling stone 🥌|billiard ball 🎱|cheer megaphone 📣|sports drink 🥤'),
+  christmas: pairs('Mrs Claus 🤶|fireworks 🎆|sparkler 🎇|ribbon 🎀|party popper 🎉|confetti ball 🎊|balloon 🎈|shopping bags 🛍️|chocolate 🍫|lollipop 🍭|pie 🥧|roast turkey 🍗|cake 🎂|juice box 🧃|mailbox 📬|envelope ✉️|music note 🎵|carols 🎶|ice skate ⛸️|snowboard 🏂|snowy mountain 🏔️|cozy house 🏡|woolly cap 🧢|penguin 🐧|owl 🦉|evergreen 🌲'),
+  space: pairs('Venus 🟡|Mercury 🟤|Uranus 🟣|glowing star 🌟|new moon 🌑|full moon 🌕|half moon 🌗|sunrise 🌅|sun face 🌞|moon face 🌝|Earth Asia 🌏|spiral storm 🌀|satellite dish 📡|radio 📻|control panel 🎛️|robot 🤖|microscope 🔬|atom ⚛️|DNA 🧬|magnet 🧲|battery 🔋|light bulb 💡|rocket fire 🔥|space fireworks 🎆|moon rock 💎|pixel alien 👾'),
+  animals: pairs('dog 🐶|cat 🐱|mouse 🐭|hamster 🐹|bear 🐻|horse 🐴|unicorn 🦄|chicken 🐔|duck 🦆|owl 🦉|eagle 🦅|bat 🦇|gorilla 🦍|camel 🐫|rhino 🦏|hippo 🦛|crocodile 🐊|lizard 🦎|dragon 🐉|fish 🐟|tropical fish 🐠|squid 🦑|lobster 🦞|spider 🕷️|scorpion 🦂|swan 🦢'),
+};
 const bonusRarity = (i) => (i < 14 ? 'common' : i < 22 ? 'rare' : 'epic');
 
 const decks = [
@@ -47,14 +53,18 @@ for (const d of decks) {
   if (base[d.id].length !== d.baseCount) throw new Error(`${d.id} base count ${base[d.id].length}`);
   base[d.id].forEach(([n, e]) => items.push(item(d.id, slug(n), cap(n), e, 'base')));
   if (d.id === 'classic') classicUnlock.forEach(([n, e, r]) => items.push(item('classic', slug(n), cap(n), e, r)));
-  else bonusEmoji.forEach((e, i) => items.push(item(d.id, `bonus-${String(i + 1).padStart(2, '0')}`, `${d.name} bonus ${String(i + 1).padStart(2, '0')}`, e, bonusRarity(i))));
+  else {
+    if (bonus[d.id].length !== 26) throw new Error(`${d.id} needs 26 bonus objects`);
+    bonus[d.id].forEach(([n, e], i) => items.push(item(d.id, `bonus-${String(i + 1).padStart(2, '0')}`, cap(n), e, bonusRarity(i))));
+  }
 }
 
-// Sanity: every object inside a deck needs its own emoji and id so two cards never look alike.
+// Sanity: every object inside a deck needs its own emoji, name and id so two cards never look alike.
 for (const d of decks) {
   const mine = items.filter((i) => i.deck === d.id);
   if (new Set(mine.map((i) => i.emoji)).size !== mine.length) throw new Error(`${d.id}: duplicate emoji`);
   if (new Set(mine.map((i) => i.id)).size !== mine.length) throw new Error(`${d.id}: duplicate id`);
+  if (new Set(mine.map((i) => i.name)).size !== mine.length) throw new Error(`${d.id}: duplicate name`);
 }
 
 writeFileSync('data/items.json', JSON.stringify(items, null, 1));
