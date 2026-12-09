@@ -5,7 +5,6 @@ import { openSettings, openFreeReward } from './modals.js';
 import { freeStatus, formatCountdown } from '../economy.js';
 import { goShop, initShop } from './shop-ui.js';
 import { goCustomize, initCustomize } from './customize-ui.js';
-import { goLeaderboard, initLeaderboard } from './leaderboard-ui.js';
 
 let toastTimer;
 export function toast(msg) {
@@ -40,7 +39,6 @@ export function initHome() {
   $('btn-settings').addEventListener('pointerdown', (e) => { e.preventDefault(); openSettings(); });
   $('btn-plus').addEventListener('pointerdown', (e) => { e.preventDefault(); goShop('coins'); });
   $('deck-chip').addEventListener('pointerdown', () => goCustomize('decks'));
-  $('btn-solo-board').addEventListener('pointerdown', () => goLeaderboard('solo'));
   document.querySelectorAll('.btn-play').forEach((b) =>
     b.addEventListener('pointerdown', () => {
       app.store.flush();
@@ -50,5 +48,4 @@ export function initHome() {
   renderHome();
   initShop();
   initCustomize();
-  initLeaderboard();
 }

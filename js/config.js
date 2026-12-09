@@ -110,7 +110,7 @@ export const UI = {
   freeTag: 'Free',
   toastMs: 2500,
   burstParticles: 14,        // coin burst on the free reward (max 40, MDD section 12)
-  navButtons: ['customize', 'home', 'leaderboard', 'shop'],
+  navButtons: ['customize', 'home', 'shop'],
 };
 
 // Cosmetic looks (MDD section 11). Purely visual. First entry of each list is the free default.
