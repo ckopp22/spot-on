@@ -13,7 +13,7 @@ function el(tag, cls, text) {
   return e;
 }
 
-export function openModal(title, build) {
+export function openModal(title, build, onClose) {
   const backdrop = el('div', 'modal-backdrop');
   const modal = el('div', 'modal');
   const close = el('button', 'modal-close', '×');
@@ -24,6 +24,7 @@ export function openModal(title, build) {
   backdrop.append(modal);
   root().append(backdrop);
   root().style.pointerEvents = 'auto';
+  backdrop._onClose = onClose;
   stack.push(backdrop);
   history.pushState({ modal: stack.length }, '');
   requestAnimationFrame(() => backdrop.classList.add('open'));
@@ -37,6 +38,7 @@ addEventListener('popstate', () => {          // Back button closes the top moda
   const b = stack.pop();
   if (!b) return;
   b.classList.remove('open');
+  b._onClose?.();
   setTimeout(() => { b.remove(); if (!stack.length) root().style.pointerEvents = 'none'; }, ANIM.modalMs);
 });
 
@@ -154,4 +156,17 @@ function importSave() {
     } catch { toast('That file is not a valid Spot On save.'); }
   });
   input.click();
+}
+
+// Leave-game style confirmation. onCancel also runs when dismissed with X, outside tap or Back.
+export function confirmModal({ title, text, cancelLabel, confirmLabel, onConfirm, onCancel }) {
+  let confirmed = false;
+  openModal(title, (m) => {
+    m.append(el('p', 'confirm-text', text));
+    const row = el('div', 'btn-row');
+    row.style.justifyContent = 'center';
+    row.append(button(cancelLabel, 'btn-cyan', closeModal),
+      button(confirmLabel, 'btn-cyan btn-red', () => { confirmed = true; onConfirm(); }));
+    m.append(row);
+  }, () => { if (!confirmed) onCancel?.(); });
 }

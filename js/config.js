@@ -54,6 +54,22 @@ export const GAME = {
   testPageCardsToWin: 10,
 };
 
+// Solo mode (MDD section 6). Time limit and cards per round come from Settings.
+export const SOLO = {
+  countdownFrom: 3,
+  countdownStepMs: 700,
+  goMs: 500,                 // how long "GO!" shows
+  missPenaltyMs: 2000,       // added to total time on a wrong tap
+  skipPauseMs: 450,          // card shows greyed out after its timer expires
+  lowTimeMs: 3000,           // chip turns red below this
+};
+
+export const ECONOMY = {
+  solo: { perMatch: 1, perfectBonus: 5, fastAvgMs: 3000, fastBonus: 3 },
+};
+
+export const RESULTS = { countUpMs: 800 };
+
 export const ANIM = {
   buttonMs: 80,
   navMs: 200,

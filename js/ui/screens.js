@@ -27,9 +27,12 @@ export function initHome() {
   $('btn-plus').addEventListener('pointerdown', (e) => { e.preventDefault(); showTab('shop'); });
   $('deck-chip').addEventListener('pointerdown', () => showTab('customize'));
   $('btn-solo-board').addEventListener('pointerdown', () => showTab('leaderboard'));
-  // Game modes arrive in Milestones 2-4; until then PLAY opens the card-engine test page.
+  // Solo is playable; Survivor and 1v1 (Milestones 3-4) open the card-engine test page for now.
   document.querySelectorAll('.btn-play').forEach((b) =>
-    b.addEventListener('pointerdown', () => { app.store.flush(); location.href = `./test.html?mode=${b.dataset.mode}`; }));
+    b.addEventListener('pointerdown', () => {
+      app.store.flush();
+      location.href = b.dataset.mode === 'solo' ? './game.html?mode=solo' : `./test.html?mode=${b.dataset.mode}`;
+    }));
   app.store.subscribe(renderHome);
   renderHome();
 }

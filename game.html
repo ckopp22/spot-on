@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#14DAFF">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Spot On</title>
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/ui.css">
+  <link rel="stylesheet" href="./css/game.css">
+</head>
+<body>
+  <div id="app" class="game-bg">
+    <div class="game">
+      <button class="icon-btn back-btn" id="back" aria-label="Back">
+        <svg viewBox="0 0 24 24"><path d="M20 12H6M12 5l-7 7 7 7" fill="none" stroke="#fff" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div class="hud-chip" id="chip">00:00</div>
+      <div class="card top" id="card-top"></div>
+      <div class="score-tab outlined" id="score">0</div>
+      <div class="pile" id="pile"><i></i><i></i><i></i><b id="pile-count">0</b></div>
+      <div class="card bottom" id="card-bottom"></div>
+      <div class="countdown outlined" id="countdown"></div>
+    </div>
+    <div id="results"></div>
+    <div id="modal-root"></div>
+    <div id="toast" role="status"></div>
+  </div>
+  <script type="module" src="./js/game/solo.js"></script>
+</body>
+</html>
