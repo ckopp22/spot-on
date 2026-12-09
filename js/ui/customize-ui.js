@@ -1,13 +1,11 @@
 import { app } from '../state.js';
 import { el } from './modals.js';
 import { onTab, showTab, currentTab } from './nav.js';
-import { deckItems, isItemUnlocked, lockedObjects, buyMystery, looksOfKind, setActiveDeck, equipLook } from '../shop.js';
+import { deckItems, isItemUnlocked, looksOfKind, setActiveDeck, equipLook } from '../shop.js';
 import { deckProgress, newItemIds, markSeen } from '../collection.js';
 import { resolveLook, applyLook } from '../looks.js';
-import { openPurchase, openUnlocked } from './unlock-modals.js';
-import { createRng } from '../engine/rng.js';
-import { PRICES } from '../config.js';
-import { renderTabs, priceTag, itemCell } from './widgets.js';
+import { openPurchase } from './unlock-modals.js';
+import { renderTabs, itemCell } from './widgets.js';
 
 const TABS = [{ id: 'decks', label: 'Decks' }, { id: 'collection', label: 'Collection' }, { id: 'looks', label: 'Looks' }];
 let tab = 'decks';
@@ -54,18 +52,7 @@ function collectionView(host) {
     const unlocked = isItemUnlocked(save, i.id);
     grid.append(itemCell(i, { locked: !unlocked, isNew: newSnapshot.has(i.id), onTap: unlocked ? undefined : () => openPurchase(i) }));
   });
-  const activeLocked = lockedObjects(save, app.items).filter((i) => i.deck === save.activeDeck).length;
-  const mystery = el('button', 'btn3d mystery-btn');
-  mystery.append(el('span', '', '🎁 Mystery Object  '), priceTag(PRICES.mystery));
-  mystery.disabled = !activeLocked || save.coins < PRICES.mystery;
-  mystery.addEventListener('pointerdown', (e) => {
-    e.preventDefault();
-    if (mystery.disabled) return;
-    let got = null;
-    app.store.update((d) => { got = buyMystery(d, app.items, createRng()); });
-    if (got) openUnlocked({ kind: 'object', item: got });
-  });
-  host.append(mystery, chips, grid);
+  host.append(chips, grid);
 }
 
 function looksView(host) {
