@@ -6,7 +6,7 @@ import { initFeedback } from './feedback.js';
 import { registerServiceWorker } from './pwa.js';
 
 initScale();
-registerServiceWorker();
+registerServiceWorker({ banner: true });
 await initState();
 initFeedback(app.store);
 initHome();

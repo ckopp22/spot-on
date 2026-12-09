@@ -121,3 +121,6 @@
 .confetti { position: absolute; top: 0; width: calc(9 * var(--u)); height: calc(14 * var(--u)); border-radius: 2px; pointer-events: none; animation: confetti-fall 1.2s ease-in forwards; }
 @keyframes confetti-fall { from { opacity: 1; transform: translate(0, 0) rotate(0); } to { opacity: 0; transform: translate(var(--dx), calc(170 * var(--u))) rotate(var(--rot)); } }
 @media (prefers-reduced-motion: reduce) { .confetti { display: none; } }
+
+#update-banner { position: absolute; z-index: 70; left: 50%; top: calc(8 * var(--u) + env(safe-area-inset-top)); transform: translateX(-50%); width: calc(360 * var(--u)); display: flex; align-items: center; justify-content: space-between; gap: calc(10 * var(--u)); background: #0a2f8f; border: calc(3 * var(--u)) solid #5aa0ff; border-radius: calc(12 * var(--u)); padding: calc(8 * var(--u)) calc(10 * var(--u)) calc(8 * var(--u)) calc(14 * var(--u)); font-size: calc(17 * var(--u)); box-shadow: 0 calc(4 * var(--u)) calc(8 * var(--u)) #0006; }
+#update-banner button { font: inherit; color: #fff; background: #3fcb3a; border: calc(2 * var(--u)) solid #a8f890; border-radius: calc(8 * var(--u)); padding: calc(4 * var(--u)) calc(14 * var(--u)); }
