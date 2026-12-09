@@ -1,4 +1,4 @@
-import { ANIM, ECONOMY, PROFILE, SETTINGS_OPTIONS, UI } from '../config.js';
+import { ANIM, ECONOMY, SETTINGS_OPTIONS, UI } from '../config.js';
 import { claimFree, freeStatus, formatCountdown } from '../economy.js';
 import { play } from '../audio.js';
 import { app } from '../state.js';
@@ -84,10 +84,6 @@ export function openSettings() {
     const s = app.store.get().settings;
     const set = (k) => (v) => app.store.update((d) => { d.settings[k] = v; });
 
-    const me = el('div', 'sub-panel');
-    const meRow = el('div', 'row'); meRow.append(el('span', '', 'Me'), button('Edit', 'btn-cyan', openProfile));
-    me.append(meRow);
-
     const data = el('div', 'sub-panel');
     const dRow = el('div', 'row'); dRow.append(el('span', '', 'Data'));
     const btns = el('div', 'btn-row');
@@ -104,31 +100,7 @@ export function openSettings() {
     const r1 = el('div', 'row'); r1.append(el('span', '', 'Vibration'), toggle(s.vibration, set('vibration')));
     const r2 = el('div', 'row'); r2.append(el('span', '', 'Sound'), toggle(s.sound, set('sound')));
     sw.append(r1, r2);
-    m.append(me, data, opts, sw);
-  });
-}
-
-function openProfile() {
-  openModal('Edit Profile', (m) => {
-    const p = app.store.get().profile;
-    const input = el('input', 'text-field');
-    input.maxLength = PROFILE.nameMax; input.value = p.name; input.setAttribute('aria-label', 'Name');
-    input.addEventListener('input', () => app.store.update((d) => { d.profile.name = input.value.trim() || 'Player'; }));
-    const grid = el('div', 'avatar-grid');
-    app.store.get().unlockedItems.forEach((id) => {
-      const item = app.itemsById.get(id);
-      if (!item) return;
-      const b = el('button', id === p.avatarItemId ? 'sel' : '', item.emoji);
-      b.setAttribute('aria-label', item.name);
-      b.addEventListener('pointerdown', () => {
-        grid.querySelectorAll('button').forEach((x) => x.classList.remove('sel'));
-        b.classList.add('sel');
-        app.store.update((d) => { d.profile.avatarItemId = id; });
-      });
-      grid.append(b);
-    });
-    const sub = el('div', 'sub-panel'); sub.append(input, grid);
-    m.append(sub);
+    m.append(data, opts, sw);
   });
 }
 
