@@ -60,7 +60,7 @@ export const SOLO = {
   countdownStepMs: 700,
   goMs: 500,                 // how long "GO!" shows
   missPenaltyMs: 2000,       // added to total time on a wrong tap
-  skipPauseMs: 450,          // card shows greyed out after its timer expires
+  skipPauseMs: 1300,         // card shows greyed out, answer enlarged, after its timer expires
   lowTimeMs: 3000,           // chip turns red below this
 };
 
@@ -71,15 +71,15 @@ export const SURVIVOR = {
   stepEvery: 5,
   floorMs: 5000,
   lives: 1,                  // SURVIVOR_LIVES: wrong taps / empty rings allowed before the run ends
-  endDelayMs: 900,           // pause on the mistake before Results
+  endDelayMs: 1500,         // pause on the mistake before Results
   sadDelayMs: 250,           // sad tones start this long after the wrong-tap buzz
-  skipPauseMs: 450,          // greyed-out pause when the ring runs out but a life remains
+  skipPauseMs: 1300,         // greyed-out pause (answer enlarged) when the ring runs out but a life remains
 };
 
 // 1v1 mode (MDD section 6). Cards per round and time limit come from Settings.
 export const VERSUS = {
   lockMs: 1000,              // a wrong tap locks only that player's side
-  timeoutPauseMs: 450,       // greyed-out pause when a card's time runs out
+  timeoutPauseMs: 1300,      // greyed-out pause when a card's time runs out
   suddenDeathMs: 900,        // how long the SUDDEN DEATH banner pauses the deal
   labels: { p1: 'Player 1', p2: 'Player 2' },
 };

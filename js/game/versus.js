@@ -82,7 +82,7 @@ function advanceAfter(ms) {
 function frame() {
   if (!running) return;
   const t = now();
-  if (game.tick(t) === 'timeout') { lockCards(true); advanceAfter(VERSUS.timeoutPauseMs); }
+  if (game.tick(t) === 'timeout') { lockCards(true); const a = dealer.state().answer; top.reveal(a); bottom.reveal(a); advanceAfter(VERSUS.timeoutPauseMs); }
   const rem = game.cardRemainingMs(t);
   hud.lowTimeTick(rem, 3000);
   hud.setRing(rem === null ? 1 : rem / game.timeLimitMs, rem, 3000);

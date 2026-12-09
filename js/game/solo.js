@@ -72,6 +72,7 @@ function frame() {
   if (game.tick(t) === 'skip') {
     hud.setPile(game.state().pile);
     hud.setLocked(true);
+    const a = dealer.state().answer; top.reveal(a); bottom.reveal(a);
     advanceAfter(SOLO.skipPauseMs);
   }
   const rem = game.cardRemainingMs(t);

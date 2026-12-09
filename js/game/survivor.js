@@ -49,7 +49,7 @@ const setRing = (f) => {
 function endRun() {
   running = false;
   const answer = dealer.state().answer;
-  top.pulse(answer); bottom.pulse(answer);
+  top.reveal(answer); bottom.reveal(answer);
   setRing(0);
   setTimeout(() => { play('over'); vibrate('over'); }, SURVIVOR.sadDelayMs);   // after the buzz
   const mine = round;
@@ -91,7 +91,7 @@ function frame() {
   const t = now();
   const ev = game.tick(t);
   if (ev === 'over') return endRun();
-  if (ev === 'skip') { hud.setLocked(true); advanceAfter(SURVIVOR.skipPauseMs); }
+  if (ev === 'skip') { const a = dealer.state().answer; top.reveal(a); bottom.reveal(a); hud.setLocked(true); advanceAfter(SURVIVOR.skipPauseMs); }
   setRing(game.ringFraction(t));
   hud.lowTimeTick(game.ringFraction(t) * game.ringMs(), SOLO.lowTimeMs);
   requestAnimationFrame(frame);

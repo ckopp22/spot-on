@@ -55,6 +55,7 @@ export function createCardView(el, { onTap, itemsById, useArt = ART.enabled }) {
       node.classList.add(cls);
       setTimeout(() => node.classList.remove(cls), ms);
     },
+    reveal(id) { view.nodeFor(id)?.classList.add('reveal'); },   // grows the answer; cleared when the card re-renders
     pulse(id) { const n = view.nodeFor(id); if (n) view.flash(n, 'pulse', ANIM.matchPulseMs); },
     shake(node) { view.flash(node, 'wrong', ANIM.wrongShakeMs); },
     swapIn() { el.classList.remove('swap-in'); void el.offsetWidth; el.classList.add('swap-in'); },
