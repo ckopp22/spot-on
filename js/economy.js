@@ -10,6 +10,25 @@ export function soloReward({ matches, perfect, avgMs }) {
   return coins;
 }
 
+// Survivor reward: 1 per card cleared, +5 at every 10th card. A failed run still pays.
+export function survivorReward(cleared) {
+  const c = ECONOMY.survivor;
+  return cleared * c.perCard + Math.floor(cleared / c.bonusEvery) * c.bonus;
+}
+
+// Adds a finished Survivor run to a save; updates the deck's best. Returns { coins, newBest }.
+export function applySurvivorResult(save, deckId, result) {
+  const coins = survivorReward(result.cleared);
+  const prev = save.bests.survivor[deckId] ?? 0;
+  const newBest = result.cleared > prev;
+  if (newBest) save.bests.survivor[deckId] = result.cleared;
+  save.coins += coins;
+  save.stats.gamesPlayed++;
+  save.stats.totalMatches += result.cleared;
+  save.stats.totalCoinsEarned += coins;
+  return { coins, newBest };
+}
+
 // Adds a finished Solo round to a save object and returns the coins earned.
 export function applySoloResult(save, result) {
   const coins = soloReward(result);

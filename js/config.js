@@ -64,7 +64,18 @@ export const SOLO = {
   lowTimeMs: 3000,           // chip turns red below this
 };
 
+// Survivor mode (MDD section 6).
+export const SURVIVOR = {
+  startMs: 5000,             // ring length at the first card
+  stepMs: 100,               // ring shortens by this per cleared card
+  floorMs: 1500,
+  lives: 1,                  // SURVIVOR_LIVES: wrong taps / empty rings allowed before the run ends
+  endDelayMs: 900,           // pause on the mistake before Results
+  skipPauseMs: 450,          // greyed-out pause when the ring runs out but a life remains
+};
+
 export const ECONOMY = {
+  survivor: { perCard: 1, bonusEvery: 10, bonus: 5 },
   solo: { perMatch: 1, perfectBonus: 5, fastAvgMs: 3000, fastBonus: 3 },
 };
 

@@ -7,7 +7,8 @@ import { createSoloGame } from './solo-rules.js';
 import { applySoloResult } from '../economy.js';
 import { confirmModal } from '../ui/modals.js';
 import * as hud from './hud.js';
-import { GAME, SOLO, RESULTS } from '../config.js';
+import { showResults, fmtSec } from './results.js';
+import { GAME, SOLO } from '../config.js';
 
 initScale();
 await initState();
@@ -95,36 +96,16 @@ function finish() {
   let coins = 0;
   app.store.update((d) => { coins = applySoloResult(d, result); });
   app.store.flush();
-  showResults(result, coins);
+  showSoloResults(result, coins);
 }
 
-const fmtSec = (ms) => `${(ms / 1000).toFixed(1)}s`;
-
-function showResults(r, coins) {
-  const wrap = document.createElement('div');
-  wrap.className = 'modal-backdrop';
-  const m = document.createElement('div');
-  m.className = 'modal';
-  m.innerHTML = `
-    <h1 class="outlined">Results</h1>
-    <div class="sub-panel">
-      <div class="row res-stat"><span>Matches</span><b id="r-matches">0</b></div>
-      <div class="row res-stat"><span>Accuracy</span><b>${Math.round(r.accuracy * 100)}%</b></div>
-      <div class="row res-stat"><span>Time</span><b>${fmtSec(r.totalMs)}</b></div>
-      <div class="row res-stat"><span>Avg / match</span><b>${r.avgMs === null ? '-' : fmtSec(r.avgMs)}</b></div>
-      <div class="row res-stat res-coins"><span>Coins</span><b>+<span id="r-coins">0</span></b></div>
-    </div>
-    <div class="res-actions">
-      <button class="btn3d btn-blue" id="r-home">Home</button>
-      <button class="btn3d btn-green" id="r-again">Play Again</button>
-    </div>`;
-  wrap.append(m);
-  $('results').append(wrap);
-  requestAnimationFrame(() => wrap.classList.add('open'));
-  hud.countUp(m.querySelector('#r-matches'), r.matches, RESULTS.countUpMs, (v) => `${v} / ${r.cards}`);
-  hud.countUp(m.querySelector('#r-coins'), coins, RESULTS.countUpMs);
-  m.querySelector('#r-again').addEventListener('pointerdown', startRound);
-  m.querySelector('#r-home').addEventListener('pointerdown', () => { location.href = './'; });
+function showSoloResults(r, coins) {
+  showResults({
+    score: { label: 'Matches', value: r.matches, of: r.cards },
+    rows: [['Accuracy', `${Math.round(r.accuracy * 100)}%`], ['Time', fmtSec(r.totalMs)],
+      ['Avg / match', r.avgMs === null ? '-' : fmtSec(r.avgMs)]],
+    coins, onAgain: startRound,
+  });
 }
 
 $('back').addEventListener('pointerdown', (e) => {

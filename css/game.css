@@ -5,8 +5,8 @@
 .back-btn svg { width: 60%; height: 60%; }
 .hud-chip { position: absolute; z-index: 5; right: calc(14 * var(--u)); top: calc(16 * var(--u) + env(safe-area-inset-top)); height: calc(36 * var(--u)); padding: 0 calc(14 * var(--u)); border-radius: calc(10 * var(--u)); background: #5a82ff; border: calc(2 * var(--u)) solid #9fb8ff; font-size: calc(22 * var(--u)); display: grid; place-items: center; }
 
+.game { --d: calc(357 * var(--u)); }
 .card {
-  --d: calc(357 * var(--u));
   position: absolute; left: 50%; width: var(--d); height: var(--d); margin-left: calc(var(--d) / -2); border-radius: 50%;
   background: radial-gradient(circle at 50% 45%, #fff 55%, #d9d9d9 100%); border: calc(6 * var(--u)) solid #bdbdbd;
   box-shadow: 0 calc(6 * var(--u)) calc(14 * var(--u)) #0003; container-type: inline-size; touch-action: manipulation;
@@ -50,3 +50,10 @@
 .btn-green { --top: #7cf064; --bot: #3fcb3a; --lip: #25891f; color: #fff; -webkit-text-stroke: calc(4 * var(--u)) #14661c; paint-order: stroke fill; }
 .btn-blue { --top: #5fe0ff; --bot: #17a9e8; --lip: #0b72b0; color: #fff; -webkit-text-stroke: calc(4 * var(--u)) #0a3a8f; paint-order: stroke fill; }
 @media (prefers-reduced-motion: reduce) { .card.swap-in, .countdown.pop { animation: none; } .countdown.pop { opacity: 1; } }
+
+/* Survivor ring: white arc along the bottom card's rim that shrinks as time runs out */
+.ring { display: none; position: absolute; z-index: 2; left: 50%; top: 51%; width: var(--d); height: var(--d); margin-left: calc(var(--d) / -2); transform: rotate(-90deg); pointer-events: none; }
+.ring.on { display: block; }
+.ring circle { fill: none; stroke: #fff; stroke-width: 2.4; stroke-linecap: round; filter: drop-shadow(0 0 1px #0006); }
+.ring.low circle { stroke: #ff5a6a; }
+.res-badge { text-align: center; font-size: calc(26 * var(--u)); color: #ffd34a; margin: calc(-6 * var(--u)) 0 calc(10 * var(--u)); -webkit-text-stroke: calc(5 * var(--u)) #8a4f0c; }
