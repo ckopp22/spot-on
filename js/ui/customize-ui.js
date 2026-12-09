@@ -29,7 +29,7 @@ function decksView(host) {
     const samples = el('div', 'dc-samples');
     deckItems(app.items, d.id).filter((i) => isItemUnlocked(save, i.id)).slice(0, 6).forEach((i) => { const s = el('span'); setArt(s, i); samples.append(s); });
     c.append(head, samples, el('p', 'hint', `${p.have} / ${p.total} objects`));
-    c.addEventListener('pointerdown', () => app.store.update((s) => { setActiveDeck(s, d.id); }));
+    c.addEventListener('click', () => app.store.update((s) => { setActiveDeck(s, d.id); }));
     host.append(c);
   });
   if (owned().length <= 1) host.append(el('p', 'hint bubble', 'Buy more decks in the Shop. The active deck is used by every mode.'));
@@ -71,7 +71,7 @@ function looksView(host) {
       const p = el('div', `look-prev ${kind}`);
       if (kind === 'rim') p.style.background = l.color; else p.style.background = `linear-gradient(${l.top}, ${l.bottom})`;
       cell.append(p, el('span', 'look-name', l.name));
-      cell.addEventListener('pointerdown', () => app.store.update((s) => { equipLook(s, l); }));
+      cell.addEventListener('click', () => app.store.update((s) => { equipLook(s, l); }));
       grid.append(cell);
     });
     host.append(grid);

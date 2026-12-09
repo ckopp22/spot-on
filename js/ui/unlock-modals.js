@@ -6,6 +6,7 @@ import { buyDeck, buyObject, buyLook, equipLook, setActiveDeck, setAvatar, canAf
 import { confetti } from '../game/effects.js';
 import { play } from '../audio.js';
 import { vibrate } from '../haptics.js';
+import { priceTag } from './widgets.js';
 
 // Purchase modal for one locked object (MDD section 9).
 export function openPurchase(item) {
@@ -20,6 +21,19 @@ export function openPurchase(item) {
     });
     buy.disabled = missing > 0;
     m.append(art, el('p', 'reward-line outlined', item.name), el('p', 'rarity-line', item.rarity), buy);
+  });
+}
+
+// "Buy this?" step shown before any shop purchase. Cancel just closes; Buy closes and then runs onBuy.
+export function confirmBuy({ name, price, item, onBuy }) {
+  openModal('Buy this?', (m) => {
+    m.querySelector('.modal-close')?.remove();
+    const art = el('div', 'unlock-art');
+    if (item) setArt(art, item); else art.textContent = '🎨';
+    const pay = el('p', 'confirm-text'); pay.append(document.createTextNode('Spend '), priceTag(price), document.createTextNode('?'));
+    const row = el('div', 'btn-row'); row.style.justifyContent = 'center';
+    row.append(button('Cancel', 'btn-cyan btn-big', closeModal), button('Buy', 'btn-cyan btn-green btn-big', () => closeModal(onBuy)));
+    m.append(art, el('p', 'reward-line outlined', name), pay, row);
   });
 }
 

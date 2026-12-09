@@ -61,6 +61,7 @@
 /* Small cyan button (Edit, Export...) */
 .btn-cyan { --top: #5fe0ff; --bot: #17a9e8; --lip: #0b72b0; height: calc(34 * var(--u)); padding: 0 calc(16 * var(--u)); font-size: calc(18 * var(--u)); border-radius: calc(8 * var(--u)); box-shadow: 0 calc(4 * var(--u)) 0 var(--lip), inset 0 calc(2 * var(--u)) 0 #fff8; }
 .btn-red { --top: #ff6a7c; --bot: #e9475b; --lip: #a82234; }
+.btn-green { --top: #7cf064; --bot: #3fcb3a; --lip: #25891f; }
 
 /* Modal */
 #modal-root { position: absolute; inset: 0; z-index: 50; pointer-events: none; }

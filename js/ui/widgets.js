@@ -25,6 +25,6 @@ export function itemCell(item, { locked = false, isNew = false, onTap } = {}) {
   const art = el('span', 'item-art'); setArt(art, item); c.append(art);
   if (locked) c.append(priceTag(item.price));
   if (isNew) c.append(el('i', 'new-dot'));
-  if (onTap) c.addEventListener('pointerdown', onTap);
+  if (onTap) c.addEventListener('click', onTap);   // click, so scrolling the grid does not open a purchase
   return c;
 }

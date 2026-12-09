@@ -4,7 +4,7 @@ import { setArt } from '../art/svg-art.js';
 import { onTab, showTab, currentTab } from './nav.js';
 import { baseItems, isDeckOwned, looksOfKind, isSeasonal } from '../shop.js';
 import { claimFree, freeStatus, formatCountdown } from '../economy.js';
-import { purchaseDeck, purchaseLook } from './unlock-modals.js';
+import { purchaseDeck, purchaseLook, confirmBuy } from './unlock-modals.js';
 import { renderTabs, priceTag } from './widgets.js';
 import { toast } from './screens.js';
 import { play } from '../audio.js';
@@ -31,7 +31,7 @@ function deckCard(deck) {
   else {
     const b = el('button', 'btn3d buy-btn'); b.append(priceTag(deck.price));
     b.disabled = save.coins < deck.price;
-    b.addEventListener('pointerdown', (e) => { e.preventDefault(); if (!b.disabled) purchaseDeck(deck); });
+    b.addEventListener('click', () => { if (!b.disabled) confirmBuy({ name: `${deck.name} deck`, price: deck.price, item: baseItems(app.items, deck.id)[0], onBuy: () => purchaseDeck(deck) }); });   // click, not pointerdown: scrolling never buys
     foot.append(b);
     if (b.disabled) foot.append(el('span', 'need', `Need ${deck.price - save.coins} more`));
   }
@@ -52,7 +52,7 @@ function looksView(host) {
       cell.append(prev, el('span', 'look-name', l.name));
       if (owned) cell.append(el('span', 'owned-tag sm', 'Owned'));
       else { cell.append(priceTag(l.price)); if (save.coins < l.price) cell.classList.add('cant'); }
-      cell.addEventListener('pointerdown', () => { if (!owned && save.coins >= l.price) purchaseLook(l); });
+      cell.addEventListener('click', () => { if (!owned && save.coins >= l.price) confirmBuy({ name: l.name, price: l.price, onBuy: () => purchaseLook(l) }); });
       grid.append(cell);
     });
     host.append(grid);
