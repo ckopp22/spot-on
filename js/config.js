@@ -142,3 +142,5 @@ export const EFFECTS = {
 };
 
 export const SHOP = { seasonalDeck: 'christmas', seasonalMonth: 11 };   // Dec badge on Christmas
+
+export const LEADERBOARD = { maxEntries: 10 };

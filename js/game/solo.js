@@ -5,6 +5,7 @@ import { createDealer } from '../engine/dealer.js';
 import { createRng } from '../engine/rng.js';
 import { createSoloGame } from './solo-rules.js';
 import { applySoloResult } from '../economy.js';
+import { recordSolo } from '../leaderboard.js';
 import { confirmModal } from '../ui/modals.js';
 import * as hud from './hud.js';
 import { matchEffect } from './effects.js';
@@ -98,7 +99,7 @@ function finish() {
   running = false;
   const result = game.result(now());
   let coins = 0;
-  app.store.update((d) => { coins = applySoloResult(d, result); });
+  app.store.update((d) => { coins = applySoloResult(d, result); recordSolo(d, result); });
   app.store.flush();
   showSoloResults(result, coins);
 }

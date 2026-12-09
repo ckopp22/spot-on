@@ -110,3 +110,16 @@
 .look-prev.bg { border-radius: calc(12 * var(--u)); border: calc(2 * var(--u)) solid #fff8; }
 .look-live { --rim: #bdbdbd; --bg-top: #14DAFF; --bg-bottom: #4A5CFF; height: calc(150 * var(--u)); border-radius: calc(16 * var(--u)); background: linear-gradient(var(--bg-top), var(--bg-bottom)); display: grid; place-items: center; margin-bottom: calc(6 * var(--u)); }
 .look-card { width: calc(118 * var(--u)); height: calc(118 * var(--u)); border-radius: 50%; background: radial-gradient(circle at 50% 45%, #fff 55%, #d9d9d9); border: calc(6 * var(--u)) solid var(--rim); }
+
+/* Leaderboard */
+.chip-tab.filter { min-width: 0; padding: calc(6 * var(--u)) calc(16 * var(--u)); }
+.hint.empty { margin-top: calc(60 * var(--u)); font-size: calc(20 * var(--u)); }
+.lb-list { margin-top: calc(8 * var(--u)); display: grid; gap: calc(6 * var(--u)); }
+.lb-row { display: flex; align-items: center; gap: calc(10 * var(--u)); padding: calc(6 * var(--u)) calc(12 * var(--u)); border-radius: calc(12 * var(--u)); background: #0a2f8f; border: calc(3 * var(--u)) solid transparent; min-height: calc(52 * var(--u)); }
+.lb-row.mine { background: #3b55e0; border-color: #ffc800; }
+.lb-rank { width: calc(26 * var(--u)); font-weight: normal; font-size: calc(22 * var(--u)); color: #ffd34a; text-align: center; }
+.lb-avatar { width: calc(38 * var(--u)); height: calc(38 * var(--u)); border-radius: 50%; background: linear-gradient(#fff, #dcdcdc); display: grid; place-items: center; font-size: calc(24 * var(--u)); }
+.lb-name { flex: 1; min-width: 0; display: grid; font-size: calc(20 * var(--u)); }
+.lb-name span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lb-name small { font-size: calc(13 * var(--u)); color: #b9ccff; }
+.lb-score { font-size: calc(28 * var(--u)); }

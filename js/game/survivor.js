@@ -5,6 +5,7 @@ import { createDealer } from '../engine/dealer.js';
 import { createRng } from '../engine/rng.js';
 import { createSurvivorGame } from './survivor-rules.js';
 import { applySurvivorResult } from '../economy.js';
+import { recordSurvivor } from '../leaderboard.js';
 import { confirmModal } from '../ui/modals.js';
 import { showResults, fmtSec } from './results.js';
 import * as hud from './hud.js';
@@ -106,7 +107,7 @@ async function startRound() {
 function finish() {
   const r = game.result(now());
   let out;
-  app.store.update((d) => { out = applySurvivorResult(d, deckId(), r); });
+  app.store.update((d) => { out = applySurvivorResult(d, deckId(), r); recordSurvivor(d, r); });
   app.store.flush();
   showResults({
     score: { label: 'Cards cleared', value: r.cleared },
