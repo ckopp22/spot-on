@@ -143,7 +143,7 @@ Two cards are on screen. Exactly one object appears on both. The player taps it;
 
 The screenshots show 8 objects per card, so order 7 is the standard difficulty.
 
-**Choosing the order.** Count the unlocked objects in the active deck's pool. Use the largest order that fits: 57 or more objects gives n = 7, 31 to 56 gives n = 5, and 13 to 30 gives n = 3 (fallback only). Each round then draws a random subset of that size from the pool, shuffles which object stands for which symbol, and shuffles the card order, so rounds never look the same. Classic starts with 57 objects (8 per card). Each themed deck starts with 31 (6 per card) and becomes denser and harder when the player unlocks 26 more of its objects.
+**Choosing the order.** Count the unlocked objects in the active deck's pool. Use the largest order that fits: 57 or more objects gives n = 7, 31 to 56 gives n = 5, and 13 to 30 gives n = 3 (fallback only). Each round then draws a random subset of that size from the pool, shuffles which object stands for which symbol, and shuffles the card order, so rounds never look the same. Classic starts with 57 objects (8 per card). **Update:** every deck now starts with 57 objects, so cards always have 8 objects. Each deck has 80 objects in total, and the last 23 are unlocked one at a time.
 
 **Generator** (reference implementation; symbols are integers `0` to `n²+n`)
 
@@ -294,7 +294,7 @@ The collection is every object the player has unlocked. Only unlocked objects ca
 
 - Every object belongs to exactly one deck and has an id, name, deck, rarity, price and image file.
 - Classic starts with 57 unlocked objects and has 24 more to unlock, 81 in total.
-- Each themed deck unlocks its 31 base objects when the deck is bought, and has 26 bonus objects to unlock one at a time. At 57 unlocked, that deck's cards go from 6 to 8 objects.
+- Each deck unlocks its 57 base objects when bought (Classic starts with them), so cards always have 8 objects. 23 more objects per deck are unlocked one at a time.
 - Each round draws a random subset from the unlocked pool (section 5), so a bigger collection means more variety.
 - Rarity only affects price and how the object looks in the collection grid. Cards never show rarity, so rarity gives no hint about the answer.
 - Classic's 24 unlockables are split 12 Common, 8 Rare and 4 Epic. Each themed deck's 26 bonus objects are split 14 Common, 8 Rare and 4 Epic.

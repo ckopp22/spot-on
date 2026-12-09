@@ -15,6 +15,10 @@ export async function initState() {
     storage: localStorage,
     startItemIds: items.filter((i) => i.deck === 'classic' && i.rarity === 'base').map((i) => i.id),
   });
+  // Every deck is 57 base objects (8 per card). Saves from before that rule get the missing base objects of owned decks.
+  const save = app.store.get();
+  const missing = items.filter((i) => i.rarity === 'base' && save.unlockedDecks.includes(i.deck) && !save.unlockedItems.includes(i.id));
+  if (missing.length) app.store.update((d) => { d.unlockedItems.push(...missing.map((i) => i.id)); });
   // Never lose a purchase when the app closes (MDD section 13).
   addEventListener('visibilitychange', () => { if (document.hidden) app.store.flush(); });
   addEventListener('pagehide', () => app.store.flush());

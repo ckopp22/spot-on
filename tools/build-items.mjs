@@ -22,7 +22,7 @@ const glossyKeys = ['star','heart','leaf','clover','bird','car','sun','moon','cl
 base.glossy = glossy;
 // Original deck: Gemini-drawn art sliced by tools/slice-sheets.py into assets/items/original (item.art = 'img').
 const originalBase = pairs('frog 🐸|watermelon 🍉|banana 🍌|penguin 🐧|carrot 🥕|owl 🦉|birthday cake 🎂|hamburger 🍔|panda 🐼|mushroom 🍄|football 🏈|teddy bear 🧸|pineapple 🍍|turtle 🐢|kite 🪁|acorn 🌰|gift 🎁|bee 🐝|apple 🍎|rubber duck 🦆|heart ❤️|soccer ball ⚽|ice cream cone 🍦|alarm clock ⏰|ladybug 🐞|tree 🌳|cheese 🧀|pizza slice 🍕|butterfly 🦋|cat 🐱|dog 🐶');
-// Bonus order follows bonusRarity: 14 common, 8 rare, 4 epic, then 12 common, 7 rare, 4 epic.
+// First 26 are promoted to starting objects (see bonusRarity); the last 23 are the unlockables: 12 common, 7 rare, 4 epic.
 const originalBonus = pairs('sunglasses 🕶️|lightning bolt ⚡|strawberry 🍓|red balloon 🎈|umbrella ☂️|bicycle 🚲|guitar 🎸|spider 🕷️|red car 🚗|target 🎯|dolphin 🐬|campfire 🔥|cactus 🌵|rainbow 🌈'
   + '|pirate hat 🏴‍☠️|fire truck 🚒|gold medal 🏅|compass 🧭|hourglass ⏳|windmill 🌾|microphone 🎤|high heel 👠'
   + '|diamond 💎|helicopter 🚁|steam train 🚂|treasure chest 🧰'
@@ -57,19 +57,19 @@ bonus.space.push(...pairs('test tube 🧪|flask ⚗️|laptop 💻|desktop compu
 bonus.animals.push(...pairs('bird 🐦|peacock 🦚|rooster 🐓|turkey 🦃|dove 🕊️|skunk 🦨|badger 🦡|raccoon 🦝|deer 🦌|bison 🦬|ox 🐂|sheep 🐑|goat 🐐|llama 🦙|boar 🐗|cricket 🦗|jellyfish 🪼|seal 🦭|blowfish 🐡|poodle 🐩|racehorse 🐎|black cat 🐈‍⬛|water buffalo 🐃'));
 bonus.glossy.push(...pairs('pear 🍐|grapes 🍇|watermelon 🍉|lemon 🍋|pizza slice 🍕|pumpkin 🎃|cactus 🌵|frog 🐸|panda 🐼|rabbit 🐰|dog 🐶|bee 🐝|coffee mug ☕|book 📖|wall clock 🕰️|pencil ✏️|envelope ✉️|sunflower 🌻|top hat 🎩|planet Earth 🌍|wizard hat 🧙|genie lamp 🪔|unicorn 🦄'));
 glossyBonusKeys.push('pear','grapes','watermelon','lemon','pizza-slice','pumpkin','cactus','frog','panda','rabbit','dog','bee','mug','book','clock','pencil','envelope','sunflower','top-hat','earth','wizard-hat','genie-lamp','unicorn');
-// First 26 keep their original split (saves rely on it); the second batch of 23 is 12 / 7 / 4.
 bonus.original = originalBonus;
-const bonusRarity = (i) => (i < 26 ? (i < 14 ? 'common' : i < 22 ? 'rare' : 'epic') : i < 38 ? 'common' : i < 45 ? 'rare' : 'epic');
+// Every deck starts with 57 objects (8 per card): the first 26 of the 49 extras were promoted to base (ids keep their `bonus-NN` names so saves still match).
+const bonusRarity = (i) => (i < 26 ? 'base' : i < 38 ? 'common' : i < 45 ? 'rare' : 'epic');
 
 const decks = [
   { id: 'classic',   name: 'Classic',   price: 0,   accent: '#1F63F0', effect: 'sparkles',   baseCount: 57 },
-  { id: 'camping',   name: 'Camping',   price: 300, accent: '#2E9E4F', effect: 'leaves',     baseCount: 31 },
-  { id: 'sports',    name: 'Sports',    price: 300, accent: '#FF7A1A', effect: 'streamers',  baseCount: 31 },
-  { id: 'christmas', name: 'Christmas', price: 300, accent: '#D62F3A', effect: 'snowflakes', baseCount: 31 },
-  { id: 'space',     name: 'Space',     price: 400, accent: '#5B3FD6', effect: 'stars',      baseCount: 31 },
-  { id: 'animals',   name: 'Animals',   price: 400, accent: '#FFB22C', effect: 'paws',       baseCount: 31 },
-  { id: 'glossy',    name: 'Kids',      price: 400, accent: '#E8458B', effect: 'sparkles',   baseCount: 31 },
-  { id: 'original', name: 'Original', price: 400, accent: '#2FA8A0', effect: 'sparkles',   baseCount: 31 },
+  { id: 'camping',   name: 'Camping',   price: 300, accent: '#2E9E4F', effect: 'leaves',     baseCount: 57 },
+  { id: 'sports',    name: 'Sports',    price: 300, accent: '#FF7A1A', effect: 'streamers',  baseCount: 57 },
+  { id: 'christmas', name: 'Christmas', price: 300, accent: '#D62F3A', effect: 'snowflakes', baseCount: 57 },
+  { id: 'space',     name: 'Space',     price: 400, accent: '#5B3FD6', effect: 'stars',      baseCount: 57 },
+  { id: 'animals',   name: 'Animals',   price: 400, accent: '#FFB22C', effect: 'paws',       baseCount: 57 },
+  { id: 'glossy',    name: 'Kids',      price: 400, accent: '#E8458B', effect: 'sparkles',   baseCount: 57 },
+  { id: 'original', name: 'Original', price: 400, accent: '#2FA8A0', effect: 'sparkles',   baseCount: 57 },
 ];
 
 const item = (deck, id, name, emoji, rarity) => ({
@@ -79,7 +79,6 @@ const item = (deck, id, name, emoji, rarity) => ({
 
 const items = [];
 for (const d of decks) {
-  if (base[d.id].length !== d.baseCount) throw new Error(`${d.id} base count ${base[d.id].length}`);
   base[d.id].forEach(([n, e], i) => { const it = item(d.id, slug(n), cap(n), e, 'base'); if (d.id === 'glossy') it.svg = glossyKeys[i]; if (d.id === 'original') it.art = 'img'; items.push(it); });
   if (d.id === 'classic') classicUnlock.forEach(([n, e, r]) => items.push(item('classic', slug(n), cap(n), e, r)));
   else if (bonus[d.id]) {
@@ -91,6 +90,7 @@ for (const d of decks) {
 // Sanity: every object inside a deck needs its own emoji, name and id so two cards never look alike.
 for (const d of decks) {
   const mine = items.filter((i) => i.deck === d.id);
+  if (mine.filter((i) => i.rarity === 'base').length !== d.baseCount) throw new Error(`${d.id}: base count`);
   if (new Set(mine.map((i) => i.emoji)).size !== mine.length) throw new Error(`${d.id}: duplicate emoji`);
   if (new Set(mine.map((i) => i.id)).size !== mine.length) throw new Error(`${d.id}: duplicate id`);
   if (new Set(mine.map((i) => i.name)).size !== mine.length) throw new Error(`${d.id}: duplicate name`);

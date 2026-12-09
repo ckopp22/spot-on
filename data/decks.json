@@ -13,7 +13,7 @@
   "price": 300,
   "accent": "#2E9E4F",
   "effect": "leaves",
-  "baseCount": 31
+  "baseCount": 57
  },
  {
   "id": "sports",
@@ -21,7 +21,7 @@
   "price": 300,
   "accent": "#FF7A1A",
   "effect": "streamers",
-  "baseCount": 31
+  "baseCount": 57
  },
  {
   "id": "christmas",
@@ -29,7 +29,7 @@
   "price": 300,
   "accent": "#D62F3A",
   "effect": "snowflakes",
-  "baseCount": 31
+  "baseCount": 57
  },
  {
   "id": "space",
@@ -37,7 +37,7 @@
   "price": 400,
   "accent": "#5B3FD6",
   "effect": "stars",
-  "baseCount": 31
+  "baseCount": 57
  },
  {
   "id": "animals",
@@ -45,7 +45,7 @@
   "price": 400,
   "accent": "#FFB22C",
   "effect": "paws",
-  "baseCount": 31
+  "baseCount": 57
  },
  {
   "id": "glossy",
@@ -53,7 +53,7 @@
   "price": 400,
   "accent": "#E8458B",
   "effect": "sparkles",
-  "baseCount": 31
+  "baseCount": 57
  },
  {
   "id": "original",
@@ -61,6 +61,6 @@
   "price": 400,
   "accent": "#2FA8A0",
   "effect": "sparkles",
-  "baseCount": 31
+  "baseCount": 57
  }
 ]

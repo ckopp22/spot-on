@@ -27,13 +27,13 @@ test('data: counts, rarity split, unique emoji per deck, prices', () => {
     assert.ok(mine.every((i) => !/bonus/i.test(i.name)), 'no placeholder names');
     const extra = mine.filter((i) => i.rarity !== 'base');
     const n = (r) => extra.filter((i) => i.rarity === r).length;
-    assert.deepEqual(d.id === 'classic' ? [12, 8, 3] : [26, 15, 8], [n('common'), n('rare'), n('epic')]);
+    assert.deepEqual(d.id === 'classic' ? [12, 8, 3] : [12, 7, 4], [n('common'), n('rare'), n('epic')]);
     extra.forEach((i) => assert.equal(i.price, PRICES[i.rarity]));
   }
   assert.deepEqual(['camping', 'sports', 'christmas', 'space', 'animals', 'glossy', 'original'].map((id) => deck(id).price), [300, 300, 300, 400, 400, 400, 400]);
 });
 
-test('buying a deck: needs coins, adds 31 base objects, atomic', () => {
+test('buying a deck: needs coins, adds 57 base objects, atomic', () => {
   const s = fresh(250);
   assert.equal(shop.buyDeck(s, deck('camping'), items), false);
   assert.equal(s.coins, 250); assert.deepEqual(s.unlockedDecks, ['classic']);
@@ -41,18 +41,18 @@ test('buying a deck: needs coins, adds 31 base objects, atomic', () => {
   assert.equal(shop.buyDeck(s, deck('camping'), items), true);
   assert.equal(s.coins, 50);
   assert.ok(shop.isDeckOwned(s, 'camping'));
-  assert.equal(deckProgress(s, items, 'camping').have, 31);
+  assert.equal(deckProgress(s, items, 'camping').have, 57);
   assert.equal(shop.buyDeck(s, deck('camping'), items), false, 'cannot buy twice');
   assert.equal(s.coins, 50);
 });
 
-test('a bought deck can be equipped and plays with 6 objects per card', () => {
+test('a bought deck can be equipped and plays with 8 objects per card', () => {
   const s = fresh(400);
   shop.buyDeck(s, deck('space'), items);
   assert.equal(shop.setActiveDeck(s, 'space'), true);
   assert.equal(shop.setActiveDeck(s, 'animals'), false, 'not owned');
   const pool = items.filter((i) => i.deck === s.activeDeck && s.unlockedItems.includes(i.id)).map((i) => i.id);
-  assert.equal(createDealer(pool, createRng(1)).perCard, 6);
+  assert.equal(createDealer(pool, createRng(1)).perCard, 8);
 });
 
 test('unlocking every bonus object makes a themed deck denser (8 per card)', () => {
