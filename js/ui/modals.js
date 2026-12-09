@@ -143,8 +143,8 @@ export function confirmModal({ title, text, cancelLabel, confirmLabel, onConfirm
     m.append(el('p', 'confirm-text', text));
     const row = el('div', 'btn-row');
     row.style.justifyContent = 'center';
-    row.append(button(cancelLabel, 'btn-cyan', closeModal),
-      button(confirmLabel, 'btn-cyan btn-red', () => { confirmed = true; onConfirm(); }));
+    row.append(button(cancelLabel, 'btn-cyan btn-big', closeModal),
+      button(confirmLabel, 'btn-cyan btn-red btn-big', () => { confirmed = true; onConfirm(); }));
     m.append(row);
   }, () => { if (!confirmed) onCancel?.(); });
 }

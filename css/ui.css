@@ -85,6 +85,7 @@
 .label-sm:not(:first-child) { margin-top: calc(12 * var(--u)); }
 .btn-row { display: flex; gap: calc(8 * var(--u)); }
 .btn-row .btn3d { font-size: calc(16 * var(--u)); padding: 0 calc(10 * var(--u)); }
+.btn-row .btn-big { height: calc(56 * var(--u)); min-width: calc(120 * var(--u)); font-size: calc(26 * var(--u)); padding: 0 calc(22 * var(--u)); border-radius: calc(12 * var(--u)); }
 .confirm-text { text-align: center; font-size: calc(22 * var(--u)); margin: calc(4 * var(--u)) 0 calc(14 * var(--u)); line-height: 1.2; }
 
 #toast { position: absolute; z-index: 60; left: 50%; bottom: calc(130 * var(--u)); transform: translate(-50%, calc(10 * var(--u))); max-width: 80%; text-align: center; background: #0a2f8f; border: calc(3 * var(--u)) solid #5aa0ff; border-radius: calc(12 * var(--u)); padding: calc(8 * var(--u)) calc(14 * var(--u)); font-size: calc(16 * var(--u)); opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; }

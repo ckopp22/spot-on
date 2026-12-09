@@ -59,6 +59,18 @@ bonus.glossy.push(...pairs('pear 🍐|grapes 🍇|watermelon 🍉|lemon 🍋|piz
 glossyBonusKeys.push('pear','grapes','watermelon','lemon','pizza-slice','pumpkin','cactus','frog','panda','rabbit','dog','bee','mug','book','clock','pencil','envelope','sunflower','top-hat','earth','wizard-hat','genie-lamp','unicorn');
 bonus.original = originalBonus;
 // Every deck starts with 57 objects (8 per card): the first 26 of the 49 extras were promoted to base (ids keep their `bonus-NN` names so saves still match).
+// Silly deck: Brainrot art sliced by tools/slice-brainrot.py into assets/items/silly (item.art = 'img').
+// 80 objects in sheet order; the 23 unlockables are picked below (12 common, 7 rare, 4 epic), the other 57 start unlocked.
+const sillyAll = pairs('toilet 🚽|duck in boots 🦆|party capybara 🦫|screaming opossum 🦡|crying cat 😿|buff doge 🐕|sunglasses banana 🍌|screaming goat 🐐|milkshake 🥤|bowler pigeon 🕊️|rock 🪨|red bean 🔴|taco 🌮|flying toaster 🍞|pineapple pizza 🍕|winged waffle 🧇|cowboy frog 🐸|angry burger 🍔|detective axolotl 🦎|bread cat 🐈|skateboard hot dog 🌭|pizza pigeon 🐦|buff broccoli 🥦|boba alien 👽|seagull 🦅|top hat blobfish 🐡|banana cat 😹|mustache toothbrush 🪥|happy plunger 🪠|rocket snail 🐌|flying eyeball 👁️|angry fries 🍟|screaming alarm clock ⏰|knife goose 🦢|pickle in sunglasses 🥒|laser crab 🦀|snorkel shark 🦈|dancing avocado 🥑|disco sloth 🦥|goblin 👺|sad milk carton 🥛|trash raccoon 🦝|sneaker octopus 🐙|headphone flamingo 🦩|sock puppet 🧦|flying pig 🐷|dj watermelon 🍉|buff gummy bear 🧸|dabbing cactus 🌵|tutu t-rex 🦖|ufo cow 🛸|running sneaker 👟|fire chili 🌶️|sandwich ghost 👻|egg in pan 🍳|king rat 🐭|rubber chicken 🐔|screaming sandwich 🥪|flower dog 🌼|screaming bowling ball 🎳|penguin on ice 🐧|pirate cookie 🍪|dj monkey 🐵|crying onion 🧅|fire hydrant 🧯|pencil guy ✏️|balloon dog 🎈|spiral coffee ☕|melting ice cream 🍦|sad smore 🍫|toilet paper runner 🧻|sunglasses corn 🌽|happy sponge 🧽|wizard jellyfish 🪼|dumbbell lifter 🏋️|ninja carrot 🥕|caped bacon 🥓|koala lollipop 🐨|panicked alarm clock 🕰️|disguise glasses 🥸');
+const sillyTier = {
+  epic: ['disco sloth', 'ufo cow', 'dj monkey', 'buff doge'],
+  rare: ['flying pig', 'king rat', 'sandwich ghost', 'laser crab', 'snorkel shark', 'tutu t-rex', 'goblin'],
+  common: ['pirate cookie', 'wizard jellyfish', 'balloon dog', 'ninja carrot', 'caped bacon', 'koala lollipop', 'fire hydrant', 'dabbing cactus', 'rocket snail', 'flying eyeball', 'party capybara', 'cowboy frog'],
+};
+const sillyUnlock = [...sillyTier.common, ...sillyTier.rare, ...sillyTier.epic];
+const sillyStart = sillyAll.filter(([n]) => !sillyUnlock.includes(n));
+base.silly = sillyStart.slice(0, 31);
+bonus.silly = [...sillyStart.slice(31), ...sillyUnlock.map((n) => sillyAll.find((p) => p[0] === n))];
 const bonusRarity = (i) => (i < 26 ? 'base' : i < 38 ? 'common' : i < 45 ? 'rare' : 'epic');
 
 const decks = [
@@ -70,6 +82,7 @@ const decks = [
   { id: 'animals',   name: 'Animals',   price: 400, accent: '#FFB22C', effect: 'paws',       baseCount: 57 },
   { id: 'glossy',    name: 'Kids',      price: 400, accent: '#E8458B', effect: 'sparkles',   baseCount: 57 },
   { id: 'original', name: 'Original', price: 400, accent: '#2FA8A0', effect: 'sparkles',   baseCount: 57 },
+  { id: 'silly',    name: 'Silly',     price: 400, accent: '#8B4FE0', effect: 'sparkles',   baseCount: 57 },
 ];
 
 const item = (deck, id, name, emoji, rarity) => ({
@@ -77,13 +90,14 @@ const item = (deck, id, name, emoji, rarity) => ({
   file: `assets/items/${deck}/${deck}-${id}.webp`, emoji,
 });
 
+const IMG_DECKS = new Set(['original', 'silly']);   // decks drawn from picture files
 const items = [];
 for (const d of decks) {
-  base[d.id].forEach(([n, e], i) => { const it = item(d.id, slug(n), cap(n), e, 'base'); if (d.id === 'glossy') it.svg = glossyKeys[i]; if (d.id === 'original') it.art = 'img'; items.push(it); });
+  base[d.id].forEach(([n, e], i) => { const it = item(d.id, slug(n), cap(n), e, 'base'); if (d.id === 'glossy') it.svg = glossyKeys[i]; if (IMG_DECKS.has(d.id)) it.art = 'img'; items.push(it); });
   if (d.id === 'classic') classicUnlock.forEach(([n, e, r]) => items.push(item('classic', slug(n), cap(n), e, r)));
   else if (bonus[d.id]) {
     if (bonus[d.id].length !== 49) throw new Error(`${d.id} needs 49 bonus objects`);
-    bonus[d.id].forEach(([n, e], i) => { const it = item(d.id, d.id === 'original' ? slug(n) : `bonus-${String(i + 1).padStart(2, '0')}`, cap(n), e, bonusRarity(i)); if (d.id === 'glossy') it.svg = glossyBonusKeys[i]; if (d.id === 'original') it.art = 'img'; items.push(it); });
+    bonus[d.id].forEach(([n, e], i) => { const it = item(d.id, IMG_DECKS.has(d.id) ? slug(n) : `bonus-${String(i + 1).padStart(2, '0')}`, cap(n), e, bonusRarity(i)); if (d.id === 'glossy') it.svg = glossyBonusKeys[i]; if (IMG_DECKS.has(d.id)) it.art = 'img'; items.push(it); });
   }
 }
 

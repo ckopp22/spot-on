@@ -62,5 +62,13 @@
   "accent": "#2FA8A0",
   "effect": "sparkles",
   "baseCount": 57
+ },
+ {
+  "id": "silly",
+  "name": "Silly",
+  "price": 400,
+  "accent": "#8B4FE0",
+  "effect": "sparkles",
+  "baseCount": 57
  }
 ]

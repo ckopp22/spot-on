@@ -5918,5 +5918,805 @@
   "file": "assets/items/original/original-golden-key.webp",
   "emoji": "🔑",
   "art": "img"
+ },
+ {
+  "id": "silly-toilet",
+  "name": "Toilet",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-toilet.webp",
+  "emoji": "🚽",
+  "art": "img"
+ },
+ {
+  "id": "silly-duck-in-boots",
+  "name": "Duck in boots",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-duck-in-boots.webp",
+  "emoji": "🦆",
+  "art": "img"
+ },
+ {
+  "id": "silly-screaming-opossum",
+  "name": "Screaming opossum",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-screaming-opossum.webp",
+  "emoji": "🦡",
+  "art": "img"
+ },
+ {
+  "id": "silly-crying-cat",
+  "name": "Crying cat",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-crying-cat.webp",
+  "emoji": "😿",
+  "art": "img"
+ },
+ {
+  "id": "silly-sunglasses-banana",
+  "name": "Sunglasses banana",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-sunglasses-banana.webp",
+  "emoji": "🍌",
+  "art": "img"
+ },
+ {
+  "id": "silly-screaming-goat",
+  "name": "Screaming goat",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-screaming-goat.webp",
+  "emoji": "🐐",
+  "art": "img"
+ },
+ {
+  "id": "silly-milkshake",
+  "name": "Milkshake",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-milkshake.webp",
+  "emoji": "🥤",
+  "art": "img"
+ },
+ {
+  "id": "silly-bowler-pigeon",
+  "name": "Bowler pigeon",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-bowler-pigeon.webp",
+  "emoji": "🕊️",
+  "art": "img"
+ },
+ {
+  "id": "silly-rock",
+  "name": "Rock",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-rock.webp",
+  "emoji": "🪨",
+  "art": "img"
+ },
+ {
+  "id": "silly-red-bean",
+  "name": "Red bean",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-red-bean.webp",
+  "emoji": "🔴",
+  "art": "img"
+ },
+ {
+  "id": "silly-taco",
+  "name": "Taco",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-taco.webp",
+  "emoji": "🌮",
+  "art": "img"
+ },
+ {
+  "id": "silly-flying-toaster",
+  "name": "Flying toaster",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-flying-toaster.webp",
+  "emoji": "🍞",
+  "art": "img"
+ },
+ {
+  "id": "silly-pineapple-pizza",
+  "name": "Pineapple pizza",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-pineapple-pizza.webp",
+  "emoji": "🍕",
+  "art": "img"
+ },
+ {
+  "id": "silly-winged-waffle",
+  "name": "Winged waffle",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-winged-waffle.webp",
+  "emoji": "🧇",
+  "art": "img"
+ },
+ {
+  "id": "silly-angry-burger",
+  "name": "Angry burger",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-angry-burger.webp",
+  "emoji": "🍔",
+  "art": "img"
+ },
+ {
+  "id": "silly-detective-axolotl",
+  "name": "Detective axolotl",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-detective-axolotl.webp",
+  "emoji": "🦎",
+  "art": "img"
+ },
+ {
+  "id": "silly-bread-cat",
+  "name": "Bread cat",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-bread-cat.webp",
+  "emoji": "🐈",
+  "art": "img"
+ },
+ {
+  "id": "silly-skateboard-hot-dog",
+  "name": "Skateboard hot dog",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-skateboard-hot-dog.webp",
+  "emoji": "🌭",
+  "art": "img"
+ },
+ {
+  "id": "silly-pizza-pigeon",
+  "name": "Pizza pigeon",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-pizza-pigeon.webp",
+  "emoji": "🐦",
+  "art": "img"
+ },
+ {
+  "id": "silly-buff-broccoli",
+  "name": "Buff broccoli",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-buff-broccoli.webp",
+  "emoji": "🥦",
+  "art": "img"
+ },
+ {
+  "id": "silly-boba-alien",
+  "name": "Boba alien",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-boba-alien.webp",
+  "emoji": "👽",
+  "art": "img"
+ },
+ {
+  "id": "silly-seagull",
+  "name": "Seagull",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-seagull.webp",
+  "emoji": "🦅",
+  "art": "img"
+ },
+ {
+  "id": "silly-top-hat-blobfish",
+  "name": "Top hat blobfish",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-top-hat-blobfish.webp",
+  "emoji": "🐡",
+  "art": "img"
+ },
+ {
+  "id": "silly-banana-cat",
+  "name": "Banana cat",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-banana-cat.webp",
+  "emoji": "😹",
+  "art": "img"
+ },
+ {
+  "id": "silly-mustache-toothbrush",
+  "name": "Mustache toothbrush",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-mustache-toothbrush.webp",
+  "emoji": "🪥",
+  "art": "img"
+ },
+ {
+  "id": "silly-happy-plunger",
+  "name": "Happy plunger",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-happy-plunger.webp",
+  "emoji": "🪠",
+  "art": "img"
+ },
+ {
+  "id": "silly-angry-fries",
+  "name": "Angry fries",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-angry-fries.webp",
+  "emoji": "🍟",
+  "art": "img"
+ },
+ {
+  "id": "silly-screaming-alarm-clock",
+  "name": "Screaming alarm clock",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-screaming-alarm-clock.webp",
+  "emoji": "⏰",
+  "art": "img"
+ },
+ {
+  "id": "silly-knife-goose",
+  "name": "Knife goose",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-knife-goose.webp",
+  "emoji": "🦢",
+  "art": "img"
+ },
+ {
+  "id": "silly-pickle-in-sunglasses",
+  "name": "Pickle in sunglasses",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-pickle-in-sunglasses.webp",
+  "emoji": "🥒",
+  "art": "img"
+ },
+ {
+  "id": "silly-dancing-avocado",
+  "name": "Dancing avocado",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-dancing-avocado.webp",
+  "emoji": "🥑",
+  "art": "img"
+ },
+ {
+  "id": "silly-sad-milk-carton",
+  "name": "Sad milk carton",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-sad-milk-carton.webp",
+  "emoji": "🥛",
+  "art": "img"
+ },
+ {
+  "id": "silly-trash-raccoon",
+  "name": "Trash raccoon",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-trash-raccoon.webp",
+  "emoji": "🦝",
+  "art": "img"
+ },
+ {
+  "id": "silly-sneaker-octopus",
+  "name": "Sneaker octopus",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-sneaker-octopus.webp",
+  "emoji": "🐙",
+  "art": "img"
+ },
+ {
+  "id": "silly-headphone-flamingo",
+  "name": "Headphone flamingo",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-headphone-flamingo.webp",
+  "emoji": "🦩",
+  "art": "img"
+ },
+ {
+  "id": "silly-sock-puppet",
+  "name": "Sock puppet",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-sock-puppet.webp",
+  "emoji": "🧦",
+  "art": "img"
+ },
+ {
+  "id": "silly-dj-watermelon",
+  "name": "Dj watermelon",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-dj-watermelon.webp",
+  "emoji": "🍉",
+  "art": "img"
+ },
+ {
+  "id": "silly-buff-gummy-bear",
+  "name": "Buff gummy bear",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-buff-gummy-bear.webp",
+  "emoji": "🧸",
+  "art": "img"
+ },
+ {
+  "id": "silly-running-sneaker",
+  "name": "Running sneaker",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-running-sneaker.webp",
+  "emoji": "👟",
+  "art": "img"
+ },
+ {
+  "id": "silly-fire-chili",
+  "name": "Fire chili",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-fire-chili.webp",
+  "emoji": "🌶️",
+  "art": "img"
+ },
+ {
+  "id": "silly-egg-in-pan",
+  "name": "Egg in pan",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-egg-in-pan.webp",
+  "emoji": "🍳",
+  "art": "img"
+ },
+ {
+  "id": "silly-rubber-chicken",
+  "name": "Rubber chicken",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-rubber-chicken.webp",
+  "emoji": "🐔",
+  "art": "img"
+ },
+ {
+  "id": "silly-screaming-sandwich",
+  "name": "Screaming sandwich",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-screaming-sandwich.webp",
+  "emoji": "🥪",
+  "art": "img"
+ },
+ {
+  "id": "silly-flower-dog",
+  "name": "Flower dog",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-flower-dog.webp",
+  "emoji": "🌼",
+  "art": "img"
+ },
+ {
+  "id": "silly-screaming-bowling-ball",
+  "name": "Screaming bowling ball",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-screaming-bowling-ball.webp",
+  "emoji": "🎳",
+  "art": "img"
+ },
+ {
+  "id": "silly-penguin-on-ice",
+  "name": "Penguin on ice",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-penguin-on-ice.webp",
+  "emoji": "🐧",
+  "art": "img"
+ },
+ {
+  "id": "silly-crying-onion",
+  "name": "Crying onion",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-crying-onion.webp",
+  "emoji": "🧅",
+  "art": "img"
+ },
+ {
+  "id": "silly-pencil-guy",
+  "name": "Pencil guy",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-pencil-guy.webp",
+  "emoji": "✏️",
+  "art": "img"
+ },
+ {
+  "id": "silly-spiral-coffee",
+  "name": "Spiral coffee",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-spiral-coffee.webp",
+  "emoji": "☕",
+  "art": "img"
+ },
+ {
+  "id": "silly-melting-ice-cream",
+  "name": "Melting ice cream",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-melting-ice-cream.webp",
+  "emoji": "🍦",
+  "art": "img"
+ },
+ {
+  "id": "silly-sad-smore",
+  "name": "Sad smore",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-sad-smore.webp",
+  "emoji": "🍫",
+  "art": "img"
+ },
+ {
+  "id": "silly-toilet-paper-runner",
+  "name": "Toilet paper runner",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-toilet-paper-runner.webp",
+  "emoji": "🧻",
+  "art": "img"
+ },
+ {
+  "id": "silly-sunglasses-corn",
+  "name": "Sunglasses corn",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-sunglasses-corn.webp",
+  "emoji": "🌽",
+  "art": "img"
+ },
+ {
+  "id": "silly-happy-sponge",
+  "name": "Happy sponge",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-happy-sponge.webp",
+  "emoji": "🧽",
+  "art": "img"
+ },
+ {
+  "id": "silly-dumbbell-lifter",
+  "name": "Dumbbell lifter",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-dumbbell-lifter.webp",
+  "emoji": "🏋️",
+  "art": "img"
+ },
+ {
+  "id": "silly-panicked-alarm-clock",
+  "name": "Panicked alarm clock",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-panicked-alarm-clock.webp",
+  "emoji": "🕰️",
+  "art": "img"
+ },
+ {
+  "id": "silly-disguise-glasses",
+  "name": "Disguise glasses",
+  "deck": "silly",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/silly/silly-disguise-glasses.webp",
+  "emoji": "🥸",
+  "art": "img"
+ },
+ {
+  "id": "silly-pirate-cookie",
+  "name": "Pirate cookie",
+  "deck": "silly",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/silly/silly-pirate-cookie.webp",
+  "emoji": "🍪",
+  "art": "img"
+ },
+ {
+  "id": "silly-wizard-jellyfish",
+  "name": "Wizard jellyfish",
+  "deck": "silly",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/silly/silly-wizard-jellyfish.webp",
+  "emoji": "🪼",
+  "art": "img"
+ },
+ {
+  "id": "silly-balloon-dog",
+  "name": "Balloon dog",
+  "deck": "silly",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/silly/silly-balloon-dog.webp",
+  "emoji": "🎈",
+  "art": "img"
+ },
+ {
+  "id": "silly-ninja-carrot",
+  "name": "Ninja carrot",
+  "deck": "silly",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/silly/silly-ninja-carrot.webp",
+  "emoji": "🥕",
+  "art": "img"
+ },
+ {
+  "id": "silly-caped-bacon",
+  "name": "Caped bacon",
+  "deck": "silly",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/silly/silly-caped-bacon.webp",
+  "emoji": "🥓",
+  "art": "img"
+ },
+ {
+  "id": "silly-koala-lollipop",
+  "name": "Koala lollipop",
+  "deck": "silly",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/silly/silly-koala-lollipop.webp",
+  "emoji": "🐨",
+  "art": "img"
+ },
+ {
+  "id": "silly-fire-hydrant",
+  "name": "Fire hydrant",
+  "deck": "silly",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/silly/silly-fire-hydrant.webp",
+  "emoji": "🧯",
+  "art": "img"
+ },
+ {
+  "id": "silly-dabbing-cactus",
+  "name": "Dabbing cactus",
+  "deck": "silly",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/silly/silly-dabbing-cactus.webp",
+  "emoji": "🌵",
+  "art": "img"
+ },
+ {
+  "id": "silly-rocket-snail",
+  "name": "Rocket snail",
+  "deck": "silly",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/silly/silly-rocket-snail.webp",
+  "emoji": "🐌",
+  "art": "img"
+ },
+ {
+  "id": "silly-flying-eyeball",
+  "name": "Flying eyeball",
+  "deck": "silly",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/silly/silly-flying-eyeball.webp",
+  "emoji": "👁️",
+  "art": "img"
+ },
+ {
+  "id": "silly-party-capybara",
+  "name": "Party capybara",
+  "deck": "silly",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/silly/silly-party-capybara.webp",
+  "emoji": "🦫",
+  "art": "img"
+ },
+ {
+  "id": "silly-cowboy-frog",
+  "name": "Cowboy frog",
+  "deck": "silly",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/silly/silly-cowboy-frog.webp",
+  "emoji": "🐸",
+  "art": "img"
+ },
+ {
+  "id": "silly-flying-pig",
+  "name": "Flying pig",
+  "deck": "silly",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/silly/silly-flying-pig.webp",
+  "emoji": "🐷",
+  "art": "img"
+ },
+ {
+  "id": "silly-king-rat",
+  "name": "King rat",
+  "deck": "silly",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/silly/silly-king-rat.webp",
+  "emoji": "🐭",
+  "art": "img"
+ },
+ {
+  "id": "silly-sandwich-ghost",
+  "name": "Sandwich ghost",
+  "deck": "silly",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/silly/silly-sandwich-ghost.webp",
+  "emoji": "👻",
+  "art": "img"
+ },
+ {
+  "id": "silly-laser-crab",
+  "name": "Laser crab",
+  "deck": "silly",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/silly/silly-laser-crab.webp",
+  "emoji": "🦀",
+  "art": "img"
+ },
+ {
+  "id": "silly-snorkel-shark",
+  "name": "Snorkel shark",
+  "deck": "silly",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/silly/silly-snorkel-shark.webp",
+  "emoji": "🦈",
+  "art": "img"
+ },
+ {
+  "id": "silly-tutu-t-rex",
+  "name": "Tutu t-rex",
+  "deck": "silly",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/silly/silly-tutu-t-rex.webp",
+  "emoji": "🦖",
+  "art": "img"
+ },
+ {
+  "id": "silly-goblin",
+  "name": "Goblin",
+  "deck": "silly",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/silly/silly-goblin.webp",
+  "emoji": "👺",
+  "art": "img"
+ },
+ {
+  "id": "silly-disco-sloth",
+  "name": "Disco sloth",
+  "deck": "silly",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/silly/silly-disco-sloth.webp",
+  "emoji": "🦥",
+  "art": "img"
+ },
+ {
+  "id": "silly-ufo-cow",
+  "name": "Ufo cow",
+  "deck": "silly",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/silly/silly-ufo-cow.webp",
+  "emoji": "🛸",
+  "art": "img"
+ },
+ {
+  "id": "silly-dj-monkey",
+  "name": "Dj monkey",
+  "deck": "silly",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/silly/silly-dj-monkey.webp",
+  "emoji": "🐵",
+  "art": "img"
+ },
+ {
+  "id": "silly-buff-doge",
+  "name": "Buff doge",
+  "deck": "silly",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/silly/silly-buff-doge.webp",
+  "emoji": "🐕",
+  "art": "img"
  }
 ]

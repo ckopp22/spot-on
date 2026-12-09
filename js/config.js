@@ -35,7 +35,7 @@ export const DECK_ORDERS = [
 // Object placement on a card (all in units of card radius R). MDD section 5.
 export const LAYOUT = {
   ringRadius: 0.64,
-  baseSize: 0.40,
+  baseSize: 0.48,
   scaleMin: 0.82,
   scaleMax: 1.3,
   jitter: 0.05,
