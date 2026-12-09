@@ -16,6 +16,7 @@
   position: absolute; left: 50%; top: calc(70 * var(--u)); width: calc(204 * var(--u)); height: calc(204 * var(--u)); transform: translateX(-50%); border-radius: 50%;
   background: radial-gradient(circle at 50% 40%, #4fb5ee, #2b8fd8 70%); border: calc(10 * var(--u)) solid #7fd4ff; box-shadow: 0 0 0 calc(4 * var(--u)) #1b6fc2, 0 calc(8 * var(--u)) calc(16 * var(--u)) #0005;
 }
+.logo-title { position: absolute; left: 50%; top: 50%; width: calc(236 * var(--u)); transform: translate(-50%, -50%); filter: drop-shadow(0 calc(3 * var(--u)) calc(4 * var(--u)) #0006); }
 .logo-art { position: absolute; inset: calc(-4 * var(--u)); width: calc(100% + 8 * var(--u)); height: calc(60%); }
 .wordmark { position: absolute; left: 0; right: 0; top: 38%; display: flex; flex-direction: column; align-items: center; line-height: .86; transform: rotate(-4deg); }
 .wordmark span {
