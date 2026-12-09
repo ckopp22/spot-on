@@ -164,13 +164,15 @@ export const ART_SCALE = { default: 0.94, silly: 1.06 };
 // d = duration (s), type = wave, vol = 0..1 relative to master.
 const note = (f, t, d, type = 'triangle', vol = 1, to) => ({ f, t, d, type, vol, to });
 export const AUDIO = { master: 0.22, attackS: 0.005 };
+// Referee whistle: two close pitches alternating quickly give the trill, with a high pea-whistle tone.
+const whistle = (len) => Array.from({ length: Math.round(len / 0.04) }, (_, i) => note(i % 2 ? 3100 : 2750, i * 0.04, 0.06, 'sine', 0.75));
 export const SFX = {
   click:  [note(700, 0, 0.04, 'square', 0.35)],
   match:  [note(660, 0, 0.09), note(990, 0.08, 0.16)],                           // bright rising two-note chime
   wrong:  [note(120, 0, 0.28, 'sawtooth', 0.7, 70)],                              // low buzz
   swap:   [note(300, 0, 0.16, 'sine', 0.35, 900)],                                // short whoosh
-  count:  [note(520, 0, 0.13, 'sine')],                                           // countdown beep
-  go:     [note(880, 0, 0.3, 'sine')],                                            // higher "go" tone
+  count:  [note(660, 0, 0.16, 'triangle', 1), note(1320, 0, 0.1, 'sine', 0.3)],     // 3, 2, 1 beep
+  go:     whistle(0.5),                                                           // referee whistle at GO
   tick:   [note(1200, 0, 0.03, 'square', 0.3)],                                   // last 3 seconds
   coin:   [note(1320, 0, 0.1, 'sine', 0.8), note(1760, 0.07, 0.2, 'sine', 0.8)],  // pitch rises with the streak
   win:    [note(523, 0, 0.12), note(659, 0.12, 0.12), note(784, 0.24, 0.12), note(1047, 0.36, 0.4)],

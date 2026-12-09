@@ -7,13 +7,27 @@ let enabled = true;
 
 export const setSoundEnabled = (v) => { enabled = !!v; };
 
-export function unlockAudio() {
+function ensure() {
   if (!ctx) {
     const AC = globalThis.AudioContext || globalThis.webkitAudioContext;
-    if (!AC) return;
+    if (!AC) return null;
     ctx = new AC();
+    try { navigator.audioSession.type = 'playback'; } catch { /* Safari 16.4+: sound plays even with the silent switch on */ }
+    ctx.addEventListener?.('statechange', () => { if (ctx.state !== 'running') needsResume = true; });
   }
-  if (ctx.state === 'suspended') ctx.resume();
+  return ctx;
+}
+let needsResume = false;
+
+// Safari suspends (or "interrupts") the context after a call, a lock or an app switch, and only lets a real tap wake it.
+// So every tap, touch end and click tries again, not just the first one.
+export function unlockAudio() {
+  if (!ensure()) return;
+  if (ctx.state !== 'running') ctx.resume?.().catch?.(() => {});
+}
+if (typeof document !== 'undefined') {
+  for (const ev of ['pointerdown', 'touchend', 'click', 'keydown']) document.addEventListener(ev, unlockAudio, true);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && ctx && ctx.state !== 'running') ctx.resume?.().catch?.(() => {}); });
 }
 
 // Coin ding pitch multiplier: one semitone up per streak step, capped.
@@ -40,8 +54,11 @@ function schedule(notes, pitch) {
 }
 
 export function play(name, { pitch = 1 } = {}) {
-  if (!enabled || !ctx || !SFX[name]) return;
-  schedule(SFX[name], pitch);
+  if (!enabled || !SFX[name] || !ensure()) return;
+  if (ctx.state === 'running') { schedule(SFX[name], pitch); return; }
+  // Not awake yet: wake it, and play only if that happens right away (never a burst of old sounds later).
+  const asked = Date.now();
+  ctx.resume?.().then(() => { if (Date.now() - asked < 300) schedule(SFX[name], pitch); }).catch(() => {});
 }
 
 export const playCoin = (streak) => play('coin', { pitch: coinPitch(streak) });

@@ -25,9 +25,7 @@ test('every event in the sound table has a sound', () => {
   assert.deepEqual(over, [...over].sort((a, b) => b - a), 'descending');
 });
 
-test('sounds play only after unlock, and Sound OFF mutes everything', () => {
-  audio.play('match');
-  assert.equal(oscillators, 0, 'locked before first tap');
+test('sounds play once the context runs, and Sound OFF mutes everything', () => {
   audio.unlockAudio();
   audio.play('match');
   assert.equal(oscillators, SFX.match.length);
