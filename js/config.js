@@ -103,6 +103,7 @@ export const ANIM = {
   navMs: 200,
   modalMs: 220,
   matchPulseMs: 300,
+  flyToPileMs: 450,          // matched card flies to the pile
   wrongShakeMs: 350,
   cardSwapMs: 250,
   coinFlyMs: 600,

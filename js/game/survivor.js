@@ -35,6 +35,7 @@ const ringArc = $('ring').querySelector('circle');
 
 function show(swap) {
   const { top: t, bottom: b } = dealer.state();
+  if (swap) { top.flyToPile(t.ids); bottom.flyToPile(b.ids); }
   top.render(t.ids, t.seed);
   bottom.render(b.ids, b.seed);
   if (swap) { top.swapIn(); bottom.swapIn(); play('swap'); }

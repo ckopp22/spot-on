@@ -58,6 +58,19 @@ export function createCardView(el, { onTap, itemsById, useArt = ART.enabled }) {
     reveal(id) { view.nodeFor(id)?.classList.add('reveal'); },   // grows the answer; cleared when the card re-renders
     pulse(id) { const n = view.nodeFor(id); if (n) view.flash(n, 'pulse', ANIM.matchPulseMs); },
     shake(node) { view.flash(node, 'wrong', ANIM.wrongShakeMs); },
+    // Old card flies to the pile (a clone, so the real card can re-render at once). Skipped if unchanged or reduced motion.
+    flyToPile(newIds) {
+      const pile = document.getElementById('pile');
+      if (!pile || !ids.length || newIds.join() === ids.join() || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const r = el.getBoundingClientRect(), t = pile.getBoundingClientRect();
+      const c = el.cloneNode(true);
+      c.classList.remove('swap-in', 'locked', 'hurt');
+      Object.assign(c.style, { left: `${el.offsetLeft}px`, top: `${el.offsetTop}px`, width: `${el.offsetWidth}px`, height: `${el.offsetHeight}px`, margin: '0', zIndex: 2, pointerEvents: 'none' });
+      el.parentElement.append(c);
+      const dx = t.left + t.width / 2 - (r.left + r.width / 2), dy = t.top + t.height / 2 - (r.top + r.height / 2);
+      c.animate([{ transform: 'none', opacity: 1 }, { transform: `translate(${dx}px, ${dy}px) scale(.2) rotate(12deg)`, opacity: .85 }],
+        { duration: ANIM.flyToPileMs, easing: 'cubic-bezier(.5,0,.8,.5)', fill: 'forwards' }).finished.then(() => c.remove(), () => c.remove());
+    },
     swapIn() { el.classList.remove('swap-in'); void el.offsetWidth; el.classList.add('swap-in'); },
   };
   return view;
