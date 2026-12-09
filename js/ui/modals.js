@@ -131,7 +131,7 @@ function importSave() {
       if (!confirm('Replace your current progress with this save file?')) return;
       app.store.replace(obj);
       location.reload();
-    } catch { toast('That file is not a valid Spot On save.'); }
+    } catch { toast('That file is not a valid Spot That save.'); }
   });
   input.click();
 }

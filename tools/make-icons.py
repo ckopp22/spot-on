@@ -1,4 +1,4 @@
-"""Draws the original Spot On app icons into assets/icons. Run: python3 tools/make-icons.py (needs Pillow)."""
+"""Draws the original Spot That app icons into assets/icons. Run: python3 tools/make-icons.py (needs Pillow)."""
 import math
 from PIL import Image, ImageDraw, ImageFilter
 

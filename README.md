@@ -1,4 +1,4 @@
-# Spot On
+# Spot That
 
 Fast portrait matching game: two round cards, tap the one object that appears on both.
 Plain HTML, CSS and JavaScript modules. No build step. Design doc: `docs/MDD.md`.

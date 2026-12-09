@@ -11,7 +11,7 @@ const walk = (d) => readdirSync(join(root, d)).flatMap((f) => (statSync(join(roo
 
 test('manifest: PWA requirements from the MDD', () => {
   const m = JSON.parse(read('manifest.webmanifest'));
-  assert.equal(m.name, 'Spot On'); assert.equal(m.short_name, 'Spot On');
+  assert.equal(m.name, 'Spot That'); assert.equal(m.short_name, 'Spot That');
   assert.equal(m.display, 'standalone'); assert.equal(m.orientation, 'portrait');
   assert.equal(m.start_url, './'); assert.equal(m.scope, './');
   assert.equal(m.background_color, '#F7B52A'); assert.equal(m.theme_color, '#F7B52A');

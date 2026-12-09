@@ -1,4 +1,4 @@
-// Every tunable number for Spot On lives here (MDD section 2).
+// Every tunable number for Spot That lives here (MDD section 2).
 
 export const DESIGN = { width: 393, height: 852 };      // design phone, CSS px
 

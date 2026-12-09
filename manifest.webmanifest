@@ -1,6 +1,6 @@
 {
-  "name": "Spot On",
-  "short_name": "Spot On",
+  "name": "Spot That",
+  "short_name": "Spot That",
   "description": "Spot the one object that appears on both cards. Fast, portrait, offline.",
   "start_url": "./",
   "scope": "./",

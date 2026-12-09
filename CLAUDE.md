@@ -1,9 +1,9 @@
-# CLAUDE.md: Spot On
+# CLAUDE.md: Spot That
 
 Keep token usage low. Be efficient in what you read, what you write, and what you say.
 
 ## Project
-- **Name:** Spot On
+- **Name:** Spot That
 - **Type:** Portrait mobile-first web game (installable PWA), also playable on desktop
 - **Stack:** Plain HTML, CSS and JavaScript ES modules. No framework, no bundler, no build step. Tests with `node --test`.
 - **Design doc:** `docs/MDD.md` (screenshots in `reference/`: home, settings, survivor, 1v1)

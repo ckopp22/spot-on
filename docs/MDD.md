@@ -1,14 +1,14 @@
-# Spot On: Master Design Document
+# Spot That: Master Design Document
 
 Dec 9, 2026 · @Caden
 
 ## 1. Overview
 
-Spot On is a portrait-mode web game where two round cards sit on screen and the player taps the one object that appears on both. Every pair of cards shares exactly one object, so there is always a single right answer and the fun comes from speed. It will be built with Claude Code and published on GitHub Pages as an installable web app.
+Spot That is a portrait-mode web game where two round cards sit on screen and the player taps the one object that appears on both. Every pair of cards shares exactly one object, so there is always a single right answer and the fun comes from speed. It will be built with Claude Code and published on GitHub Pages as an installable web app.
 
 | Item | Decision |
 | --- | --- |
-| Title | Spot On |
+| Title | Spot That |
 | Genre | Fast visual-matching arcade and party game |
 | Platform | Mobile-first installable web app (PWA); also playable on desktop |
 | Orientation | Portrait, designed at 393 × 852 CSS px |
@@ -28,13 +28,13 @@ Spot On is a portrait-mode web game where two round cards sit on screen and the 
 
 **Reference material.** Four screenshots (home, settings, a Survivor game, a 1v1 game) define the target look and layout. Save them in the repo as `reference/home.png`, `reference/settings.png`, `reference/survivor.png` and `reference/1v1.png` so Claude Code can look at them. Layout, colors, button style and feel should match closely. The name, logo, mascot art and object illustrations in those screenshots belong to another game and must not be copied: every piece of art in Spot On is original.
 
-**Naming.** Use the Spot On name only. Do not use Spot It! or Dobble in the title, descriptions or art; those are other products' names.
+**Naming.** Use the Spot That name only. Do not use Spot It! or Dobble in the title, descriptions or art; those are other products' names.
 
 **Out of scope for version 1:** online multiplayer, accounts, real-money purchases, ads and server-side leaderboards.
 
 ## 2. Platform and tech stack
 
-Spot On is a static site: plain HTML, CSS and JavaScript modules served straight from the GitHub repo, so Claude Code can edit any file and a push is a deploy.
+Spot That is a static site: plain HTML, CSS and JavaScript modules served straight from the GitHub repo, so Claude Code can edit any file and a push is a deploy.
 
 | Area | Decision |
 | --- | --- |
@@ -509,7 +509,7 @@ spot-on/
 
 **PWA requirements**
 
-- `manifest.webmanifest`: name and short name "Spot On", `display: standalone`, `orientation: portrait`, `start_url` and `scope` both `./`, `background_color` `#0A3FBF`, `theme_color` `#1F63F0`, icons at 192 and 512 px plus a maskable 512 px icon.
+- `manifest.webmanifest`: name and short name "Spot That", `display: standalone`, `orientation: portrait`, `start_url` and `scope` both `./`, `background_color` `#0A3FBF`, `theme_color` `#1F63F0`, icons at 192 and 512 px plus a maskable 512 px icon.
 - `index.html`: `apple-touch-icon`, `apple-mobile-web-app-capable`, status bar style, and the viewport meta tag from section 2.
 - `sw.js`: precache the app shell (HTML, CSS, JS, data, fonts, UI art and the Classic deck art), cache other deck art the first time it is used, name the cache `spot-on-vN` and delete older caches on activate, and bump `N` on every release.
 

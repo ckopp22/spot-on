@@ -1,9 +1,9 @@
-/* Spot On service worker (MDD section 14).
+/* Spot That service worker (MDD section 14).
  * - Precaches the app shell (HTML, CSS, JS, data, font, icons) so the game installs and plays offline.
  * - Deck art under assets/items/ is cached the first time it is used.
  * - Bump VERSION on every release: old caches are deleted on activate.
  *   `node tools/make-precache.mjs --bump` bumps it and refreshes the list below. */
-const VERSION = 53;
+const VERSION = 54;
 const CACHE = `spot-on-v${VERSION}`;
 
 // PRECACHE-START
