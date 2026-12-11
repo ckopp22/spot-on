@@ -1,4 +1,5 @@
 import { UI, SECRET } from '../config.js';
+import { coinSplash } from './coin-splash.js';
 import { applyLook, resolveLook } from '../looks.js';
 import { app } from '../state.js';
 import { showTab, onTab } from './nav.js';
@@ -40,7 +41,7 @@ export function initHome() {
   document.querySelector('.logo-title').addEventListener('pointerdown', () => {
     const now = Date.now();
     taps = now - lastTap > SECRET.gapMs ? 1 : taps + 1; lastTap = now;
-    if (taps >= SECRET.taps) { taps = 0; app.store.update((d) => { d.coins += SECRET.coins; }); toast(`+${SECRET.coins} coins`); }
+    if (taps >= SECRET.taps) { taps = 0; app.store.update((d) => { d.coins += SECRET.coins; }); toast(`+${SECRET.coins} coins`); coinSplash(); }
   });
   onTab((tab) => { $('btn-settings').hidden = tab !== 'home'; });
   setInterval(renderFreeTag, 1000);

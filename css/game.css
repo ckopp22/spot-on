@@ -94,6 +94,14 @@
 .fly-coin { position: absolute; z-index: 9; pointer-events: none; margin: 0; }
 .res-pill { position: absolute; top: calc(30 * var(--u) + env(safe-area-inset-top)); right: calc(10 * var(--u)); z-index: 2; pointer-events: none; }
 
+.coin-splash { position: absolute; inset: 0; z-index: 60; pointer-events: none; overflow: hidden; }
+.splash-coin { position: absolute; left: 50%; top: 45%; margin: 0; opacity: 0; animation: coin-splash 1200ms cubic-bezier(.3, .6, .5, 1) forwards; }
+@keyframes coin-splash {
+  0% { opacity: 1; transform: translate(0, 0) scale(.4) rotate(0); }
+  35% { opacity: 1; transform: translate(calc(var(--dx) * .7), var(--up)) scale(1.1) rotate(calc(var(--rot) * .4)); }
+  100% { opacity: 0; transform: translate(var(--dx), var(--fall)) scale(.9) rotate(var(--rot)); }
+}
+
 /* Reduced motion (MDD section 12): no shake, confetti or slides; simple fades instead. Keep last. */
 @keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) {
@@ -105,7 +113,7 @@
   .modal { transform: none; }
   .unlock-art.bounce, .reward-art .coin { animation: fade-in .3s ease-out; }
   .countdown.pop { animation: fade-in .2s ease-out forwards; opacity: 1; }
-  .fx, .confetti, .fly-coin, .reward-art .spark { display: none; }
+  .fx, .confetti, .fly-coin, .coin-splash, .reward-art .spark { display: none; }
   .btn3d, .nav-btn, .icon-btn { transition: none; }
 }
 

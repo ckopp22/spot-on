@@ -7,6 +7,7 @@ import { baseItems, isDeckOwned, looksOfKind, isSeasonal } from '../shop.js';
 import { claimFree, freeStatus, formatCountdown } from '../economy.js';
 import { purchaseDeck, purchaseLook, confirmBuy } from './unlock-modals.js';
 import { renderTabs, priceTag } from './widgets.js';
+import { coinSplash } from './coin-splash.js';
 import { toast } from './screens.js';
 import { play } from '../audio.js';
 
@@ -68,7 +69,7 @@ function coinsView(host) {
   if (st.available) {
     const b = el('button', 'btn3d reward-btn', `CLAIM +${ECONOMY.free.coins}`);
     b.style.marginTop = '10px';
-    b.addEventListener('pointerdown', (e) => { e.preventDefault(); let n = 0; app.store.update((d) => { n = claimFree(d, Date.now()); }); if (n) { play('coin'); toast(`+${n} coins!`); } });
+    b.addEventListener('pointerdown', (e) => { e.preventDefault(); let n = 0; app.store.update((d) => { n = claimFree(d, Date.now()); }); if (n) { play('coin'); coinSplash(); toast(`+${n} coins!`); } });
     p.append(b);
   } else p.append(el('p', 'reward-wait outlined', formatCountdown(st.remainingMs)), el('p', 'hint', 'until your next free reward'));
   host.append(p, el('p', 'hint bubble', 'Coins are earned by playing. Finish rounds in Solo, Survivor and 1v1 to earn more.'));

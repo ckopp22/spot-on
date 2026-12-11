@@ -187,3 +187,6 @@ export const HAPTICS = { match: 15, wrong: 60, win: [30, 30, 60], over: 120, unl
 
 // Secret title-screen tap: SECRET.taps quick taps on the logo give SECRET.coins.
 export const SECRET = { taps: 10, gapMs: 1500, coins: 1000 };
+
+// Coin splash animation (free reward, secret tap): sizes in design px, times in ms.
+export const SPLASH = { count: 28, spread: 170, rise: 260, fall: 520, ms: 1200, delayMs: 250 };

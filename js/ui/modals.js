@@ -3,6 +3,7 @@ import { claimFree, freeStatus, formatCountdown } from '../economy.js';
 import { play } from '../audio.js';
 import { app } from '../state.js';
 import { toast } from './screens.js';
+import { coinSplash } from './coin-splash.js';
 
 // Modals dim the screen and close with the red X, a tap outside, or browser Back.
 const stack = [];
@@ -173,6 +174,7 @@ export function openFreeReward() {
           app.store.update((d) => { claimFree(d, Date.now()); });
           art.classList.remove('burst'); void art.offsetWidth; art.classList.add('burst');
           play('coin');
+          coinSplash();
           render();
         });
         body.append(b);
