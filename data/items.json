@@ -3600,31 +3600,14 @@
   "emoji": "🌡️"
  },
  {
-  "id": "animals-lion",
-  "name": "Lion",
+  "id": "animals-sea-turtle",
+  "name": "Sea turtle",
   "deck": "animals",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/animals/animals-lion.webp",
-  "emoji": "🦁"
- },
- {
-  "id": "animals-elephant",
-  "name": "Elephant",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-elephant.webp",
-  "emoji": "🐘"
- },
- {
-  "id": "animals-giraffe",
-  "name": "Giraffe",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-giraffe.webp",
-  "emoji": "🦒"
+  "file": "assets/items/animals/animals-sea-turtle.webp",
+  "emoji": "🐢",
+  "art": "img"
  },
  {
   "id": "animals-zebra",
@@ -3633,223 +3616,48 @@
   "rarity": "base",
   "price": 0,
   "file": "assets/items/animals/animals-zebra.webp",
-  "emoji": "🦓"
+  "emoji": "🦓",
+  "art": "img"
  },
  {
-  "id": "animals-monkey",
-  "name": "Monkey",
+  "id": "animals-hippo",
+  "name": "Hippo",
   "deck": "animals",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/animals/animals-monkey.webp",
-  "emoji": "🐒"
+  "file": "assets/items/animals/animals-hippo.webp",
+  "emoji": "🦛",
+  "art": "img"
  },
  {
-  "id": "animals-panda",
-  "name": "Panda",
+  "id": "animals-rhino",
+  "name": "Rhino",
   "deck": "animals",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/animals/animals-panda.webp",
-  "emoji": "🐼"
+  "file": "assets/items/animals/animals-rhino.webp",
+  "emoji": "🦏",
+  "art": "img"
  },
  {
-  "id": "animals-koala",
-  "name": "Koala",
+  "id": "animals-brown-bear",
+  "name": "Brown bear",
   "deck": "animals",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/animals/animals-koala.webp",
-  "emoji": "🐨"
+  "file": "assets/items/animals/animals-brown-bear.webp",
+  "emoji": "🐻",
+  "art": "img"
  },
  {
-  "id": "animals-kangaroo",
-  "name": "Kangaroo",
+  "id": "animals-chimpanzee",
+  "name": "Chimpanzee",
   "deck": "animals",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/animals/animals-kangaroo.webp",
-  "emoji": "🦘"
- },
- {
-  "id": "animals-fox",
-  "name": "Fox",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-fox.webp",
-  "emoji": "🦊"
- },
- {
-  "id": "animals-wolf",
-  "name": "Wolf",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-wolf.webp",
-  "emoji": "🐺"
- },
- {
-  "id": "animals-rabbit",
-  "name": "Rabbit",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-rabbit.webp",
-  "emoji": "🐰"
- },
- {
-  "id": "animals-frog",
-  "name": "Frog",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-frog.webp",
-  "emoji": "🐸"
- },
- {
-  "id": "animals-turtle",
-  "name": "Turtle",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-turtle.webp",
-  "emoji": "🐢"
- },
- {
-  "id": "animals-parrot",
-  "name": "Parrot",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-parrot.webp",
-  "emoji": "🦜"
- },
- {
-  "id": "animals-flamingo",
-  "name": "Flamingo",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-flamingo.webp",
-  "emoji": "🦩"
- },
- {
-  "id": "animals-dolphin",
-  "name": "Dolphin",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-dolphin.webp",
-  "emoji": "🐬"
- },
- {
-  "id": "animals-whale",
-  "name": "Whale",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-whale.webp",
-  "emoji": "🐳"
- },
- {
-  "id": "animals-octopus",
-  "name": "Octopus",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-octopus.webp",
-  "emoji": "🐙"
- },
- {
-  "id": "animals-shark",
-  "name": "Shark",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-shark.webp",
-  "emoji": "🦈"
- },
- {
-  "id": "animals-crab",
-  "name": "Crab",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-crab.webp",
-  "emoji": "🦀"
- },
- {
-  "id": "animals-butterfly",
-  "name": "Butterfly",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-butterfly.webp",
-  "emoji": "🦋"
- },
- {
-  "id": "animals-bee",
-  "name": "Bee",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-bee.webp",
-  "emoji": "🐝"
- },
- {
-  "id": "animals-ladybug",
-  "name": "Ladybug",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-ladybug.webp",
-  "emoji": "🐞"
- },
- {
-  "id": "animals-snail",
-  "name": "Snail",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-snail.webp",
-  "emoji": "🐌"
- },
- {
-  "id": "animals-snake",
-  "name": "Snake",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-snake.webp",
-  "emoji": "🐍"
- },
- {
-  "id": "animals-hedgehog",
-  "name": "Hedgehog",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-hedgehog.webp",
-  "emoji": "🦔"
- },
- {
-  "id": "animals-pig",
-  "name": "Pig",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-pig.webp",
-  "emoji": "🐷"
- },
- {
-  "id": "animals-cow",
-  "name": "Cow",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-cow.webp",
-  "emoji": "🐮"
+  "file": "assets/items/animals/animals-chimpanzee.webp",
+  "emoji": "🐵",
+  "art": "img"
  },
  {
   "id": "animals-sloth",
@@ -3858,466 +3666,738 @@
   "rarity": "base",
   "price": 0,
   "file": "assets/items/animals/animals-sloth.webp",
-  "emoji": "🦥"
+  "emoji": "🦥",
+  "art": "img"
  },
  {
-  "id": "animals-tiger",
-  "name": "Tiger",
+  "id": "animals-hedgehog",
+  "name": "Hedgehog",
   "deck": "animals",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/animals/animals-tiger.webp",
-  "emoji": "🐯"
+  "file": "assets/items/animals/animals-hedgehog.webp",
+  "emoji": "🦔",
+  "art": "img"
+ },
+ {
+  "id": "animals-deer",
+  "name": "Deer",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-deer.webp",
+  "emoji": "🦌",
+  "art": "img"
+ },
+ {
+  "id": "animals-moose",
+  "name": "Moose",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-moose.webp",
+  "emoji": "🫎",
+  "art": "img"
+ },
+ {
+  "id": "animals-squirrel",
+  "name": "Squirrel",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-squirrel.webp",
+  "emoji": "🐿️",
+  "art": "img"
+ },
+ {
+  "id": "animals-beaver",
+  "name": "Beaver",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-beaver.webp",
+  "emoji": "🦫",
+  "art": "img"
+ },
+ {
+  "id": "animals-skunk",
+  "name": "Skunk",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-skunk.webp",
+  "emoji": "🦨",
+  "art": "img"
+ },
+ {
+  "id": "animals-raccoon",
+  "name": "Raccoon",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-raccoon.webp",
+  "emoji": "🦝",
+  "art": "img"
+ },
+ {
+  "id": "animals-platypus",
+  "name": "Platypus",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-platypus.webp",
+  "emoji": "🐾",
+  "art": "img"
+ },
+ {
+  "id": "animals-walrus",
+  "name": "Walrus",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-walrus.webp",
+  "emoji": "🧊",
+  "art": "img"
+ },
+ {
+  "id": "animals-seal",
+  "name": "Seal",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-seal.webp",
+  "emoji": "🦭",
+  "art": "img"
+ },
+ {
+  "id": "animals-otter",
+  "name": "Otter",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-otter.webp",
+  "emoji": "🦦",
+  "art": "img"
+ },
+ {
+  "id": "animals-starfish",
+  "name": "Starfish",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-starfish.webp",
+  "emoji": "⭐",
+  "art": "img"
+ },
+ {
+  "id": "animals-seahorse",
+  "name": "Seahorse",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-seahorse.webp",
+  "emoji": "🌊",
+  "art": "img"
+ },
+ {
+  "id": "animals-crab",
+  "name": "Crab",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-crab.webp",
+  "emoji": "🦀",
+  "art": "img"
+ },
+ {
+  "id": "animals-lobster",
+  "name": "Lobster",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-lobster.webp",
+  "emoji": "🦞",
+  "art": "img"
+ },
+ {
+  "id": "animals-jellyfish",
+  "name": "Jellyfish",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-jellyfish.webp",
+  "emoji": "🪼",
+  "art": "img"
+ },
+ {
+  "id": "animals-whale",
+  "name": "Whale",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-whale.webp",
+  "emoji": "🐳",
+  "art": "img"
+ },
+ {
+  "id": "animals-camel",
+  "name": "Camel",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-camel.webp",
+  "emoji": "🐫",
+  "art": "img"
+ },
+ {
+  "id": "animals-parrot",
+  "name": "Parrot",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-parrot.webp",
+  "emoji": "🦜",
+  "art": "img"
+ },
+ {
+  "id": "animals-hummingbird",
+  "name": "Hummingbird",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-hummingbird.webp",
+  "emoji": "🌺",
+  "art": "img"
+ },
+ {
+  "id": "animals-duck",
+  "name": "Duck",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-duck.webp",
+  "emoji": "🦆",
+  "art": "img"
+ },
+ {
+  "id": "animals-swan",
+  "name": "Swan",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-swan.webp",
+  "emoji": "🦢",
+  "art": "img"
+ },
+ {
+  "id": "animals-rooster",
+  "name": "Rooster",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-rooster.webp",
+  "emoji": "🐓",
+  "art": "img"
+ },
+ {
+  "id": "animals-sheep",
+  "name": "Sheep",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-sheep.webp",
+  "emoji": "🐑",
+  "art": "img"
+ },
+ {
+  "id": "animals-pig",
+  "name": "Pig",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-pig.webp",
+  "emoji": "🐷",
+  "art": "img"
+ },
+ {
+  "id": "animals-cow",
+  "name": "Cow",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-cow.webp",
+  "emoji": "🐮",
+  "art": "img"
+ },
+ {
+  "id": "animals-horse",
+  "name": "Horse",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-horse.webp",
+  "emoji": "🐴",
+  "art": "img"
+ },
+ {
+  "id": "animals-cat",
+  "name": "Cat",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-cat.webp",
+  "emoji": "🐱",
+  "art": "img"
+ },
+ {
+  "id": "animals-dog",
+  "name": "Dog",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-dog.webp",
+  "emoji": "🐶",
+  "art": "img"
+ },
+ {
+  "id": "animals-rabbit",
+  "name": "Rabbit",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-rabbit.webp",
+  "emoji": "🐰",
+  "art": "img"
+ },
+ {
+  "id": "animals-hamster",
+  "name": "Hamster",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-hamster.webp",
+  "emoji": "🐹",
+  "art": "img"
+ },
+ {
+  "id": "animals-goat",
+  "name": "Goat",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-goat.webp",
+  "emoji": "🐐",
+  "art": "img"
+ },
+ {
+  "id": "animals-alpaca",
+  "name": "Alpaca",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-alpaca.webp",
+  "emoji": "🦙",
+  "art": "img"
+ },
+ {
+  "id": "animals-donkey",
+  "name": "Donkey",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-donkey.webp",
+  "emoji": "🫏",
+  "art": "img"
+ },
+ {
+  "id": "animals-frog",
+  "name": "Frog",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-frog.webp",
+  "emoji": "🐸",
+  "art": "img"
+ },
+ {
+  "id": "animals-chameleon",
+  "name": "Chameleon",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-chameleon.webp",
+  "emoji": "🦎",
+  "art": "img"
+ },
+ {
+  "id": "animals-crocodile",
+  "name": "Crocodile",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-crocodile.webp",
+  "emoji": "🐊",
+  "art": "img"
+ },
+ {
+  "id": "animals-iguana",
+  "name": "Iguana",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-iguana.webp",
+  "emoji": "🐲",
+  "art": "img"
+ },
+ {
+  "id": "animals-snake",
+  "name": "Snake",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-snake.webp",
+  "emoji": "🐍",
+  "art": "img"
+ },
+ {
+  "id": "animals-lemur",
+  "name": "Lemur",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-lemur.webp",
+  "emoji": "🐒",
+  "art": "img"
+ },
+ {
+  "id": "animals-meerkat",
+  "name": "Meerkat",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-meerkat.webp",
+  "emoji": "🐭",
+  "art": "img"
+ },
+ {
+  "id": "animals-hyena",
+  "name": "Hyena",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-hyena.webp",
+  "emoji": "🐕",
+  "art": "img"
+ },
+ {
+  "id": "animals-anteater",
+  "name": "Anteater",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-anteater.webp",
+  "emoji": "🐜",
+  "art": "img"
+ },
+ {
+  "id": "animals-armadillo",
+  "name": "Armadillo",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-armadillo.webp",
+  "emoji": "🛡️",
+  "art": "img"
+ },
+ {
+  "id": "animals-badger",
+  "name": "Badger",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-badger.webp",
+  "emoji": "🦡",
+  "art": "img"
+ },
+ {
+  "id": "animals-bat",
+  "name": "Bat",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-bat.webp",
+  "emoji": "🦇",
+  "art": "img"
+ },
+ {
+  "id": "animals-ladybug",
+  "name": "Ladybug",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-ladybug.webp",
+  "emoji": "🐞",
+  "art": "img"
+ },
+ {
+  "id": "animals-bee",
+  "name": "Bee",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-bee.webp",
+  "emoji": "🐝",
+  "art": "img"
+ },
+ {
+  "id": "animals-snail",
+  "name": "Snail",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-snail.webp",
+  "emoji": "🐌",
+  "art": "img"
+ },
+ {
+  "id": "animals-caterpillar",
+  "name": "Caterpillar",
+  "deck": "animals",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/animals/animals-caterpillar.webp",
+  "emoji": "🐛",
+  "art": "img"
+ },
+ {
+  "id": "animals-lion",
+  "name": "Lion",
+  "deck": "animals",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/animals/animals-lion.webp",
+  "emoji": "🦁",
+  "art": "img"
+ },
+ {
+  "id": "animals-giraffe",
+  "name": "Giraffe",
+  "deck": "animals",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/animals/animals-giraffe.webp",
+  "emoji": "🦒",
+  "art": "img"
+ },
+ {
+  "id": "animals-koala",
+  "name": "Koala",
+  "deck": "animals",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/animals/animals-koala.webp",
+  "emoji": "🐨",
+  "art": "img"
+ },
+ {
+  "id": "animals-kangaroo",
+  "name": "Kangaroo",
+  "deck": "animals",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/animals/animals-kangaroo.webp",
+  "emoji": "🦘",
+  "art": "img"
+ },
+ {
+  "id": "animals-fox",
+  "name": "Fox",
+  "deck": "animals",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/animals/animals-fox.webp",
+  "emoji": "🦊",
+  "art": "img"
+ },
+ {
+  "id": "animals-wolf",
+  "name": "Wolf",
+  "deck": "animals",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/animals/animals-wolf.webp",
+  "emoji": "🐺",
+  "art": "img"
  },
  {
   "id": "animals-penguin",
   "name": "Penguin",
   "deck": "animals",
-  "rarity": "base",
-  "price": 0,
+  "rarity": "common",
+  "price": 20,
   "file": "assets/items/animals/animals-penguin.webp",
-  "emoji": "🐧"
+  "emoji": "🐧",
+  "art": "img"
  },
  {
-  "id": "animals-bonus-01",
-  "name": "Dog",
+  "id": "animals-dolphin",
+  "name": "Dolphin",
   "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-bonus-01.webp",
-  "emoji": "🐶"
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/animals/animals-dolphin.webp",
+  "emoji": "🐬",
+  "art": "img"
  },
  {
-  "id": "animals-bonus-02",
-  "name": "Cat",
+  "id": "animals-octopus",
+  "name": "Octopus",
   "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-bonus-02.webp",
-  "emoji": "🐱"
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/animals/animals-octopus.webp",
+  "emoji": "🐙",
+  "art": "img"
  },
  {
-  "id": "animals-bonus-03",
-  "name": "Mouse",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-bonus-03.webp",
-  "emoji": "🐭"
- },
- {
-  "id": "animals-bonus-04",
-  "name": "Hamster",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-bonus-04.webp",
-  "emoji": "🐹"
- },
- {
-  "id": "animals-bonus-05",
-  "name": "Bear",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-bonus-05.webp",
-  "emoji": "🐻"
- },
- {
-  "id": "animals-bonus-06",
-  "name": "Horse",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-bonus-06.webp",
-  "emoji": "🐴"
- },
- {
-  "id": "animals-bonus-07",
-  "name": "Unicorn",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-bonus-07.webp",
-  "emoji": "🦄"
- },
- {
-  "id": "animals-bonus-08",
-  "name": "Chicken",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-bonus-08.webp",
-  "emoji": "🐔"
- },
- {
-  "id": "animals-bonus-09",
-  "name": "Duck",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-bonus-09.webp",
-  "emoji": "🦆"
- },
- {
-  "id": "animals-bonus-10",
+  "id": "animals-owl",
   "name": "Owl",
   "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-bonus-10.webp",
-  "emoji": "🦉"
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/animals/animals-owl.webp",
+  "emoji": "🦉",
+  "art": "img"
  },
  {
-  "id": "animals-bonus-11",
-  "name": "Eagle",
+  "id": "animals-flamingo",
+  "name": "Flamingo",
   "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-bonus-11.webp",
-  "emoji": "🦅"
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/animals/animals-flamingo.webp",
+  "emoji": "🦩",
+  "art": "img"
  },
  {
-  "id": "animals-bonus-12",
-  "name": "Bat",
+  "id": "animals-butterfly",
+  "name": "Butterfly",
   "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-bonus-12.webp",
-  "emoji": "🦇"
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/animals/animals-butterfly.webp",
+  "emoji": "🦋",
+  "art": "img"
  },
  {
-  "id": "animals-bonus-13",
+  "id": "animals-elephant",
+  "name": "Elephant",
+  "deck": "animals",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/animals/animals-elephant.webp",
+  "emoji": "🐘",
+  "art": "img"
+ },
+ {
+  "id": "animals-polar-bear",
+  "name": "Polar bear",
+  "deck": "animals",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/animals/animals-polar-bear.webp",
+  "emoji": "🐻‍❄️",
+  "art": "img"
+ },
+ {
+  "id": "animals-gorilla",
   "name": "Gorilla",
   "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-bonus-13.webp",
-  "emoji": "🦍"
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/animals/animals-gorilla.webp",
+  "emoji": "🦍",
+  "art": "img"
  },
  {
-  "id": "animals-bonus-14",
-  "name": "Camel",
+  "id": "animals-shark",
+  "name": "Shark",
   "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-bonus-14.webp",
-  "emoji": "🐫"
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/animals/animals-shark.webp",
+  "emoji": "🦈",
+  "art": "img"
  },
  {
-  "id": "animals-bonus-15",
-  "name": "Rhino",
+  "id": "animals-toucan",
+  "name": "Toucan",
   "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-bonus-15.webp",
-  "emoji": "🦏"
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/animals/animals-toucan.webp",
+  "emoji": "🐦",
+  "art": "img"
  },
  {
-  "id": "animals-bonus-16",
-  "name": "Hippo",
+  "id": "animals-eagle",
+  "name": "Eagle",
   "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-bonus-16.webp",
-  "emoji": "🦛"
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/animals/animals-eagle.webp",
+  "emoji": "🦅",
+  "art": "img"
  },
  {
-  "id": "animals-bonus-17",
-  "name": "Crocodile",
+  "id": "animals-cheetah",
+  "name": "Cheetah",
   "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-bonus-17.webp",
-  "emoji": "🐊"
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/animals/animals-cheetah.webp",
+  "emoji": "🐆",
+  "art": "img"
  },
  {
-  "id": "animals-bonus-18",
-  "name": "Lizard",
+  "id": "animals-tiger",
+  "name": "Tiger",
   "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-bonus-18.webp",
-  "emoji": "🦎"
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/animals/animals-tiger.webp",
+  "emoji": "🐯",
+  "art": "img"
  },
  {
-  "id": "animals-bonus-19",
-  "name": "Dragon",
+  "id": "animals-panda",
+  "name": "Panda",
   "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-bonus-19.webp",
-  "emoji": "🐉"
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/animals/animals-panda.webp",
+  "emoji": "🐼",
+  "art": "img"
  },
  {
-  "id": "animals-bonus-20",
-  "name": "Fish",
+  "id": "animals-orca",
+  "name": "Orca",
   "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-bonus-20.webp",
-  "emoji": "🐟"
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/animals/animals-orca.webp",
+  "emoji": "🐋",
+  "art": "img"
  },
  {
-  "id": "animals-bonus-21",
-  "name": "Tropical fish",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-bonus-21.webp",
-  "emoji": "🐠"
- },
- {
-  "id": "animals-bonus-22",
-  "name": "Squid",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-bonus-22.webp",
-  "emoji": "🦑"
- },
- {
-  "id": "animals-bonus-23",
-  "name": "Lobster",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-bonus-23.webp",
-  "emoji": "🦞"
- },
- {
-  "id": "animals-bonus-24",
-  "name": "Spider",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-bonus-24.webp",
-  "emoji": "🕷️"
- },
- {
-  "id": "animals-bonus-25",
-  "name": "Scorpion",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-bonus-25.webp",
-  "emoji": "🦂"
- },
- {
-  "id": "animals-bonus-26",
-  "name": "Swan",
-  "deck": "animals",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/animals/animals-bonus-26.webp",
-  "emoji": "🦢"
- },
- {
-  "id": "animals-bonus-27",
-  "name": "Bird",
-  "deck": "animals",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/animals/animals-bonus-27.webp",
-  "emoji": "🐦"
- },
- {
-  "id": "animals-bonus-28",
+  "id": "animals-peacock",
   "name": "Peacock",
   "deck": "animals",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/animals/animals-bonus-28.webp",
-  "emoji": "🦚"
- },
- {
-  "id": "animals-bonus-29",
-  "name": "Rooster",
-  "deck": "animals",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/animals/animals-bonus-29.webp",
-  "emoji": "🐓"
- },
- {
-  "id": "animals-bonus-30",
-  "name": "Turkey",
-  "deck": "animals",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/animals/animals-bonus-30.webp",
-  "emoji": "🦃"
- },
- {
-  "id": "animals-bonus-31",
-  "name": "Dove",
-  "deck": "animals",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/animals/animals-bonus-31.webp",
-  "emoji": "🕊️"
- },
- {
-  "id": "animals-bonus-32",
-  "name": "Skunk",
-  "deck": "animals",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/animals/animals-bonus-32.webp",
-  "emoji": "🦨"
- },
- {
-  "id": "animals-bonus-33",
-  "name": "Badger",
-  "deck": "animals",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/animals/animals-bonus-33.webp",
-  "emoji": "🦡"
- },
- {
-  "id": "animals-bonus-34",
-  "name": "Raccoon",
-  "deck": "animals",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/animals/animals-bonus-34.webp",
-  "emoji": "🦝"
- },
- {
-  "id": "animals-bonus-35",
-  "name": "Deer",
-  "deck": "animals",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/animals/animals-bonus-35.webp",
-  "emoji": "🦌"
- },
- {
-  "id": "animals-bonus-36",
-  "name": "Bison",
-  "deck": "animals",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/animals/animals-bonus-36.webp",
-  "emoji": "🦬"
- },
- {
-  "id": "animals-bonus-37",
-  "name": "Ox",
-  "deck": "animals",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/animals/animals-bonus-37.webp",
-  "emoji": "🐂"
- },
- {
-  "id": "animals-bonus-38",
-  "name": "Sheep",
-  "deck": "animals",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/animals/animals-bonus-38.webp",
-  "emoji": "🐑"
- },
- {
-  "id": "animals-bonus-39",
-  "name": "Goat",
-  "deck": "animals",
-  "rarity": "rare",
-  "price": 50,
-  "file": "assets/items/animals/animals-bonus-39.webp",
-  "emoji": "🐐"
- },
- {
-  "id": "animals-bonus-40",
-  "name": "Llama",
-  "deck": "animals",
-  "rarity": "rare",
-  "price": 50,
-  "file": "assets/items/animals/animals-bonus-40.webp",
-  "emoji": "🦙"
- },
- {
-  "id": "animals-bonus-41",
-  "name": "Boar",
-  "deck": "animals",
-  "rarity": "rare",
-  "price": 50,
-  "file": "assets/items/animals/animals-bonus-41.webp",
-  "emoji": "🐗"
- },
- {
-  "id": "animals-bonus-42",
-  "name": "Cricket",
-  "deck": "animals",
-  "rarity": "rare",
-  "price": 50,
-  "file": "assets/items/animals/animals-bonus-42.webp",
-  "emoji": "🦗"
- },
- {
-  "id": "animals-bonus-43",
-  "name": "Jellyfish",
-  "deck": "animals",
-  "rarity": "rare",
-  "price": 50,
-  "file": "assets/items/animals/animals-bonus-43.webp",
-  "emoji": "🪼"
- },
- {
-  "id": "animals-bonus-44",
-  "name": "Seal",
-  "deck": "animals",
-  "rarity": "rare",
-  "price": 50,
-  "file": "assets/items/animals/animals-bonus-44.webp",
-  "emoji": "🦭"
- },
- {
-  "id": "animals-bonus-45",
-  "name": "Blowfish",
-  "deck": "animals",
-  "rarity": "rare",
-  "price": 50,
-  "file": "assets/items/animals/animals-bonus-45.webp",
-  "emoji": "🐡"
- },
- {
-  "id": "animals-bonus-46",
-  "name": "Poodle",
-  "deck": "animals",
   "rarity": "epic",
   "price": 100,
-  "file": "assets/items/animals/animals-bonus-46.webp",
-  "emoji": "🐩"
- },
- {
-  "id": "animals-bonus-47",
-  "name": "Racehorse",
-  "deck": "animals",
-  "rarity": "epic",
-  "price": 100,
-  "file": "assets/items/animals/animals-bonus-47.webp",
-  "emoji": "🐎"
- },
- {
-  "id": "animals-bonus-48",
-  "name": "Black cat",
-  "deck": "animals",
-  "rarity": "epic",
-  "price": 100,
-  "file": "assets/items/animals/animals-bonus-48.webp",
-  "emoji": "🐈‍⬛"
- },
- {
-  "id": "animals-bonus-49",
-  "name": "Water buffalo",
-  "deck": "animals",
-  "rarity": "epic",
-  "price": 100,
-  "file": "assets/items/animals/animals-bonus-49.webp",
-  "emoji": "🐃"
+  "file": "assets/items/animals/animals-peacock.webp",
+  "emoji": "🦚",
+  "art": "img"
  },
  {
   "id": "glossy-star",

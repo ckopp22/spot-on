@@ -115,6 +115,17 @@ const disUnlock = [...disTier.common, ...disTier.rare, ...disTier.epic];
 const disStart = disAll.filter(([n]) => !disUnlock.includes(n));
 base.disney = disStart.slice(0, 31);
 bonus.disney = [...disStart.slice(31), ...disUnlock.map((n) => disAll.find((p) => p[0] === n))];
+// Animals deck: art sliced by tools/slice-animals.py into assets/items/animals (item.art = 'img'); replaces the emoji lists above. Same 57 start / 23 unlock split.
+const animAll = pairs('lion 🦁|tiger 🐯|elephant 🐘|giraffe 🦒|panda 🐼|koala 🐨|kangaroo 🦘|sea turtle 🐢|zebra 🦓|hippo 🦛|rhino 🦏|brown bear 🐻|polar bear 🐻‍❄️|gorilla 🦍|chimpanzee 🐵|sloth 🦥|fox 🦊|wolf 🐺|hedgehog 🦔|deer 🦌|moose 🫎|squirrel 🐿️|beaver 🦫|skunk 🦨|raccoon 🦝|platypus 🐾|walrus 🧊|penguin 🐧|seal 🦭|otter 🦦|shark 🦈|dolphin 🐬|orca 🐋|octopus 🐙|starfish ⭐|seahorse 🌊|crab 🦀|lobster 🦞|jellyfish 🪼|whale 🐳|camel 🐫|flamingo 🦩|peacock 🦚|eagle 🦅|owl 🦉|parrot 🦜|toucan 🐦|hummingbird 🌺|duck 🦆|swan 🦢|rooster 🐓|sheep 🐑|pig 🐷|cow 🐮|horse 🐴|cat 🐱|dog 🐶|rabbit 🐰|hamster 🐹|goat 🐐|alpaca 🦙|donkey 🫏|frog 🐸|chameleon 🦎|crocodile 🐊|iguana 🐲|snake 🐍|lemur 🐒|meerkat 🐭|cheetah 🐆|hyena 🐕|anteater 🐜|armadillo 🛡️|badger 🦡|bat 🦇|ladybug 🐞|bee 🐝|butterfly 🦋|snail 🐌|caterpillar 🐛');
+const animTier = {
+  epic: ['tiger', 'panda', 'orca', 'peacock'],
+  rare: ['elephant', 'polar bear', 'gorilla', 'shark', 'toucan', 'eagle', 'cheetah'],
+  common: ['lion', 'giraffe', 'koala', 'kangaroo', 'fox', 'wolf', 'penguin', 'dolphin', 'octopus', 'owl', 'flamingo', 'butterfly'],
+};
+const animUnlock = [...animTier.common, ...animTier.rare, ...animTier.epic];
+const animStart = animAll.filter(([n]) => !animUnlock.includes(n));
+base.animals = animStart.slice(0, 31);
+bonus.animals = [...animStart.slice(31), ...animUnlock.map((n) => animAll.find((p) => p[0] === n))];
 const bonusRarity = (i) => (i < 26 ? 'base' : i < 38 ? 'common' : i < 45 ? 'rare' : 'epic');
 
 const decks = [
@@ -138,7 +149,7 @@ const item = (deck, id, name, emoji, rarity) => ({
   file: `assets/items/${deck}/${deck}-${id}.webp`, emoji,
 });
 
-const IMG_DECKS = new Set(['original', 'silly', 'hospital', 'travel', 'food', 'disney']);   // decks drawn from picture files
+const IMG_DECKS = new Set(['original', 'silly', 'hospital', 'travel', 'food', 'disney', 'animals']);   // decks drawn from picture files
 const items = [];
 for (const d of decks) {
   base[d.id].forEach(([n, e], i) => { const it = item(d.id, slug(n), cap(n), e, 'base'); if (d.id === 'glossy') it.svg = glossyKeys[i]; if (IMG_DECKS.has(d.id)) it.art = 'img'; items.push(it); });
