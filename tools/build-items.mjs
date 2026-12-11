@@ -159,6 +159,17 @@ const spoUnlock = [...spoTier.common, ...spoTier.rare, ...spoTier.epic];
 const spoStart = spoAll.filter(([n]) => !spoUnlock.includes(n));
 base.sports = spoStart.slice(0, 31);
 bonus.sports = [...spoStart.slice(31), ...spoUnlock.map((n) => spoAll.find((p) => p[0] === n))];
+// Camping deck: art sliced by tools/slice-camping.py into assets/items/camping (item.art = 'img'); replaces the emoji lists above. Same 57 start / 23 unlock split.
+const campAll = pairs('tent ⛺|backpack 🎒|campfire 🔥|sleeping bag 🛌|flashlight 🔦|compass 🧭|lantern 🏮|smore 🍫|pocket knife 🔪|binoculars 🔭|enamel mug ☕|marshmallow stick 🍡|canteen 🥤|hiking boot 🥾|thermos 🍵|camper van 🚐|bear 🐻|pine tree 🌲|fishing rod 🎣|kayak 🛶|camp stove 🍳|axe 🪓|trail map 🗺️|first aid kit 🧰|tree stump 🪵|mosquito 🦟|bug spray 🧴|matches 🕯️|camp chair 🪑|picnic basket 🧺|pine cone 🌰|trail sign 🪧|deer 🦌|squirrel 🐿️|raccoon 🦝|owl 🦉|firewood 🪨|skillet 🥓|trekking pole 🦯|headlamp 💡|guitar 🎸|cooler 🧊|paddle 🏓|bell 🔔|bedroll 🧻|rain jacket 🧥|whistle 📣|rope ➰|acorn 🥜|hot dog fork 🌭|coffee pot 🫖|tackle box 📦|mosquito coil 🌀|picnic table 🍽️|mountains 🏔️|water bag 💧|night moon 🌙|mushroom 🍄|shovel ⛏️|bluebird 🐦|thermometer 🌡️|bucket hat 👒|paw print 🐾|bear crossing sign 🚸|trout 🐟|socks 🧦|fire starter ✨|hammock 🌳|pie iron 🥪|gps 📍|tripod pot 🍲|tarp 🏕️|ranger hat 🤠|trail mix 🍿|fox 🦊|camp badge 🏅|magnifying glass 🔍|water filter 🚰|gas canister ⛽|marshmallows ☁️');
+const campTier = {
+  epic: ['bear', 'campfire', 'fox', 'mountains'],
+  rare: ['lantern', 'kayak', 'camper van', 'owl', 'hammock', 'raccoon', 'compass'],
+  common: ['tent', 'backpack', 'sleeping bag', 'flashlight', 'smore', 'pine tree', 'marshmallow stick', 'deer', 'squirrel', 'binoculars', 'hiking boot', 'fishing rod'],
+};
+const campUnlock = [...campTier.common, ...campTier.rare, ...campTier.epic];
+const campStart = campAll.filter(([n]) => !campUnlock.includes(n));
+base.camping = campStart.slice(0, 31);
+bonus.camping = [...campStart.slice(31), ...campUnlock.map((n) => campAll.find((p) => p[0] === n))];
 const bonusRarity = (i) => (i < 26 ? 'base' : i < 38 ? 'common' : i < 45 ? 'rare' : 'epic');
 
 const decks = [
@@ -182,7 +193,7 @@ const item = (deck, id, name, emoji, rarity) => ({
   file: `assets/items/${deck}/${deck}-${id}.webp`, emoji,
 });
 
-const IMG_DECKS = new Set(['original', 'silly', 'hospital', 'travel', 'food', 'disney', 'animals', 'space', 'christmas', 'sports']);   // decks drawn from picture files
+const IMG_DECKS = new Set(['original', 'silly', 'hospital', 'travel', 'food', 'disney', 'animals', 'space', 'christmas', 'sports', 'camping']);   // decks drawn from picture files
 const items = [];
 for (const d of decks) {
   base[d.id].forEach(([n, e], i) => { const it = item(d.id, slug(n), cap(n), e, 'base'); if (d.id === 'glossy') it.svg = glossyKeys[i]; if (IMG_DECKS.has(d.id)) it.art = 'img'; items.push(it); });

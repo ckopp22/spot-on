@@ -720,229 +720,24 @@
   "emoji": "🛼"
  },
  {
-  "id": "camping-tent",
-  "name": "Tent",
-  "deck": "camping",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/camping/camping-tent.webp",
-  "emoji": "⛺"
- },
- {
-  "id": "camping-campfire",
-  "name": "Campfire",
-  "deck": "camping",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/camping/camping-campfire.webp",
-  "emoji": "🔥"
- },
- {
-  "id": "camping-marshmallow-on-a-stick",
-  "name": "Marshmallow on a stick",
-  "deck": "camping",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/camping/camping-marshmallow-on-a-stick.webp",
-  "emoji": "🍡"
- },
- {
-  "id": "camping-sleeping-bag",
-  "name": "Sleeping bag",
-  "deck": "camping",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/camping/camping-sleeping-bag.webp",
-  "emoji": "🛌"
- },
- {
-  "id": "camping-camping-lantern",
-  "name": "Camping lantern",
-  "deck": "camping",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/camping/camping-camping-lantern.webp",
-  "emoji": "🏮"
- },
- {
-  "id": "camping-compass",
-  "name": "Compass",
-  "deck": "camping",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/camping/camping-compass.webp",
-  "emoji": "🧭"
- },
- {
-  "id": "camping-hiking-boot",
-  "name": "Hiking boot",
-  "deck": "camping",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/camping/camping-hiking-boot.webp",
-  "emoji": "🥾"
- },
- {
-  "id": "camping-canoe",
-  "name": "Canoe",
-  "deck": "camping",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/camping/camping-canoe.webp",
-  "emoji": "🛶"
- },
- {
-  "id": "camping-paddle",
-  "name": "Paddle",
-  "deck": "camping",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/camping/camping-paddle.webp",
-  "emoji": "🥏"
- },
- {
-  "id": "camping-fishing-rod",
-  "name": "Fishing rod",
-  "deck": "camping",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/camping/camping-fishing-rod.webp",
-  "emoji": "🎣"
- },
- {
-  "id": "camping-fish",
-  "name": "Fish",
-  "deck": "camping",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/camping/camping-fish.webp",
-  "emoji": "🐟"
- },
- {
-  "id": "camping-pine-tree",
-  "name": "Pine tree",
-  "deck": "camping",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/camping/camping-pine-tree.webp",
-  "emoji": "🌲"
- },
- {
-  "id": "camping-mountain",
-  "name": "Mountain",
-  "deck": "camping",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/camping/camping-mountain.webp",
-  "emoji": "⛰️"
- },
- {
   "id": "camping-pocket-knife",
   "name": "Pocket knife",
   "deck": "camping",
   "rarity": "base",
   "price": 0,
   "file": "assets/items/camping/camping-pocket-knife.webp",
-  "emoji": "🔪"
+  "emoji": "🔪",
+  "art": "img"
  },
  {
-  "id": "camping-binoculars",
-  "name": "Binoculars",
+  "id": "camping-enamel-mug",
+  "name": "Enamel mug",
   "deck": "camping",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/camping/camping-binoculars.webp",
-  "emoji": "🔭"
- },
- {
-  "id": "camping-thermos",
-  "name": "Thermos",
-  "deck": "camping",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/camping/camping-thermos.webp",
-  "emoji": "🍶"
- },
- {
-  "id": "camping-camp-stove",
-  "name": "Camp stove",
-  "deck": "camping",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/camping/camping-camp-stove.webp",
-  "emoji": "🍳"
- },
- {
-  "id": "camping-hatchet",
-  "name": "Hatchet",
-  "deck": "camping",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/camping/camping-hatchet.webp",
-  "emoji": "🪓"
- },
- {
-  "id": "camping-rope",
-  "name": "Rope",
-  "deck": "camping",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/camping/camping-rope.webp",
-  "emoji": "🪢"
- },
- {
-  "id": "camping-trail-map",
-  "name": "Trail map",
-  "deck": "camping",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/camping/camping-trail-map.webp",
-  "emoji": "🗺️"
- },
- {
-  "id": "camping-bear",
-  "name": "Bear",
-  "deck": "camping",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/camping/camping-bear.webp",
-  "emoji": "🐻"
- },
- {
-  "id": "camping-raccoon",
-  "name": "Raccoon",
-  "deck": "camping",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/camping/camping-raccoon.webp",
-  "emoji": "🦝"
- },
- {
-  "id": "camping-owl",
-  "name": "Owl",
-  "deck": "camping",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/camping/camping-owl.webp",
-  "emoji": "🦉"
- },
- {
-  "id": "camping-firewood",
-  "name": "Firewood",
-  "deck": "camping",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/camping/camping-firewood.webp",
-  "emoji": "🪵"
- },
- {
-  "id": "camping-s-mores",
-  "name": "S'mores",
-  "deck": "camping",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/camping/camping-s-mores.webp",
-  "emoji": "🍫"
+  "file": "assets/items/camping/camping-enamel-mug.webp",
+  "emoji": "☕",
+  "art": "img"
  },
  {
   "id": "camping-canteen",
@@ -951,43 +746,68 @@
   "rarity": "base",
   "price": 0,
   "file": "assets/items/camping/camping-canteen.webp",
-  "emoji": "🧴"
+  "emoji": "🥤",
+  "art": "img"
  },
  {
-  "id": "camping-hammock",
-  "name": "Hammock",
+  "id": "camping-thermos",
+  "name": "Thermos",
   "deck": "camping",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/camping/camping-hammock.webp",
-  "emoji": "🏝️"
+  "file": "assets/items/camping/camping-thermos.webp",
+  "emoji": "🍵",
+  "art": "img"
  },
  {
-  "id": "camping-camper-van",
-  "name": "Camper van",
+  "id": "camping-camp-stove",
+  "name": "Camp stove",
   "deck": "camping",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/camping/camping-camper-van.webp",
-  "emoji": "🚐"
+  "file": "assets/items/camping/camping-camp-stove.webp",
+  "emoji": "🍳",
+  "art": "img"
  },
  {
-  "id": "camping-walking-stick",
-  "name": "Walking stick",
+  "id": "camping-axe",
+  "name": "Axe",
   "deck": "camping",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/camping/camping-walking-stick.webp",
-  "emoji": "🦯"
+  "file": "assets/items/camping/camping-axe.webp",
+  "emoji": "🪓",
+  "art": "img"
  },
  {
-  "id": "camping-log-cabin",
-  "name": "Log cabin",
+  "id": "camping-trail-map",
+  "name": "Trail map",
   "deck": "camping",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/camping/camping-log-cabin.webp",
-  "emoji": "🛖"
+  "file": "assets/items/camping/camping-trail-map.webp",
+  "emoji": "🗺️",
+  "art": "img"
+ },
+ {
+  "id": "camping-first-aid-kit",
+  "name": "First aid kit",
+  "deck": "camping",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/camping/camping-first-aid-kit.webp",
+  "emoji": "🧰",
+  "art": "img"
+ },
+ {
+  "id": "camping-tree-stump",
+  "name": "Tree stump",
+  "deck": "camping",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/camping/camping-tree-stump.webp",
+  "emoji": "🪵",
+  "art": "img"
  },
  {
   "id": "camping-mosquito",
@@ -996,448 +816,708 @@
   "rarity": "base",
   "price": 0,
   "file": "assets/items/camping/camping-mosquito.webp",
-  "emoji": "🦟"
+  "emoji": "🦟",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-01",
-  "name": "Sunrise",
+  "id": "camping-bug-spray",
+  "name": "Bug spray",
   "deck": "camping",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/camping/camping-bonus-01.webp",
-  "emoji": "🌅"
+  "file": "assets/items/camping/camping-bug-spray.webp",
+  "emoji": "🧴",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-02",
-  "name": "Starry night",
+  "id": "camping-matches",
+  "name": "Matches",
   "deck": "camping",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/camping/camping-bonus-02.webp",
-  "emoji": "🌃"
+  "file": "assets/items/camping/camping-matches.webp",
+  "emoji": "🕯️",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-03",
-  "name": "Moon",
+  "id": "camping-camp-chair",
+  "name": "Camp chair",
   "deck": "camping",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/camping/camping-bonus-03.webp",
-  "emoji": "🌙"
+  "file": "assets/items/camping/camping-camp-chair.webp",
+  "emoji": "🪑",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-04",
-  "name": "Shooting star",
+  "id": "camping-picnic-basket",
+  "name": "Picnic basket",
   "deck": "camping",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/camping/camping-bonus-04.webp",
-  "emoji": "🌠"
+  "file": "assets/items/camping/camping-picnic-basket.webp",
+  "emoji": "🧺",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-05",
-  "name": "Rain cloud",
+  "id": "camping-pine-cone",
+  "name": "Pine cone",
   "deck": "camping",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/camping/camping-bonus-05.webp",
-  "emoji": "🌧️"
+  "file": "assets/items/camping/camping-pine-cone.webp",
+  "emoji": "🌰",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-06",
-  "name": "Rainbow",
+  "id": "camping-trail-sign",
+  "name": "Trail sign",
   "deck": "camping",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/camping/camping-bonus-06.webp",
-  "emoji": "🌈"
+  "file": "assets/items/camping/camping-trail-sign.webp",
+  "emoji": "🪧",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-07",
-  "name": "Lightning",
+  "id": "camping-firewood",
+  "name": "Firewood",
   "deck": "camping",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/camping/camping-bonus-07.webp",
-  "emoji": "⚡"
+  "file": "assets/items/camping/camping-firewood.webp",
+  "emoji": "🪨",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-08",
-  "name": "Deer",
+  "id": "camping-skillet",
+  "name": "Skillet",
   "deck": "camping",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/camping/camping-bonus-08.webp",
-  "emoji": "🦌"
+  "file": "assets/items/camping/camping-skillet.webp",
+  "emoji": "🥓",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-09",
-  "name": "Squirrel",
+  "id": "camping-trekking-pole",
+  "name": "Trekking pole",
   "deck": "camping",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/camping/camping-bonus-09.webp",
-  "emoji": "🐿️"
+  "file": "assets/items/camping/camping-trekking-pole.webp",
+  "emoji": "🦯",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-10",
-  "name": "Frog",
+  "id": "camping-headlamp",
+  "name": "Headlamp",
   "deck": "camping",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/camping/camping-bonus-10.webp",
-  "emoji": "🐸"
+  "file": "assets/items/camping/camping-headlamp.webp",
+  "emoji": "💡",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-11",
-  "name": "Butterfly",
-  "deck": "camping",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/camping/camping-bonus-11.webp",
-  "emoji": "🦋"
- },
- {
-  "id": "camping-bonus-12",
-  "name": "Beetle",
-  "deck": "camping",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/camping/camping-bonus-12.webp",
-  "emoji": "🪲"
- },
- {
-  "id": "camping-bonus-13",
-  "name": "Mushroom",
-  "deck": "camping",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/camping/camping-bonus-13.webp",
-  "emoji": "🍄"
- },
- {
-  "id": "camping-bonus-14",
-  "name": "Acorn",
-  "deck": "camping",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/camping/camping-bonus-14.webp",
-  "emoji": "🌰"
- },
- {
-  "id": "camping-bonus-15",
-  "name": "Leaf",
-  "deck": "camping",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/camping/camping-bonus-15.webp",
-  "emoji": "🍃"
- },
- {
-  "id": "camping-bonus-16",
-  "name": "Daisy",
-  "deck": "camping",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/camping/camping-bonus-16.webp",
-  "emoji": "🌼"
- },
- {
-  "id": "camping-bonus-17",
-  "name": "Cactus",
-  "deck": "camping",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/camping/camping-bonus-17.webp",
-  "emoji": "🌵"
- },
- {
-  "id": "camping-bonus-18",
-  "name": "Wave",
-  "deck": "camping",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/camping/camping-bonus-18.webp",
-  "emoji": "🌊"
- },
- {
-  "id": "camping-bonus-19",
+  "id": "camping-guitar",
   "name": "Guitar",
   "deck": "camping",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/camping/camping-bonus-19.webp",
-  "emoji": "🎸"
+  "file": "assets/items/camping/camping-guitar.webp",
+  "emoji": "🎸",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-20",
-  "name": "Backpack",
+  "id": "camping-cooler",
+  "name": "Cooler",
   "deck": "camping",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/camping/camping-bonus-20.webp",
-  "emoji": "🎒"
+  "file": "assets/items/camping/camping-cooler.webp",
+  "emoji": "🧊",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-21",
-  "name": "Sunglasses",
+  "id": "camping-paddle",
+  "name": "Paddle",
   "deck": "camping",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/camping/camping-bonus-21.webp",
-  "emoji": "🕶️"
+  "file": "assets/items/camping/camping-paddle.webp",
+  "emoji": "🏓",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-22",
-  "name": "Hot dog",
+  "id": "camping-bell",
+  "name": "Bell",
   "deck": "camping",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/camping/camping-bonus-22.webp",
-  "emoji": "🌭"
+  "file": "assets/items/camping/camping-bell.webp",
+  "emoji": "🔔",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-23",
-  "name": "Corn",
+  "id": "camping-bedroll",
+  "name": "Bedroll",
   "deck": "camping",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/camping/camping-bonus-23.webp",
-  "emoji": "🌽"
+  "file": "assets/items/camping/camping-bedroll.webp",
+  "emoji": "🧻",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-24",
-  "name": "Water drop",
+  "id": "camping-rain-jacket",
+  "name": "Rain jacket",
   "deck": "camping",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/camping/camping-bonus-24.webp",
-  "emoji": "💧"
+  "file": "assets/items/camping/camping-rain-jacket.webp",
+  "emoji": "🧥",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-25",
-  "name": "First aid kit",
+  "id": "camping-whistle",
+  "name": "Whistle",
   "deck": "camping",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/camping/camping-bonus-25.webp",
-  "emoji": "🧰"
+  "file": "assets/items/camping/camping-whistle.webp",
+  "emoji": "📣",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-26",
+  "id": "camping-rope",
+  "name": "Rope",
+  "deck": "camping",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/camping/camping-rope.webp",
+  "emoji": "➰",
+  "art": "img"
+ },
+ {
+  "id": "camping-acorn",
+  "name": "Acorn",
+  "deck": "camping",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/camping/camping-acorn.webp",
+  "emoji": "🥜",
+  "art": "img"
+ },
+ {
+  "id": "camping-hot-dog-fork",
+  "name": "Hot dog fork",
+  "deck": "camping",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/camping/camping-hot-dog-fork.webp",
+  "emoji": "🌭",
+  "art": "img"
+ },
+ {
+  "id": "camping-coffee-pot",
+  "name": "Coffee pot",
+  "deck": "camping",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/camping/camping-coffee-pot.webp",
+  "emoji": "🫖",
+  "art": "img"
+ },
+ {
+  "id": "camping-tackle-box",
+  "name": "Tackle box",
+  "deck": "camping",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/camping/camping-tackle-box.webp",
+  "emoji": "📦",
+  "art": "img"
+ },
+ {
+  "id": "camping-mosquito-coil",
+  "name": "Mosquito coil",
+  "deck": "camping",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/camping/camping-mosquito-coil.webp",
+  "emoji": "🌀",
+  "art": "img"
+ },
+ {
+  "id": "camping-picnic-table",
+  "name": "Picnic table",
+  "deck": "camping",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/camping/camping-picnic-table.webp",
+  "emoji": "🍽️",
+  "art": "img"
+ },
+ {
+  "id": "camping-water-bag",
+  "name": "Water bag",
+  "deck": "camping",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/camping/camping-water-bag.webp",
+  "emoji": "💧",
+  "art": "img"
+ },
+ {
+  "id": "camping-night-moon",
+  "name": "Night moon",
+  "deck": "camping",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/camping/camping-night-moon.webp",
+  "emoji": "🌙",
+  "art": "img"
+ },
+ {
+  "id": "camping-mushroom",
+  "name": "Mushroom",
+  "deck": "camping",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/camping/camping-mushroom.webp",
+  "emoji": "🍄",
+  "art": "img"
+ },
+ {
+  "id": "camping-shovel",
+  "name": "Shovel",
+  "deck": "camping",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/camping/camping-shovel.webp",
+  "emoji": "⛏️",
+  "art": "img"
+ },
+ {
+  "id": "camping-bluebird",
+  "name": "Bluebird",
+  "deck": "camping",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/camping/camping-bluebird.webp",
+  "emoji": "🐦",
+  "art": "img"
+ },
+ {
+  "id": "camping-thermometer",
+  "name": "Thermometer",
+  "deck": "camping",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/camping/camping-thermometer.webp",
+  "emoji": "🌡️",
+  "art": "img"
+ },
+ {
+  "id": "camping-bucket-hat",
+  "name": "Bucket hat",
+  "deck": "camping",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/camping/camping-bucket-hat.webp",
+  "emoji": "👒",
+  "art": "img"
+ },
+ {
+  "id": "camping-paw-print",
+  "name": "Paw print",
+  "deck": "camping",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/camping/camping-paw-print.webp",
+  "emoji": "🐾",
+  "art": "img"
+ },
+ {
+  "id": "camping-bear-crossing-sign",
+  "name": "Bear crossing sign",
+  "deck": "camping",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/camping/camping-bear-crossing-sign.webp",
+  "emoji": "🚸",
+  "art": "img"
+ },
+ {
+  "id": "camping-trout",
+  "name": "Trout",
+  "deck": "camping",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/camping/camping-trout.webp",
+  "emoji": "🐟",
+  "art": "img"
+ },
+ {
+  "id": "camping-socks",
+  "name": "Socks",
+  "deck": "camping",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/camping/camping-socks.webp",
+  "emoji": "🧦",
+  "art": "img"
+ },
+ {
+  "id": "camping-fire-starter",
+  "name": "Fire starter",
+  "deck": "camping",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/camping/camping-fire-starter.webp",
+  "emoji": "✨",
+  "art": "img"
+ },
+ {
+  "id": "camping-pie-iron",
+  "name": "Pie iron",
+  "deck": "camping",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/camping/camping-pie-iron.webp",
+  "emoji": "🥪",
+  "art": "img"
+ },
+ {
+  "id": "camping-gps",
+  "name": "Gps",
+  "deck": "camping",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/camping/camping-gps.webp",
+  "emoji": "📍",
+  "art": "img"
+ },
+ {
+  "id": "camping-tripod-pot",
+  "name": "Tripod pot",
+  "deck": "camping",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/camping/camping-tripod-pot.webp",
+  "emoji": "🍲",
+  "art": "img"
+ },
+ {
+  "id": "camping-tarp",
+  "name": "Tarp",
+  "deck": "camping",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/camping/camping-tarp.webp",
+  "emoji": "🏕️",
+  "art": "img"
+ },
+ {
+  "id": "camping-ranger-hat",
   "name": "Ranger hat",
   "deck": "camping",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/camping/camping-bonus-26.webp",
-  "emoji": "🤠"
+  "file": "assets/items/camping/camping-ranger-hat.webp",
+  "emoji": "🤠",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-27",
-  "name": "Campsite",
+  "id": "camping-trail-mix",
+  "name": "Trail mix",
+  "deck": "camping",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/camping/camping-trail-mix.webp",
+  "emoji": "🍿",
+  "art": "img"
+ },
+ {
+  "id": "camping-camp-badge",
+  "name": "Camp badge",
+  "deck": "camping",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/camping/camping-camp-badge.webp",
+  "emoji": "🏅",
+  "art": "img"
+ },
+ {
+  "id": "camping-magnifying-glass",
+  "name": "Magnifying glass",
+  "deck": "camping",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/camping/camping-magnifying-glass.webp",
+  "emoji": "🔍",
+  "art": "img"
+ },
+ {
+  "id": "camping-water-filter",
+  "name": "Water filter",
+  "deck": "camping",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/camping/camping-water-filter.webp",
+  "emoji": "🚰",
+  "art": "img"
+ },
+ {
+  "id": "camping-gas-canister",
+  "name": "Gas canister",
+  "deck": "camping",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/camping/camping-gas-canister.webp",
+  "emoji": "⛽",
+  "art": "img"
+ },
+ {
+  "id": "camping-marshmallows",
+  "name": "Marshmallows",
+  "deck": "camping",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/camping/camping-marshmallows.webp",
+  "emoji": "☁️",
+  "art": "img"
+ },
+ {
+  "id": "camping-tent",
+  "name": "Tent",
   "deck": "camping",
   "rarity": "common",
   "price": 20,
-  "file": "assets/items/camping/camping-bonus-27.webp",
-  "emoji": "🏕️"
+  "file": "assets/items/camping/camping-tent.webp",
+  "emoji": "⛺",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-28",
-  "name": "Mountain sunrise",
+  "id": "camping-backpack",
+  "name": "Backpack",
   "deck": "camping",
   "rarity": "common",
   "price": 20,
-  "file": "assets/items/camping/camping-bonus-28.webp",
-  "emoji": "🌄"
+  "file": "assets/items/camping/camping-backpack.webp",
+  "emoji": "🎒",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-29",
-  "name": "Scarf",
+  "id": "camping-sleeping-bag",
+  "name": "Sleeping bag",
   "deck": "camping",
   "rarity": "common",
   "price": 20,
-  "file": "assets/items/camping/camping-bonus-29.webp",
-  "emoji": "🧣"
+  "file": "assets/items/camping/camping-sleeping-bag.webp",
+  "emoji": "🛌",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-30",
-  "name": "Ball cap",
+  "id": "camping-flashlight",
+  "name": "Flashlight",
   "deck": "camping",
   "rarity": "common",
   "price": 20,
-  "file": "assets/items/camping/camping-bonus-30.webp",
-  "emoji": "🧢"
+  "file": "assets/items/camping/camping-flashlight.webp",
+  "emoji": "🔦",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-31",
-  "name": "Sandwich",
+  "id": "camping-smore",
+  "name": "Smore",
   "deck": "camping",
   "rarity": "common",
   "price": 20,
-  "file": "assets/items/camping/camping-bonus-31.webp",
-  "emoji": "🥪"
+  "file": "assets/items/camping/camping-smore.webp",
+  "emoji": "🍫",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-32",
-  "name": "Coffee",
+  "id": "camping-pine-tree",
+  "name": "Pine tree",
   "deck": "camping",
   "rarity": "common",
   "price": 20,
-  "file": "assets/items/camping/camping-bonus-32.webp",
-  "emoji": "☕"
+  "file": "assets/items/camping/camping-pine-tree.webp",
+  "emoji": "🌲",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-33",
-  "name": "Canned beans",
+  "id": "camping-marshmallow-stick",
+  "name": "Marshmallow stick",
   "deck": "camping",
   "rarity": "common",
   "price": 20,
-  "file": "assets/items/camping/camping-bonus-33.webp",
-  "emoji": "🥫"
+  "file": "assets/items/camping/camping-marshmallow-stick.webp",
+  "emoji": "🍡",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-34",
-  "name": "Beaver",
+  "id": "camping-deer",
+  "name": "Deer",
   "deck": "camping",
   "rarity": "common",
   "price": 20,
-  "file": "assets/items/camping/camping-bonus-34.webp",
-  "emoji": "🦫"
+  "file": "assets/items/camping/camping-deer.webp",
+  "emoji": "🦌",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-35",
-  "name": "Hedgehog",
+  "id": "camping-squirrel",
+  "name": "Squirrel",
   "deck": "camping",
   "rarity": "common",
   "price": 20,
-  "file": "assets/items/camping/camping-bonus-35.webp",
-  "emoji": "🦔"
+  "file": "assets/items/camping/camping-squirrel.webp",
+  "emoji": "🐿️",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-36",
-  "name": "Otter",
+  "id": "camping-binoculars",
+  "name": "Binoculars",
   "deck": "camping",
   "rarity": "common",
   "price": 20,
-  "file": "assets/items/camping/camping-bonus-36.webp",
-  "emoji": "🦦"
+  "file": "assets/items/camping/camping-binoculars.webp",
+  "emoji": "🔭",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-37",
-  "name": "Bandage",
+  "id": "camping-hiking-boot",
+  "name": "Hiking boot",
   "deck": "camping",
   "rarity": "common",
   "price": 20,
-  "file": "assets/items/camping/camping-bonus-37.webp",
-  "emoji": "🩹"
+  "file": "assets/items/camping/camping-hiking-boot.webp",
+  "emoji": "🥾",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-38",
-  "name": "Fire extinguisher",
+  "id": "camping-fishing-rod",
+  "name": "Fishing rod",
   "deck": "camping",
   "rarity": "common",
   "price": 20,
-  "file": "assets/items/camping/camping-bonus-38.webp",
-  "emoji": "🧯"
+  "file": "assets/items/camping/camping-fishing-rod.webp",
+  "emoji": "🎣",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-39",
-  "name": "Pickup truck",
+  "id": "camping-lantern",
+  "name": "Lantern",
   "deck": "camping",
   "rarity": "rare",
   "price": 50,
-  "file": "assets/items/camping/camping-bonus-39.webp",
-  "emoji": "🛻"
+  "file": "assets/items/camping/camping-lantern.webp",
+  "emoji": "🏮",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-40",
-  "name": "Thermometer",
+  "id": "camping-kayak",
+  "name": "Kayak",
   "deck": "camping",
   "rarity": "rare",
   "price": 50,
-  "file": "assets/items/camping/camping-bonus-40.webp",
-  "emoji": "🌡️"
+  "file": "assets/items/camping/camping-kayak.webp",
+  "emoji": "🛶",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-41",
-  "name": "Hamburger",
+  "id": "camping-camper-van",
+  "name": "Camper van",
   "deck": "camping",
   "rarity": "rare",
   "price": 50,
-  "file": "assets/items/camping/camping-bonus-41.webp",
-  "emoji": "🍔"
+  "file": "assets/items/camping/camping-camper-van.webp",
+  "emoji": "🚐",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-42",
-  "name": "Pancakes",
+  "id": "camping-owl",
+  "name": "Owl",
   "deck": "camping",
   "rarity": "rare",
   "price": 50,
-  "file": "assets/items/camping/camping-bonus-42.webp",
-  "emoji": "🥞"
+  "file": "assets/items/camping/camping-owl.webp",
+  "emoji": "🦉",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-43",
-  "name": "Bacon",
+  "id": "camping-hammock",
+  "name": "Hammock",
   "deck": "camping",
   "rarity": "rare",
   "price": 50,
-  "file": "assets/items/camping/camping-bonus-43.webp",
-  "emoji": "🥓"
+  "file": "assets/items/camping/camping-hammock.webp",
+  "emoji": "🌳",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-44",
-  "name": "Pie",
+  "id": "camping-raccoon",
+  "name": "Raccoon",
   "deck": "camping",
   "rarity": "rare",
   "price": 50,
-  "file": "assets/items/camping/camping-bonus-44.webp",
-  "emoji": "🥧"
+  "file": "assets/items/camping/camping-raccoon.webp",
+  "emoji": "🦝",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-45",
-  "name": "Wolf",
+  "id": "camping-compass",
+  "name": "Compass",
   "deck": "camping",
   "rarity": "rare",
   "price": 50,
-  "file": "assets/items/camping/camping-bonus-45.webp",
-  "emoji": "🐺"
+  "file": "assets/items/camping/camping-compass.webp",
+  "emoji": "🧭",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-46",
+  "id": "camping-bear",
+  "name": "Bear",
+  "deck": "camping",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/camping/camping-bear.webp",
+  "emoji": "🐻",
+  "art": "img"
+ },
+ {
+  "id": "camping-campfire",
+  "name": "Campfire",
+  "deck": "camping",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/camping/camping-campfire.webp",
+  "emoji": "🔥",
+  "art": "img"
+ },
+ {
+  "id": "camping-fox",
   "name": "Fox",
   "deck": "camping",
   "rarity": "epic",
   "price": 100,
-  "file": "assets/items/camping/camping-bonus-46.webp",
-  "emoji": "🦊"
+  "file": "assets/items/camping/camping-fox.webp",
+  "emoji": "🦊",
+  "art": "img"
  },
  {
-  "id": "camping-bonus-47",
-  "name": "Eagle",
+  "id": "camping-mountains",
+  "name": "Mountains",
   "deck": "camping",
   "rarity": "epic",
   "price": 100,
-  "file": "assets/items/camping/camping-bonus-47.webp",
-  "emoji": "🦅"
- },
- {
-  "id": "camping-bonus-48",
-  "name": "Duck",
-  "deck": "camping",
-  "rarity": "epic",
-  "price": 100,
-  "file": "assets/items/camping/camping-bonus-48.webp",
-  "emoji": "🦆"
- },
- {
-  "id": "camping-bonus-49",
-  "name": "Snake",
-  "deck": "camping",
-  "rarity": "epic",
-  "price": 100,
-  "file": "assets/items/camping/camping-bonus-49.webp",
-  "emoji": "🐍"
+  "file": "assets/items/camping/camping-mountains.webp",
+  "emoji": "🏔️",
+  "art": "img"
  },
  {
   "id": "sports-shuttlecock",
