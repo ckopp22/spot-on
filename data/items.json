@@ -6718,5 +6718,805 @@
   "file": "assets/items/silly/silly-buff-doge.webp",
   "emoji": "🐕",
   "art": "img"
+ },
+ {
+  "id": "hospital-thermometer",
+  "name": "Thermometer",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-thermometer.webp",
+  "emoji": "🌡️",
+  "art": "img"
+ },
+ {
+  "id": "hospital-hospital-bed",
+  "name": "Hospital bed",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-hospital-bed.webp",
+  "emoji": "🛏️",
+  "art": "img"
+ },
+ {
+  "id": "hospital-checklist",
+  "name": "Checklist",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-checklist.webp",
+  "emoji": "📋",
+  "art": "img"
+ },
+ {
+  "id": "hospital-bandage",
+  "name": "Bandage",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-bandage.webp",
+  "emoji": "🩹",
+  "art": "img"
+ },
+ {
+  "id": "hospital-rx-bottle",
+  "name": "Rx bottle",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-rx-bottle.webp",
+  "emoji": "💊",
+  "art": "img"
+ },
+ {
+  "id": "hospital-iv-stand",
+  "name": "Iv stand",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-iv-stand.webp",
+  "emoji": "💧",
+  "art": "img"
+ },
+ {
+  "id": "hospital-face-mask",
+  "name": "Face mask",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-face-mask.webp",
+  "emoji": "😷",
+  "art": "img"
+ },
+ {
+  "id": "hospital-reflex-hammer",
+  "name": "Reflex hammer",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-reflex-hammer.webp",
+  "emoji": "🔨",
+  "art": "img"
+ },
+ {
+  "id": "hospital-gloves",
+  "name": "Gloves",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-gloves.webp",
+  "emoji": "🧤",
+  "art": "img"
+ },
+ {
+  "id": "hospital-pill-bottle",
+  "name": "Pill bottle",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-pill-bottle.webp",
+  "emoji": "🧪",
+  "art": "img"
+ },
+ {
+  "id": "hospital-pill-pack",
+  "name": "Pill pack",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-pill-pack.webp",
+  "emoji": "🔵",
+  "art": "img"
+ },
+ {
+  "id": "hospital-blood-pressure-cuff",
+  "name": "Blood pressure cuff",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-blood-pressure-cuff.webp",
+  "emoji": "⏱️",
+  "art": "img"
+ },
+ {
+  "id": "hospital-wristband",
+  "name": "Wristband",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-wristband.webp",
+  "emoji": "⌚",
+  "art": "img"
+ },
+ {
+  "id": "hospital-dropper",
+  "name": "Dropper",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-dropper.webp",
+  "emoji": "🧫",
+  "art": "img"
+ },
+ {
+  "id": "hospital-mortar-and-pestle",
+  "name": "Mortar and pestle",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-mortar-and-pestle.webp",
+  "emoji": "🥣",
+  "art": "img"
+ },
+ {
+  "id": "hospital-tweezers",
+  "name": "Tweezers",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-tweezers.webp",
+  "emoji": "🥢",
+  "art": "img"
+ },
+ {
+  "id": "hospital-scissors",
+  "name": "Scissors",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-scissors.webp",
+  "emoji": "✂️",
+  "art": "img"
+ },
+ {
+  "id": "hospital-scrubs",
+  "name": "Scrubs",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-scrubs.webp",
+  "emoji": "👕",
+  "art": "img"
+ },
+ {
+  "id": "hospital-stretcher",
+  "name": "Stretcher",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-stretcher.webp",
+  "emoji": "🛌",
+  "art": "img"
+ },
+ {
+  "id": "hospital-pulse-oximeter",
+  "name": "Pulse oximeter",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-pulse-oximeter.webp",
+  "emoji": "📟",
+  "art": "img"
+ },
+ {
+  "id": "hospital-scale",
+  "name": "Scale",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-scale.webp",
+  "emoji": "⚖️",
+  "art": "img"
+ },
+ {
+  "id": "hospital-eye-chart",
+  "name": "Eye chart",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-eye-chart.webp",
+  "emoji": "👁️",
+  "art": "img"
+ },
+ {
+  "id": "hospital-vial",
+  "name": "Vial",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-vial.webp",
+  "emoji": "🍼",
+  "art": "img"
+ },
+ {
+  "id": "hospital-gauze-roll",
+  "name": "Gauze roll",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-gauze-roll.webp",
+  "emoji": "🧻",
+  "art": "img"
+ },
+ {
+  "id": "hospital-biohazard-bin",
+  "name": "Biohazard bin",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-biohazard-bin.webp",
+  "emoji": "☣️",
+  "art": "img"
+ },
+ {
+  "id": "hospital-hospital-gown",
+  "name": "Hospital gown",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-hospital-gown.webp",
+  "emoji": "👘",
+  "art": "img"
+ },
+ {
+  "id": "hospital-dental-mirror",
+  "name": "Dental mirror",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-dental-mirror.webp",
+  "emoji": "🪞",
+  "art": "img"
+ },
+ {
+  "id": "hospital-hot-water-bottle",
+  "name": "Hot water bottle",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-hot-water-bottle.webp",
+  "emoji": "🔥",
+  "art": "img"
+ },
+ {
+  "id": "hospital-ice-pack",
+  "name": "Ice pack",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-ice-pack.webp",
+  "emoji": "🧊",
+  "art": "img"
+ },
+ {
+  "id": "hospital-folder",
+  "name": "Folder",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-folder.webp",
+  "emoji": "📁",
+  "art": "img"
+ },
+ {
+  "id": "hospital-flashlight",
+  "name": "Flashlight",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-flashlight.webp",
+  "emoji": "🔦",
+  "art": "img"
+ },
+ {
+  "id": "hospital-medical-tape",
+  "name": "Medical tape",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-medical-tape.webp",
+  "emoji": "📼",
+  "art": "img"
+ },
+ {
+  "id": "hospital-instrument-tray",
+  "name": "Instrument tray",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-instrument-tray.webp",
+  "emoji": "🍽️",
+  "art": "img"
+ },
+ {
+  "id": "hospital-doctor-bag",
+  "name": "Doctor bag",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-doctor-bag.webp",
+  "emoji": "👜",
+  "art": "img"
+ },
+ {
+  "id": "hospital-hearing-aid",
+  "name": "Hearing aid",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-hearing-aid.webp",
+  "emoji": "🦻",
+  "art": "img"
+ },
+ {
+  "id": "hospital-braces-tooth",
+  "name": "Braces tooth",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-braces-tooth.webp",
+  "emoji": "🦷",
+  "art": "img"
+ },
+ {
+  "id": "hospital-inhaler",
+  "name": "Inhaler",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-inhaler.webp",
+  "emoji": "🌬️",
+  "art": "img"
+ },
+ {
+  "id": "hospital-medicine-spoon",
+  "name": "Medicine spoon",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-medicine-spoon.webp",
+  "emoji": "🥄",
+  "art": "img"
+ },
+ {
+  "id": "hospital-cough-syrup",
+  "name": "Cough syrup",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-cough-syrup.webp",
+  "emoji": "🍯",
+  "art": "img"
+ },
+ {
+  "id": "hospital-cotton-swabs",
+  "name": "Cotton swabs",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-cotton-swabs.webp",
+  "emoji": "🍢",
+  "art": "img"
+ },
+ {
+  "id": "hospital-tissues",
+  "name": "Tissues",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-tissues.webp",
+  "emoji": "🤧",
+  "art": "img"
+ },
+ {
+  "id": "hospital-eye-drops",
+  "name": "Eye drops",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-eye-drops.webp",
+  "emoji": "💦",
+  "art": "img"
+ },
+ {
+  "id": "hospital-hand-sanitizer",
+  "name": "Hand sanitizer",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-hand-sanitizer.webp",
+  "emoji": "🧴",
+  "art": "img"
+ },
+ {
+  "id": "hospital-pedal-bin",
+  "name": "Pedal bin",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-pedal-bin.webp",
+  "emoji": "🗑️",
+  "art": "img"
+ },
+ {
+  "id": "hospital-test-tubes",
+  "name": "Test tubes",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-test-tubes.webp",
+  "emoji": "🌈",
+  "art": "img"
+ },
+ {
+  "id": "hospital-vitals-monitor",
+  "name": "Vitals monitor",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-vitals-monitor.webp",
+  "emoji": "📈",
+  "art": "img"
+ },
+ {
+  "id": "hospital-pill-organizer",
+  "name": "Pill organizer",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-pill-organizer.webp",
+  "emoji": "🗓️",
+  "art": "img"
+ },
+ {
+  "id": "hospital-knee-brace",
+  "name": "Knee brace",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-knee-brace.webp",
+  "emoji": "🦵",
+  "art": "img"
+ },
+ {
+  "id": "hospital-neck-brace",
+  "name": "Neck brace",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-neck-brace.webp",
+  "emoji": "🧣",
+  "art": "img"
+ },
+ {
+  "id": "hospital-arm-sling",
+  "name": "Arm sling",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-arm-sling.webp",
+  "emoji": "💪",
+  "art": "img"
+ },
+ {
+  "id": "hospital-crossed-bandages",
+  "name": "Crossed bandages",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-crossed-bandages.webp",
+  "emoji": "❌",
+  "art": "img"
+ },
+ {
+  "id": "hospital-cotton-jar",
+  "name": "Cotton jar",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-cotton-jar.webp",
+  "emoji": "🫙",
+  "art": "img"
+ },
+ {
+  "id": "hospital-call-button",
+  "name": "Call button",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-call-button.webp",
+  "emoji": "🔴",
+  "art": "img"
+ },
+ {
+  "id": "hospital-nebulizer",
+  "name": "Nebulizer",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-nebulizer.webp",
+  "emoji": "😮‍💨",
+  "art": "img"
+ },
+ {
+  "id": "hospital-digital-thermometer",
+  "name": "Digital thermometer",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-digital-thermometer.webp",
+  "emoji": "📏",
+  "art": "img"
+ },
+ {
+  "id": "hospital-scrub-brush",
+  "name": "Scrub brush",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-scrub-brush.webp",
+  "emoji": "🧹",
+  "art": "img"
+ },
+ {
+  "id": "hospital-id-badge",
+  "name": "Id badge",
+  "deck": "hospital",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/hospital/hospital-id-badge.webp",
+  "emoji": "🪪",
+  "art": "img"
+ },
+ {
+  "id": "hospital-nurse-cap",
+  "name": "Nurse cap",
+  "deck": "hospital",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/hospital/hospital-nurse-cap.webp",
+  "emoji": "👒",
+  "art": "img"
+ },
+ {
+  "id": "hospital-stethoscope",
+  "name": "Stethoscope",
+  "deck": "hospital",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/hospital/hospital-stethoscope.webp",
+  "emoji": "🩺",
+  "art": "img"
+ },
+ {
+  "id": "hospital-syringe",
+  "name": "Syringe",
+  "deck": "hospital",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/hospital/hospital-syringe.webp",
+  "emoji": "💉",
+  "art": "img"
+ },
+ {
+  "id": "hospital-wheelchair",
+  "name": "Wheelchair",
+  "deck": "hospital",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/hospital/hospital-wheelchair.webp",
+  "emoji": "🦽",
+  "art": "img"
+ },
+ {
+  "id": "hospital-crutches",
+  "name": "Crutches",
+  "deck": "hospital",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/hospital/hospital-crutches.webp",
+  "emoji": "🦯",
+  "art": "img"
+ },
+ {
+  "id": "hospital-first-aid-kit",
+  "name": "First aid kit",
+  "deck": "hospital",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/hospital/hospital-first-aid-kit.webp",
+  "emoji": "🧰",
+  "art": "img"
+ },
+ {
+  "id": "hospital-heartbeat",
+  "name": "Heartbeat",
+  "deck": "hospital",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/hospital/hospital-heartbeat.webp",
+  "emoji": "❤️",
+  "art": "img"
+ },
+ {
+  "id": "hospital-lab-coat",
+  "name": "Lab coat",
+  "deck": "hospital",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/hospital/hospital-lab-coat.webp",
+  "emoji": "🥼",
+  "art": "img"
+ },
+ {
+  "id": "hospital-blood-bag",
+  "name": "Blood bag",
+  "deck": "hospital",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/hospital/hospital-blood-bag.webp",
+  "emoji": "🩸",
+  "art": "img"
+ },
+ {
+  "id": "hospital-oxygen-tank",
+  "name": "Oxygen tank",
+  "deck": "hospital",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/hospital/hospital-oxygen-tank.webp",
+  "emoji": "🫁",
+  "art": "img"
+ },
+ {
+  "id": "hospital-walker",
+  "name": "Walker",
+  "deck": "hospital",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/hospital/hospital-walker.webp",
+  "emoji": "🚶",
+  "art": "img"
+ },
+ {
+  "id": "hospital-otoscope",
+  "name": "Otoscope",
+  "deck": "hospital",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/hospital/hospital-otoscope.webp",
+  "emoji": "👂",
+  "art": "img"
+ },
+ {
+  "id": "hospital-ambulance",
+  "name": "Ambulance",
+  "deck": "hospital",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/hospital/hospital-ambulance.webp",
+  "emoji": "🚑",
+  "art": "img"
+ },
+ {
+  "id": "hospital-microscope",
+  "name": "Microscope",
+  "deck": "hospital",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/hospital/hospital-microscope.webp",
+  "emoji": "🔬",
+  "art": "img"
+ },
+ {
+  "id": "hospital-surgical-lamp",
+  "name": "Surgical lamp",
+  "deck": "hospital",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/hospital/hospital-surgical-lamp.webp",
+  "emoji": "💡",
+  "art": "img"
+ },
+ {
+  "id": "hospital-scalpel",
+  "name": "Scalpel",
+  "deck": "hospital",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/hospital/hospital-scalpel.webp",
+  "emoji": "🔪",
+  "art": "img"
+ },
+ {
+  "id": "hospital-centrifuge",
+  "name": "Centrifuge",
+  "deck": "hospital",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/hospital/hospital-centrifuge.webp",
+  "emoji": "🌀",
+  "art": "img"
+ },
+ {
+  "id": "hospital-hospital",
+  "name": "Hospital",
+  "deck": "hospital",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/hospital/hospital-hospital.webp",
+  "emoji": "🏥",
+  "art": "img"
+ },
+ {
+  "id": "hospital-brain-clipboard",
+  "name": "Brain clipboard",
+  "deck": "hospital",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/hospital/hospital-brain-clipboard.webp",
+  "emoji": "🧠",
+  "art": "img"
+ },
+ {
+  "id": "hospital-helicopter",
+  "name": "Helicopter",
+  "deck": "hospital",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/hospital/hospital-helicopter.webp",
+  "emoji": "🚁",
+  "art": "img"
+ },
+ {
+  "id": "hospital-x-ray",
+  "name": "X-ray",
+  "deck": "hospital",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/hospital/hospital-x-ray.webp",
+  "emoji": "🦴",
+  "art": "img"
+ },
+ {
+  "id": "hospital-defibrillator",
+  "name": "Defibrillator",
+  "deck": "hospital",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/hospital/hospital-defibrillator.webp",
+  "emoji": "⚡",
+  "art": "img"
+ },
+ {
+  "id": "hospital-skull",
+  "name": "Skull",
+  "deck": "hospital",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/hospital/hospital-skull.webp",
+  "emoji": "💀",
+  "art": "img"
  }
 ]

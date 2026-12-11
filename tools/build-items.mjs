@@ -71,6 +71,17 @@ const sillyUnlock = [...sillyTier.common, ...sillyTier.rare, ...sillyTier.epic];
 const sillyStart = sillyAll.filter(([n]) => !sillyUnlock.includes(n));
 base.silly = sillyStart.slice(0, 31);
 bonus.silly = [...sillyStart.slice(31), ...sillyUnlock.map((n) => sillyAll.find((p) => p[0] === n))];
+// Hospital deck: art sliced by tools/slice-hospital.py into assets/items/hospital (item.art = 'img'). Same 57 start / 23 unlock split as Silly.
+const hospAll = pairs('ambulance 🚑|stethoscope 🩺|first aid kit 🧰|heartbeat ❤️|thermometer 🌡️|syringe 💉|lab coat 🥼|hospital bed 🛏️|hospital 🏥|checklist 📋|bandage 🩹|rx bottle 💊|iv stand 💧|wheelchair 🦽|crutches 🦯|microscope 🔬|helicopter 🚁|otoscope 👂|face mask 😷|reflex hammer 🔨|gloves 🧤|pill bottle 🧪|pill pack 🔵|blood pressure cuff ⏱️|wristband ⌚|oxygen tank 🫁|dropper 🧫|mortar and pestle 🥣|tweezers 🥢|scissors ✂️|x-ray 🦴|scrubs 👕|stretcher 🛌|defibrillator ⚡|pulse oximeter 📟|scale ⚖️|eye chart 👁️|vial 🍼|gauze roll 🧻|biohazard bin ☣️|hospital gown 👘|dental mirror 🪞|hot water bottle 🔥|ice pack 🧊|folder 📁|flashlight 🔦|blood bag 🩸|medical tape 📼|scalpel 🔪|instrument tray 🍽️|doctor bag 👜|hearing aid 🦻|walker 🚶|braces tooth 🦷|centrifuge 🌀|skull 💀|inhaler 🌬️|medicine spoon 🥄|cough syrup 🍯|cotton swabs 🍢|tissues 🤧|eye drops 💦|hand sanitizer 🧴|pedal bin 🗑️|test tubes 🌈|surgical lamp 💡|vitals monitor 📈|pill organizer 🗓️|nurse cap 👒|knee brace 🦵|neck brace 🧣|arm sling 💪|crossed bandages ❌|cotton jar 🫙|call button 🔴|nebulizer 😮‍💨|brain clipboard 🧠|digital thermometer 📏|scrub brush 🧹|id badge 🪪');
+const hospTier = {
+  epic: ['helicopter', 'x-ray', 'defibrillator', 'skull'],
+  rare: ['ambulance', 'microscope', 'surgical lamp', 'scalpel', 'centrifuge', 'hospital', 'brain clipboard'],
+  common: ['nurse cap', 'stethoscope', 'syringe', 'wheelchair', 'crutches', 'first aid kit', 'heartbeat', 'lab coat', 'blood bag', 'oxygen tank', 'walker', 'otoscope'],
+};
+const hospUnlock = [...hospTier.common, ...hospTier.rare, ...hospTier.epic];
+const hospStart = hospAll.filter(([n]) => !hospUnlock.includes(n));
+base.hospital = hospStart.slice(0, 31);
+bonus.hospital = [...hospStart.slice(31), ...hospUnlock.map((n) => hospAll.find((p) => p[0] === n))];
 const bonusRarity = (i) => (i < 26 ? 'base' : i < 38 ? 'common' : i < 45 ? 'rare' : 'epic');
 
 const decks = [
@@ -83,6 +94,7 @@ const decks = [
   { id: 'glossy',    name: 'Kids',      price: 400, accent: '#E8458B', effect: 'sparkles',   baseCount: 57 },
   { id: 'original', name: 'Everyday', price: 400, accent: '#2FA8A0', effect: 'sparkles',   baseCount: 57 },
   { id: 'silly',    name: 'Silly',     price: 400, accent: '#8B4FE0', effect: 'sparkles',   baseCount: 57 },
+  { id: 'hospital', name: 'Hospital',  price: 400, accent: '#E5383B', effect: 'sparkles',   baseCount: 57 },
 ];
 
 const item = (deck, id, name, emoji, rarity) => ({
@@ -90,7 +102,7 @@ const item = (deck, id, name, emoji, rarity) => ({
   file: `assets/items/${deck}/${deck}-${id}.webp`, emoji,
 });
 
-const IMG_DECKS = new Set(['original', 'silly']);   // decks drawn from picture files
+const IMG_DECKS = new Set(['original', 'silly', 'hospital']);   // decks drawn from picture files
 const items = [];
 for (const d of decks) {
   base[d.id].forEach(([n, e], i) => { const it = item(d.id, slug(n), cap(n), e, 'base'); if (d.id === 'glossy') it.svg = glossyKeys[i]; if (IMG_DECKS.has(d.id)) it.art = 'img'; items.push(it); });

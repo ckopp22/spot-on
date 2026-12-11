@@ -70,5 +70,13 @@
   "accent": "#8B4FE0",
   "effect": "sparkles",
   "baseCount": 57
+ },
+ {
+  "id": "hospital",
+  "name": "Hospital",
+  "price": 400,
+  "accent": "#E5383B",
+  "effect": "sparkles",
+  "baseCount": 57
  }
 ]
