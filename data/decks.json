@@ -78,5 +78,13 @@
   "accent": "#E5383B",
   "effect": "sparkles",
   "baseCount": 57
+ },
+ {
+  "id": "travel",
+  "name": "Travel",
+  "price": 400,
+  "accent": "#1BA3C6",
+  "effect": "sparkles",
+  "baseCount": 57
  }
 ]

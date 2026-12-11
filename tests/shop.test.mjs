@@ -17,7 +17,7 @@ const classicBase = items.filter((i) => i.deck === 'classic' && i.rarity === 'ba
 const fresh = (coins = 100) => { const s = defaultSave(classicBase); s.coins = coins; return s; };
 
 test('data: counts, rarity split, unique emoji per deck, prices', () => {
-  assert.equal(items.length, 80 + 9 * 80);
+  assert.equal(items.length, 80 + 10 * 80);
   for (const d of decks) {
     const mine = items.filter((i) => i.deck === d.id);
     assert.equal(mine.length, d.id === 'classic' ? 80 : 80);
@@ -30,7 +30,7 @@ test('data: counts, rarity split, unique emoji per deck, prices', () => {
     assert.deepEqual(d.id === 'classic' ? [12, 8, 3] : [12, 7, 4], [n('common'), n('rare'), n('epic')]);
     extra.forEach((i) => assert.equal(i.price, PRICES[i.rarity]));
   }
-  assert.deepEqual(['camping', 'sports', 'christmas', 'space', 'animals', 'glossy', 'original', 'silly', 'hospital'].map((id) => deck(id).price), [300, 300, 300, 400, 400, 400, 400, 400, 400]);
+  assert.deepEqual(['camping', 'sports', 'christmas', 'space', 'animals', 'glossy', 'original', 'silly', 'hospital', 'travel'].map((id) => deck(id).price), [300, 300, 300, 400, 400, 400, 400, 400, 400, 400]);
 });
 
 test('buying a deck: needs coins, adds 57 base objects, atomic', () => {

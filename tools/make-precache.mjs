@@ -7,7 +7,7 @@ import { join, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
-const SHELL_DIRS = ['css', 'js', 'data', 'assets/icons', 'assets/items/original', 'assets/items/silly', 'assets/items/hospital'];
+const SHELL_DIRS = ['css', 'js', 'data', 'assets/icons', 'assets/items/original', 'assets/items/silly', 'assets/items/hospital', 'assets/items/travel'];
 const SHELL_FILES = ['index.html', 'game.html', 'test.html', 'manifest.webmanifest', 'assets/fonts/LilitaOne-Regular.ttf', 'assets/ui/title.png'];
 
 const walk = (dir) => readdirSync(dir).flatMap((f) => {

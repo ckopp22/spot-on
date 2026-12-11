@@ -7518,5 +7518,805 @@
   "file": "assets/items/hospital/hospital-skull.webp",
   "emoji": "💀",
   "art": "img"
+ },
+ {
+  "id": "travel-taxi",
+  "name": "Taxi",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-taxi.webp",
+  "emoji": "🚕",
+  "art": "img"
+ },
+ {
+  "id": "travel-ambulance",
+  "name": "Ambulance",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-ambulance.webp",
+  "emoji": "🚑",
+  "art": "img"
+ },
+ {
+  "id": "travel-garbage-truck",
+  "name": "Garbage truck",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-garbage-truck.webp",
+  "emoji": "🗑️",
+  "art": "img"
+ },
+ {
+  "id": "travel-mail-truck",
+  "name": "Mail truck",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-mail-truck.webp",
+  "emoji": "📮",
+  "art": "img"
+ },
+ {
+  "id": "travel-semi-truck",
+  "name": "Semi truck",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-semi-truck.webp",
+  "emoji": "🚛",
+  "art": "img"
+ },
+ {
+  "id": "travel-pickup-truck",
+  "name": "Pickup truck",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-pickup-truck.webp",
+  "emoji": "🛻",
+  "art": "img"
+ },
+ {
+  "id": "travel-tow-truck",
+  "name": "Tow truck",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-tow-truck.webp",
+  "emoji": "🪝",
+  "art": "img"
+ },
+ {
+  "id": "travel-cement-mixer",
+  "name": "Cement mixer",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-cement-mixer.webp",
+  "emoji": "🧱",
+  "art": "img"
+ },
+ {
+  "id": "travel-dump-truck",
+  "name": "Dump truck",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-dump-truck.webp",
+  "emoji": "⛏️",
+  "art": "img"
+ },
+ {
+  "id": "travel-camper",
+  "name": "Camper",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-camper.webp",
+  "emoji": "🏕️",
+  "art": "img"
+ },
+ {
+  "id": "travel-motorcycle",
+  "name": "Motorcycle",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-motorcycle.webp",
+  "emoji": "🏍️",
+  "art": "img"
+ },
+ {
+  "id": "travel-scooter",
+  "name": "Scooter",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-scooter.webp",
+  "emoji": "🛵",
+  "art": "img"
+ },
+ {
+  "id": "travel-kick-scooter",
+  "name": "Kick scooter",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-kick-scooter.webp",
+  "emoji": "🛴",
+  "art": "img"
+ },
+ {
+  "id": "travel-skateboard",
+  "name": "Skateboard",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-skateboard.webp",
+  "emoji": "🛹",
+  "art": "img"
+ },
+ {
+  "id": "travel-roller-skates",
+  "name": "Roller skates",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-roller-skates.webp",
+  "emoji": "🛼",
+  "art": "img"
+ },
+ {
+  "id": "travel-unicycle",
+  "name": "Unicycle",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-unicycle.webp",
+  "emoji": "🎪",
+  "art": "img"
+ },
+ {
+  "id": "travel-hoverboard",
+  "name": "Hoverboard",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-hoverboard.webp",
+  "emoji": "🦼",
+  "art": "img"
+ },
+ {
+  "id": "travel-bullet-train",
+  "name": "Bullet train",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-bullet-train.webp",
+  "emoji": "🚄",
+  "art": "img"
+ },
+ {
+  "id": "travel-subway",
+  "name": "Subway",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-subway.webp",
+  "emoji": "🚇",
+  "art": "img"
+ },
+ {
+  "id": "travel-trolley",
+  "name": "Trolley",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-trolley.webp",
+  "emoji": "🚋",
+  "art": "img"
+ },
+ {
+  "id": "travel-gondola-lift",
+  "name": "Gondola lift",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-gondola-lift.webp",
+  "emoji": "🚡",
+  "art": "img"
+ },
+ {
+  "id": "travel-monorail",
+  "name": "Monorail",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-monorail.webp",
+  "emoji": "🚝",
+  "art": "img"
+ },
+ {
+  "id": "travel-boxcar",
+  "name": "Boxcar",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-boxcar.webp",
+  "emoji": "🚃",
+  "art": "img"
+ },
+ {
+  "id": "travel-cruise-ship",
+  "name": "Cruise ship",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-cruise-ship.webp",
+  "emoji": "🚢",
+  "art": "img"
+ },
+ {
+  "id": "travel-speedboat",
+  "name": "Speedboat",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-speedboat.webp",
+  "emoji": "🚤",
+  "art": "img"
+ },
+ {
+  "id": "travel-tugboat",
+  "name": "Tugboat",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-tugboat.webp",
+  "emoji": "🛟",
+  "art": "img"
+ },
+ {
+  "id": "travel-kayak",
+  "name": "Kayak",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-kayak.webp",
+  "emoji": "🛶",
+  "art": "img"
+ },
+ {
+  "id": "travel-cargo-ship",
+  "name": "Cargo ship",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-cargo-ship.webp",
+  "emoji": "📦",
+  "art": "img"
+ },
+ {
+  "id": "travel-jet-ski",
+  "name": "Jet ski",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-jet-ski.webp",
+  "emoji": "🌊",
+  "art": "img"
+ },
+ {
+  "id": "travel-rowboat",
+  "name": "Rowboat",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-rowboat.webp",
+  "emoji": "🚣",
+  "art": "img"
+ },
+ {
+  "id": "travel-canoe",
+  "name": "Canoe",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-canoe.webp",
+  "emoji": "🪵",
+  "art": "img"
+ },
+ {
+  "id": "travel-ferry",
+  "name": "Ferry",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-ferry.webp",
+  "emoji": "⛴️",
+  "art": "img"
+ },
+ {
+  "id": "travel-riverboat",
+  "name": "Riverboat",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-riverboat.webp",
+  "emoji": "🎰",
+  "art": "img"
+ },
+ {
+  "id": "travel-gondola",
+  "name": "Gondola",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-gondola.webp",
+  "emoji": "🎭",
+  "art": "img"
+ },
+ {
+  "id": "travel-airplane",
+  "name": "Airplane",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-airplane.webp",
+  "emoji": "✈️",
+  "art": "img"
+ },
+ {
+  "id": "travel-biplane",
+  "name": "Biplane",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-biplane.webp",
+  "emoji": "🛩️",
+  "art": "img"
+ },
+ {
+  "id": "travel-seaplane",
+  "name": "Seaplane",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-seaplane.webp",
+  "emoji": "🛬",
+  "art": "img"
+ },
+ {
+  "id": "travel-hang-glider",
+  "name": "Hang glider",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-hang-glider.webp",
+  "emoji": "🦅",
+  "art": "img"
+ },
+ {
+  "id": "travel-atv",
+  "name": "Atv",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-atv.webp",
+  "emoji": "🌄",
+  "art": "img"
+ },
+ {
+  "id": "travel-buggy",
+  "name": "Buggy",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-buggy.webp",
+  "emoji": "🏜️",
+  "art": "img"
+ },
+ {
+  "id": "travel-go-kart",
+  "name": "Go kart",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-go-kart.webp",
+  "emoji": "🏁",
+  "art": "img"
+ },
+ {
+  "id": "travel-snowmobile",
+  "name": "Snowmobile",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-snowmobile.webp",
+  "emoji": "❄️",
+  "art": "img"
+ },
+ {
+  "id": "travel-sled",
+  "name": "Sled",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-sled.webp",
+  "emoji": "🛷",
+  "art": "img"
+ },
+ {
+  "id": "travel-golf-cart",
+  "name": "Golf cart",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-golf-cart.webp",
+  "emoji": "⛳",
+  "art": "img"
+ },
+ {
+  "id": "travel-stagecoach",
+  "name": "Stagecoach",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-stagecoach.webp",
+  "emoji": "🐎",
+  "art": "img"
+ },
+ {
+  "id": "travel-bulldozer",
+  "name": "Bulldozer",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-bulldozer.webp",
+  "emoji": "🚧",
+  "art": "img"
+ },
+ {
+  "id": "travel-forklift",
+  "name": "Forklift",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-forklift.webp",
+  "emoji": "🏭",
+  "art": "img"
+ },
+ {
+  "id": "travel-steamroller",
+  "name": "Steamroller",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-steamroller.webp",
+  "emoji": "🛣️",
+  "art": "img"
+ },
+ {
+  "id": "travel-crane-truck",
+  "name": "Crane truck",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-crane-truck.webp",
+  "emoji": "🪜",
+  "art": "img"
+ },
+ {
+  "id": "travel-ice-resurfacer",
+  "name": "Ice resurfacer",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-ice-resurfacer.webp",
+  "emoji": "🧊",
+  "art": "img"
+ },
+ {
+  "id": "travel-wheelbarrow",
+  "name": "Wheelbarrow",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-wheelbarrow.webp",
+  "emoji": "🌱",
+  "art": "img"
+ },
+ {
+  "id": "travel-hand-truck",
+  "name": "Hand truck",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-hand-truck.webp",
+  "emoji": "🛒",
+  "art": "img"
+ },
+ {
+  "id": "travel-parachute",
+  "name": "Parachute",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-parachute.webp",
+  "emoji": "🪂",
+  "art": "img"
+ },
+ {
+  "id": "travel-airboat",
+  "name": "Airboat",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-airboat.webp",
+  "emoji": "🌀",
+  "art": "img"
+ },
+ {
+  "id": "travel-tuk-tuk",
+  "name": "Tuk tuk",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-tuk-tuk.webp",
+  "emoji": "🛺",
+  "art": "img"
+ },
+ {
+  "id": "travel-chairlift",
+  "name": "Chairlift",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-chairlift.webp",
+  "emoji": "🎿",
+  "art": "img"
+ },
+ {
+  "id": "travel-drone",
+  "name": "Drone",
+  "deck": "travel",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/travel/travel-drone.webp",
+  "emoji": "🤖",
+  "art": "img"
+ },
+ {
+  "id": "travel-sports-car",
+  "name": "Sports car",
+  "deck": "travel",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/travel/travel-sports-car.webp",
+  "emoji": "🏎️",
+  "art": "img"
+ },
+ {
+  "id": "travel-fire-truck",
+  "name": "Fire truck",
+  "deck": "travel",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/travel/travel-fire-truck.webp",
+  "emoji": "🚒",
+  "art": "img"
+ },
+ {
+  "id": "travel-police-car",
+  "name": "Police car",
+  "deck": "travel",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/travel/travel-police-car.webp",
+  "emoji": "🚓",
+  "art": "img"
+ },
+ {
+  "id": "travel-school-bus",
+  "name": "School bus",
+  "deck": "travel",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/travel/travel-school-bus.webp",
+  "emoji": "🚌",
+  "art": "img"
+ },
+ {
+  "id": "travel-ice-cream-truck",
+  "name": "Ice cream truck",
+  "deck": "travel",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/travel/travel-ice-cream-truck.webp",
+  "emoji": "🍦",
+  "art": "img"
+ },
+ {
+  "id": "travel-helicopter",
+  "name": "Helicopter",
+  "deck": "travel",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/travel/travel-helicopter.webp",
+  "emoji": "🚁",
+  "art": "img"
+ },
+ {
+  "id": "travel-pirate-ship",
+  "name": "Pirate ship",
+  "deck": "travel",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/travel/travel-pirate-ship.webp",
+  "emoji": "🏴‍☠️",
+  "art": "img"
+ },
+ {
+  "id": "travel-tractor",
+  "name": "Tractor",
+  "deck": "travel",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/travel/travel-tractor.webp",
+  "emoji": "🚜",
+  "art": "img"
+ },
+ {
+  "id": "travel-excavator",
+  "name": "Excavator",
+  "deck": "travel",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/travel/travel-excavator.webp",
+  "emoji": "🏗️",
+  "art": "img"
+ },
+ {
+  "id": "travel-sailboat",
+  "name": "Sailboat",
+  "deck": "travel",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/travel/travel-sailboat.webp",
+  "emoji": "⛵",
+  "art": "img"
+ },
+ {
+  "id": "travel-bicycle",
+  "name": "Bicycle",
+  "deck": "travel",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/travel/travel-bicycle.webp",
+  "emoji": "🚲",
+  "art": "img"
+ },
+ {
+  "id": "travel-double-decker-bus",
+  "name": "Double decker bus",
+  "deck": "travel",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/travel/travel-double-decker-bus.webp",
+  "emoji": "🚍",
+  "art": "img"
+ },
+ {
+  "id": "travel-steam-train",
+  "name": "Steam train",
+  "deck": "travel",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/travel/travel-steam-train.webp",
+  "emoji": "🚂",
+  "art": "img"
+ },
+ {
+  "id": "travel-submarine",
+  "name": "Submarine",
+  "deck": "travel",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/travel/travel-submarine.webp",
+  "emoji": "🤿",
+  "art": "img"
+ },
+ {
+  "id": "travel-hovercraft",
+  "name": "Hovercraft",
+  "deck": "travel",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/travel/travel-hovercraft.webp",
+  "emoji": "💨",
+  "art": "img"
+ },
+ {
+  "id": "travel-aircraft-carrier",
+  "name": "Aircraft carrier",
+  "deck": "travel",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/travel/travel-aircraft-carrier.webp",
+  "emoji": "⚓",
+  "art": "img"
+ },
+ {
+  "id": "travel-hot-air-balloon",
+  "name": "Hot air balloon",
+  "deck": "travel",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/travel/travel-hot-air-balloon.webp",
+  "emoji": "🎈",
+  "art": "img"
+ },
+ {
+  "id": "travel-moon-rover",
+  "name": "Moon rover",
+  "deck": "travel",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/travel/travel-moon-rover.webp",
+  "emoji": "🌕",
+  "art": "img"
+ },
+ {
+  "id": "travel-blimp",
+  "name": "Blimp",
+  "deck": "travel",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/travel/travel-blimp.webp",
+  "emoji": "☁️",
+  "art": "img"
+ },
+ {
+  "id": "travel-space-shuttle",
+  "name": "Space shuttle",
+  "deck": "travel",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/travel/travel-space-shuttle.webp",
+  "emoji": "🚀",
+  "art": "img"
+ },
+ {
+  "id": "travel-ufo",
+  "name": "Ufo",
+  "deck": "travel",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/travel/travel-ufo.webp",
+  "emoji": "🛸",
+  "art": "img"
+ },
+ {
+  "id": "travel-fighter-jet",
+  "name": "Fighter jet",
+  "deck": "travel",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/travel/travel-fighter-jet.webp",
+  "emoji": "🛫",
+  "art": "img"
+ },
+ {
+  "id": "travel-monster-truck",
+  "name": "Monster truck",
+  "deck": "travel",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/travel/travel-monster-truck.webp",
+  "emoji": "👹",
+  "art": "img"
  }
 ]

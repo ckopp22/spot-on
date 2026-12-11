@@ -82,6 +82,17 @@ const hospUnlock = [...hospTier.common, ...hospTier.rare, ...hospTier.epic];
 const hospStart = hospAll.filter(([n]) => !hospUnlock.includes(n));
 base.hospital = hospStart.slice(0, 31);
 bonus.hospital = [...hospStart.slice(31), ...hospUnlock.map((n) => hospAll.find((p) => p[0] === n))];
+// Travel deck: art sliced by tools/slice-travel.py into assets/items/travel (item.art = 'img'). Same 57 start / 23 unlock split.
+const travAll = pairs('sports car 🏎️|taxi 🚕|police car 🚓|fire truck 🚒|ambulance 🚑|school bus 🚌|ice cream truck 🍦|garbage truck 🗑️|mail truck 📮|semi truck 🚛|pickup truck 🛻|tow truck 🪝|cement mixer 🧱|dump truck ⛏️|monster truck 👹|camper 🏕️|bicycle 🚲|motorcycle 🏍️|scooter 🛵|kick scooter 🛴|skateboard 🛹|roller skates 🛼|unicycle 🎪|hoverboard 🦼|steam train 🚂|bullet train 🚄|subway 🚇|trolley 🚋|gondola lift 🚡|monorail 🚝|double decker bus 🚍|boxcar 🚃|cruise ship 🚢|sailboat ⛵|submarine 🤿|speedboat 🚤|tugboat 🛟|kayak 🛶|cargo ship 📦|pirate ship 🏴‍☠️|jet ski 🌊|rowboat 🚣|canoe 🪵|ferry ⛴️|riverboat 🎰|gondola 🎭|hovercraft 💨|aircraft carrier ⚓|airplane ✈️|helicopter 🚁|hot air balloon 🎈|biplane 🛩️|fighter jet 🛫|seaplane 🛬|blimp ☁️|hang glider 🦅|atv 🌄|buggy 🏜️|go kart 🏁|tractor 🚜|snowmobile ❄️|sled 🛷|golf cart ⛳|stagecoach 🐎|bulldozer 🚧|excavator 🏗️|forklift 🏭|steamroller 🛣️|crane truck 🪜|ice resurfacer 🧊|wheelbarrow 🌱|hand truck 🛒|space shuttle 🚀|moon rover 🌕|ufo 🛸|parachute 🪂|airboat 🌀|tuk tuk 🛺|chairlift 🎿|drone 🤖');
+const travTier = {
+  epic: ['space shuttle', 'ufo', 'fighter jet', 'monster truck'],
+  rare: ['steam train', 'submarine', 'hovercraft', 'aircraft carrier', 'hot air balloon', 'moon rover', 'blimp'],
+  common: ['sports car', 'fire truck', 'police car', 'school bus', 'ice cream truck', 'helicopter', 'pirate ship', 'tractor', 'excavator', 'sailboat', 'bicycle', 'double decker bus'],
+};
+const travUnlock = [...travTier.common, ...travTier.rare, ...travTier.epic];
+const travStart = travAll.filter(([n]) => !travUnlock.includes(n));
+base.travel = travStart.slice(0, 31);
+bonus.travel = [...travStart.slice(31), ...travUnlock.map((n) => travAll.find((p) => p[0] === n))];
 const bonusRarity = (i) => (i < 26 ? 'base' : i < 38 ? 'common' : i < 45 ? 'rare' : 'epic');
 
 const decks = [
@@ -95,6 +106,7 @@ const decks = [
   { id: 'original', name: 'Everyday', price: 400, accent: '#2FA8A0', effect: 'sparkles',   baseCount: 57 },
   { id: 'silly',    name: 'Silly',     price: 400, accent: '#8B4FE0', effect: 'sparkles',   baseCount: 57 },
   { id: 'hospital', name: 'Hospital',  price: 400, accent: '#E5383B', effect: 'sparkles',   baseCount: 57 },
+  { id: 'travel',   name: 'Travel',    price: 400, accent: '#1BA3C6', effect: 'sparkles',   baseCount: 57 },
 ];
 
 const item = (deck, id, name, emoji, rarity) => ({
@@ -102,7 +114,7 @@ const item = (deck, id, name, emoji, rarity) => ({
   file: `assets/items/${deck}/${deck}-${id}.webp`, emoji,
 });
 
-const IMG_DECKS = new Set(['original', 'silly', 'hospital']);   // decks drawn from picture files
+const IMG_DECKS = new Set(['original', 'silly', 'hospital', 'travel']);   // decks drawn from picture files
 const items = [];
 for (const d of decks) {
   base[d.id].forEach(([n, e], i) => { const it = item(d.id, slug(n), cap(n), e, 'base'); if (d.id === 'glossy') it.svg = glossyKeys[i]; if (IMG_DECKS.has(d.id)) it.art = 'img'; items.push(it); });
