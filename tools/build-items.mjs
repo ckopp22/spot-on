@@ -137,6 +137,17 @@ const spUnlock = [...spTier.common, ...spTier.rare, ...spTier.epic];
 const spStart = spAll.filter(([n]) => !spUnlock.includes(n));
 base.space = spStart.slice(0, 31);
 bonus.space = [...spStart.slice(31), ...spUnlock.map((n) => spAll.find((p) => p[0] === n))];
+// Christmas deck: art sliced by tools/slice-christmas.py into assets/items/christmas (item.art = 'img'); replaces the emoji lists above. Same 57 start / 23 unlock split.
+const xmAll = pairs('christmas tree 🎄|santa hat 🎅|stocking 🧦|gingerbread man 🍪|candy cane 🍬|bell 🔔|snowman ⛄|present 🎁|holly 🌿|mistletoe 💋|wreath 💐|sleigh 🛷|reindeer 🦌|snow globe 🔮|ornament 🔴|nutcracker 💂|tree star ⭐|milk and cookies 🥛|toy sack 🧸|elf hat 🧝|striped stocking 🧶|poinsettia 🌺|light bulb 💡|cracker 🎉|pine cone 🌰|roast turkey 🍗|hot cocoa ☕|gingerbread house 🏠|candle 🕯️|yule log 🪵|fireplace 🔥|carol book 🎼|penguin 🐧|silver bells 🛎️|trumpet 🎺|snow shovel ⛏️|mittens 🧤|scarf 🧣|ice skate ⛸️|cardinal 🐦|nice list 📜|elf 🧑‍🎄|toy train 🚂|lantern 🏮|snowflake ❄️|pudding 🍮|cinnamon sticks 🥢|orange slice 🍊|front door 🚪|chimney 🧱|angel 👼|hand bell 📣|bow 🎗️|rocking horse 🐴|drum 🥁|teddy bear 🐻|striped ornament 🎈|icicles 🧊|log cabin 🛖|mailbox 📬|cookie cutter 🌟|ribbon spool 🪢|belt 🥋|antlers 🫎|chestnuts 🥜|candy bowl 🍭|cookie tin 🥫|string lights 🌈|partridge 🦜|gift tag 🏷️|snowballs ⚪|cupcake 🧁|top hat 🎩|grandfather clock 🕰️|mulled cider 🍷|wooden sled 🎿|ornament box 📦|glowing star 🌠|lollipop 🍡|keys 🔑');
+const xmTier = {
+  epic: ['nutcracker', 'reindeer', 'chimney', 'snow globe'],
+  rare: ['gingerbread house', 'angel', 'toy train', 'fireplace', 'partridge', 'cardinal', 'yule log'],
+  common: ['christmas tree', 'santa hat', 'stocking', 'gingerbread man', 'candy cane', 'bell', 'snowman', 'present', 'wreath', 'elf hat', 'penguin', 'mittens'],
+};
+const xmUnlock = [...xmTier.common, ...xmTier.rare, ...xmTier.epic];
+const xmStart = xmAll.filter(([n]) => !xmUnlock.includes(n));
+base.christmas = xmStart.slice(0, 31);
+bonus.christmas = [...xmStart.slice(31), ...xmUnlock.map((n) => xmAll.find((p) => p[0] === n))];
 const bonusRarity = (i) => (i < 26 ? 'base' : i < 38 ? 'common' : i < 45 ? 'rare' : 'epic');
 
 const decks = [
@@ -160,7 +171,7 @@ const item = (deck, id, name, emoji, rarity) => ({
   file: `assets/items/${deck}/${deck}-${id}.webp`, emoji,
 });
 
-const IMG_DECKS = new Set(['original', 'silly', 'hospital', 'travel', 'food', 'disney', 'animals', 'space']);   // decks drawn from picture files
+const IMG_DECKS = new Set(['original', 'silly', 'hospital', 'travel', 'food', 'disney', 'animals', 'space', 'christmas']);   // decks drawn from picture files
 const items = [];
 for (const d of decks) {
   base[d.id].forEach(([n, e], i) => { const it = item(d.id, slug(n), cap(n), e, 'base'); if (d.id === 'glossy') it.svg = glossyKeys[i]; if (IMG_DECKS.has(d.id)) it.art = 'img'; items.push(it); });

@@ -2160,148 +2160,14 @@
   "emoji": "🍊"
  },
  {
-  "id": "christmas-christmas-tree",
-  "name": "Christmas tree",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-christmas-tree.webp",
-  "emoji": "🎄"
- },
- {
-  "id": "christmas-star",
-  "name": "Star",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-star.webp",
-  "emoji": "⭐"
- },
- {
-  "id": "christmas-ornament",
-  "name": "Ornament",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-ornament.webp",
-  "emoji": "🔮"
- },
- {
-  "id": "christmas-candy-cane",
-  "name": "Candy cane",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-candy-cane.webp",
-  "emoji": "🍬"
- },
- {
-  "id": "christmas-stocking",
-  "name": "Stocking",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-stocking.webp",
-  "emoji": "🧦"
- },
- {
-  "id": "christmas-present",
-  "name": "Present",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-present.webp",
-  "emoji": "🎁"
- },
- {
-  "id": "christmas-wreath",
-  "name": "Wreath",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-wreath.webp",
-  "emoji": "💐"
- },
- {
-  "id": "christmas-santa-hat",
-  "name": "Santa hat",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-santa-hat.webp",
-  "emoji": "🎅"
- },
- {
-  "id": "christmas-snowman",
-  "name": "Snowman",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-snowman.webp",
-  "emoji": "⛄"
- },
- {
-  "id": "christmas-reindeer",
-  "name": "Reindeer",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-reindeer.webp",
-  "emoji": "🦌"
- },
- {
-  "id": "christmas-sleigh",
-  "name": "Sleigh",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-sleigh.webp",
-  "emoji": "🛷"
- },
- {
-  "id": "christmas-gingerbread-man",
-  "name": "Gingerbread man",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-gingerbread-man.webp",
-  "emoji": "🍪"
- },
- {
-  "id": "christmas-gingerbread-house",
-  "name": "Gingerbread house",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-gingerbread-house.webp",
-  "emoji": "🏠"
- },
- {
-  "id": "christmas-bell",
-  "name": "Bell",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-bell.webp",
-  "emoji": "🔔"
- },
- {
-  "id": "christmas-candle",
-  "name": "Candle",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-candle.webp",
-  "emoji": "🕯️"
- },
- {
   "id": "christmas-holly",
   "name": "Holly",
   "deck": "christmas",
   "rarity": "base",
   "price": 0,
   "file": "assets/items/christmas/christmas-holly.webp",
-  "emoji": "🌿"
+  "emoji": "🌿",
+  "art": "img"
  },
  {
   "id": "christmas-mistletoe",
@@ -2310,97 +2176,38 @@
   "rarity": "base",
   "price": 0,
   "file": "assets/items/christmas/christmas-mistletoe.webp",
-  "emoji": "🍃"
+  "emoji": "💋",
+  "art": "img"
  },
  {
-  "id": "christmas-snowflake",
-  "name": "Snowflake",
+  "id": "christmas-sleigh",
+  "name": "Sleigh",
   "deck": "christmas",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/christmas/christmas-snowflake.webp",
-  "emoji": "❄️"
+  "file": "assets/items/christmas/christmas-sleigh.webp",
+  "emoji": "🛷",
+  "art": "img"
  },
  {
-  "id": "christmas-mittens",
-  "name": "Mittens",
+  "id": "christmas-ornament",
+  "name": "Ornament",
   "deck": "christmas",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/christmas/christmas-mittens.webp",
-  "emoji": "🧤"
+  "file": "assets/items/christmas/christmas-ornament.webp",
+  "emoji": "🔴",
+  "art": "img"
  },
  {
-  "id": "christmas-scarf",
-  "name": "Scarf",
+  "id": "christmas-tree-star",
+  "name": "Tree star",
   "deck": "christmas",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/christmas/christmas-scarf.webp",
-  "emoji": "🧣"
- },
- {
-  "id": "christmas-hot-cocoa",
-  "name": "Hot cocoa",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-hot-cocoa.webp",
-  "emoji": "☕"
- },
- {
-  "id": "christmas-fireplace",
-  "name": "Fireplace",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-fireplace.webp",
-  "emoji": "🔥"
- },
- {
-  "id": "christmas-elf-hat",
-  "name": "Elf hat",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-elf-hat.webp",
-  "emoji": "🧝"
- },
- {
-  "id": "christmas-nutcracker",
-  "name": "Nutcracker",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-nutcracker.webp",
-  "emoji": "💂"
- },
- {
-  "id": "christmas-angel",
-  "name": "Angel",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-angel.webp",
-  "emoji": "👼"
- },
- {
-  "id": "christmas-manger",
-  "name": "Manger",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-manger.webp",
-  "emoji": "🐑"
- },
- {
-  "id": "christmas-string-lights",
-  "name": "String lights",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-string-lights.webp",
-  "emoji": "💡"
+  "file": "assets/items/christmas/christmas-tree-star.webp",
+  "emoji": "⭐",
+  "art": "img"
  },
  {
   "id": "christmas-milk-and-cookies",
@@ -2409,16 +2216,28 @@
   "rarity": "base",
   "price": 0,
   "file": "assets/items/christmas/christmas-milk-and-cookies.webp",
-  "emoji": "🥛"
+  "emoji": "🥛",
+  "art": "img"
  },
  {
-  "id": "christmas-polar-bear",
-  "name": "Polar bear",
+  "id": "christmas-toy-sack",
+  "name": "Toy sack",
   "deck": "christmas",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/christmas/christmas-polar-bear.webp",
-  "emoji": "🐻‍❄️"
+  "file": "assets/items/christmas/christmas-toy-sack.webp",
+  "emoji": "🧸",
+  "art": "img"
+ },
+ {
+  "id": "christmas-striped-stocking",
+  "name": "Striped stocking",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-striped-stocking.webp",
+  "emoji": "🧶",
+  "art": "img"
  },
  {
   "id": "christmas-poinsettia",
@@ -2427,457 +2246,718 @@
   "rarity": "base",
   "price": 0,
   "file": "assets/items/christmas/christmas-poinsettia.webp",
-  "emoji": "🌺"
+  "emoji": "🌺",
+  "art": "img"
+ },
+ {
+  "id": "christmas-light-bulb",
+  "name": "Light bulb",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-light-bulb.webp",
+  "emoji": "💡",
+  "art": "img"
+ },
+ {
+  "id": "christmas-cracker",
+  "name": "Cracker",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-cracker.webp",
+  "emoji": "🎉",
+  "art": "img"
+ },
+ {
+  "id": "christmas-pine-cone",
+  "name": "Pine cone",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-pine-cone.webp",
+  "emoji": "🌰",
+  "art": "img"
+ },
+ {
+  "id": "christmas-roast-turkey",
+  "name": "Roast turkey",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-roast-turkey.webp",
+  "emoji": "🍗",
+  "art": "img"
+ },
+ {
+  "id": "christmas-hot-cocoa",
+  "name": "Hot cocoa",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-hot-cocoa.webp",
+  "emoji": "☕",
+  "art": "img"
+ },
+ {
+  "id": "christmas-candle",
+  "name": "Candle",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-candle.webp",
+  "emoji": "🕯️",
+  "art": "img"
+ },
+ {
+  "id": "christmas-carol-book",
+  "name": "Carol book",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-carol-book.webp",
+  "emoji": "🎼",
+  "art": "img"
+ },
+ {
+  "id": "christmas-silver-bells",
+  "name": "Silver bells",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-silver-bells.webp",
+  "emoji": "🛎️",
+  "art": "img"
+ },
+ {
+  "id": "christmas-trumpet",
+  "name": "Trumpet",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-trumpet.webp",
+  "emoji": "🎺",
+  "art": "img"
+ },
+ {
+  "id": "christmas-snow-shovel",
+  "name": "Snow shovel",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-snow-shovel.webp",
+  "emoji": "⛏️",
+  "art": "img"
+ },
+ {
+  "id": "christmas-scarf",
+  "name": "Scarf",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-scarf.webp",
+  "emoji": "🧣",
+  "art": "img"
+ },
+ {
+  "id": "christmas-ice-skate",
+  "name": "Ice skate",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-ice-skate.webp",
+  "emoji": "⛸️",
+  "art": "img"
+ },
+ {
+  "id": "christmas-nice-list",
+  "name": "Nice list",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-nice-list.webp",
+  "emoji": "📜",
+  "art": "img"
+ },
+ {
+  "id": "christmas-elf",
+  "name": "Elf",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-elf.webp",
+  "emoji": "🧑‍🎄",
+  "art": "img"
+ },
+ {
+  "id": "christmas-lantern",
+  "name": "Lantern",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-lantern.webp",
+  "emoji": "🏮",
+  "art": "img"
+ },
+ {
+  "id": "christmas-snowflake",
+  "name": "Snowflake",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-snowflake.webp",
+  "emoji": "❄️",
+  "art": "img"
+ },
+ {
+  "id": "christmas-pudding",
+  "name": "Pudding",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-pudding.webp",
+  "emoji": "🍮",
+  "art": "img"
+ },
+ {
+  "id": "christmas-cinnamon-sticks",
+  "name": "Cinnamon sticks",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-cinnamon-sticks.webp",
+  "emoji": "🥢",
+  "art": "img"
+ },
+ {
+  "id": "christmas-orange-slice",
+  "name": "Orange slice",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-orange-slice.webp",
+  "emoji": "🍊",
+  "art": "img"
+ },
+ {
+  "id": "christmas-front-door",
+  "name": "Front door",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-front-door.webp",
+  "emoji": "🚪",
+  "art": "img"
+ },
+ {
+  "id": "christmas-hand-bell",
+  "name": "Hand bell",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-hand-bell.webp",
+  "emoji": "📣",
+  "art": "img"
+ },
+ {
+  "id": "christmas-bow",
+  "name": "Bow",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-bow.webp",
+  "emoji": "🎗️",
+  "art": "img"
+ },
+ {
+  "id": "christmas-rocking-horse",
+  "name": "Rocking horse",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-rocking-horse.webp",
+  "emoji": "🐴",
+  "art": "img"
+ },
+ {
+  "id": "christmas-drum",
+  "name": "Drum",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-drum.webp",
+  "emoji": "🥁",
+  "art": "img"
+ },
+ {
+  "id": "christmas-teddy-bear",
+  "name": "Teddy bear",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-teddy-bear.webp",
+  "emoji": "🐻",
+  "art": "img"
+ },
+ {
+  "id": "christmas-striped-ornament",
+  "name": "Striped ornament",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-striped-ornament.webp",
+  "emoji": "🎈",
+  "art": "img"
+ },
+ {
+  "id": "christmas-icicles",
+  "name": "Icicles",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-icicles.webp",
+  "emoji": "🧊",
+  "art": "img"
+ },
+ {
+  "id": "christmas-log-cabin",
+  "name": "Log cabin",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-log-cabin.webp",
+  "emoji": "🛖",
+  "art": "img"
+ },
+ {
+  "id": "christmas-mailbox",
+  "name": "Mailbox",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-mailbox.webp",
+  "emoji": "📬",
+  "art": "img"
+ },
+ {
+  "id": "christmas-cookie-cutter",
+  "name": "Cookie cutter",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-cookie-cutter.webp",
+  "emoji": "🌟",
+  "art": "img"
+ },
+ {
+  "id": "christmas-ribbon-spool",
+  "name": "Ribbon spool",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-ribbon-spool.webp",
+  "emoji": "🪢",
+  "art": "img"
+ },
+ {
+  "id": "christmas-belt",
+  "name": "Belt",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-belt.webp",
+  "emoji": "🥋",
+  "art": "img"
+ },
+ {
+  "id": "christmas-antlers",
+  "name": "Antlers",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-antlers.webp",
+  "emoji": "🫎",
+  "art": "img"
+ },
+ {
+  "id": "christmas-chestnuts",
+  "name": "Chestnuts",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-chestnuts.webp",
+  "emoji": "🥜",
+  "art": "img"
+ },
+ {
+  "id": "christmas-candy-bowl",
+  "name": "Candy bowl",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-candy-bowl.webp",
+  "emoji": "🍭",
+  "art": "img"
+ },
+ {
+  "id": "christmas-cookie-tin",
+  "name": "Cookie tin",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-cookie-tin.webp",
+  "emoji": "🥫",
+  "art": "img"
+ },
+ {
+  "id": "christmas-string-lights",
+  "name": "String lights",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-string-lights.webp",
+  "emoji": "🌈",
+  "art": "img"
+ },
+ {
+  "id": "christmas-gift-tag",
+  "name": "Gift tag",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-gift-tag.webp",
+  "emoji": "🏷️",
+  "art": "img"
+ },
+ {
+  "id": "christmas-snowballs",
+  "name": "Snowballs",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-snowballs.webp",
+  "emoji": "⚪",
+  "art": "img"
+ },
+ {
+  "id": "christmas-cupcake",
+  "name": "Cupcake",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-cupcake.webp",
+  "emoji": "🧁",
+  "art": "img"
+ },
+ {
+  "id": "christmas-top-hat",
+  "name": "Top hat",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-top-hat.webp",
+  "emoji": "🎩",
+  "art": "img"
+ },
+ {
+  "id": "christmas-grandfather-clock",
+  "name": "Grandfather clock",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-grandfather-clock.webp",
+  "emoji": "🕰️",
+  "art": "img"
+ },
+ {
+  "id": "christmas-mulled-cider",
+  "name": "Mulled cider",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-mulled-cider.webp",
+  "emoji": "🍷",
+  "art": "img"
+ },
+ {
+  "id": "christmas-wooden-sled",
+  "name": "Wooden sled",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-wooden-sled.webp",
+  "emoji": "🎿",
+  "art": "img"
+ },
+ {
+  "id": "christmas-ornament-box",
+  "name": "Ornament box",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-ornament-box.webp",
+  "emoji": "📦",
+  "art": "img"
+ },
+ {
+  "id": "christmas-glowing-star",
+  "name": "Glowing star",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-glowing-star.webp",
+  "emoji": "🌠",
+  "art": "img"
+ },
+ {
+  "id": "christmas-lollipop",
+  "name": "Lollipop",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-lollipop.webp",
+  "emoji": "🍡",
+  "art": "img"
+ },
+ {
+  "id": "christmas-keys",
+  "name": "Keys",
+  "deck": "christmas",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/christmas/christmas-keys.webp",
+  "emoji": "🔑",
+  "art": "img"
+ },
+ {
+  "id": "christmas-christmas-tree",
+  "name": "Christmas tree",
+  "deck": "christmas",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/christmas/christmas-christmas-tree.webp",
+  "emoji": "🎄",
+  "art": "img"
+ },
+ {
+  "id": "christmas-santa-hat",
+  "name": "Santa hat",
+  "deck": "christmas",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/christmas/christmas-santa-hat.webp",
+  "emoji": "🎅",
+  "art": "img"
+ },
+ {
+  "id": "christmas-stocking",
+  "name": "Stocking",
+  "deck": "christmas",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/christmas/christmas-stocking.webp",
+  "emoji": "🧦",
+  "art": "img"
+ },
+ {
+  "id": "christmas-gingerbread-man",
+  "name": "Gingerbread man",
+  "deck": "christmas",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/christmas/christmas-gingerbread-man.webp",
+  "emoji": "🍪",
+  "art": "img"
+ },
+ {
+  "id": "christmas-candy-cane",
+  "name": "Candy cane",
+  "deck": "christmas",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/christmas/christmas-candy-cane.webp",
+  "emoji": "🍬",
+  "art": "img"
+ },
+ {
+  "id": "christmas-bell",
+  "name": "Bell",
+  "deck": "christmas",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/christmas/christmas-bell.webp",
+  "emoji": "🔔",
+  "art": "img"
+ },
+ {
+  "id": "christmas-snowman",
+  "name": "Snowman",
+  "deck": "christmas",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/christmas/christmas-snowman.webp",
+  "emoji": "⛄",
+  "art": "img"
+ },
+ {
+  "id": "christmas-present",
+  "name": "Present",
+  "deck": "christmas",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/christmas/christmas-present.webp",
+  "emoji": "🎁",
+  "art": "img"
+ },
+ {
+  "id": "christmas-wreath",
+  "name": "Wreath",
+  "deck": "christmas",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/christmas/christmas-wreath.webp",
+  "emoji": "💐",
+  "art": "img"
+ },
+ {
+  "id": "christmas-elf-hat",
+  "name": "Elf hat",
+  "deck": "christmas",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/christmas/christmas-elf-hat.webp",
+  "emoji": "🧝",
+  "art": "img"
+ },
+ {
+  "id": "christmas-penguin",
+  "name": "Penguin",
+  "deck": "christmas",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/christmas/christmas-penguin.webp",
+  "emoji": "🐧",
+  "art": "img"
+ },
+ {
+  "id": "christmas-mittens",
+  "name": "Mittens",
+  "deck": "christmas",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/christmas/christmas-mittens.webp",
+  "emoji": "🧤",
+  "art": "img"
+ },
+ {
+  "id": "christmas-gingerbread-house",
+  "name": "Gingerbread house",
+  "deck": "christmas",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/christmas/christmas-gingerbread-house.webp",
+  "emoji": "🏠",
+  "art": "img"
+ },
+ {
+  "id": "christmas-angel",
+  "name": "Angel",
+  "deck": "christmas",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/christmas/christmas-angel.webp",
+  "emoji": "👼",
+  "art": "img"
  },
  {
   "id": "christmas-toy-train",
   "name": "Toy train",
   "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
+  "rarity": "rare",
+  "price": 50,
   "file": "assets/items/christmas/christmas-toy-train.webp",
-  "emoji": "🚂"
+  "emoji": "🚂",
+  "art": "img"
  },
  {
-  "id": "christmas-bonus-01",
-  "name": "Mrs Claus",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-bonus-01.webp",
-  "emoji": "🤶"
- },
- {
-  "id": "christmas-bonus-02",
-  "name": "Fireworks",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-bonus-02.webp",
-  "emoji": "🎆"
- },
- {
-  "id": "christmas-bonus-03",
-  "name": "Sparkler",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-bonus-03.webp",
-  "emoji": "🎇"
- },
- {
-  "id": "christmas-bonus-04",
-  "name": "Ribbon",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-bonus-04.webp",
-  "emoji": "🎀"
- },
- {
-  "id": "christmas-bonus-05",
-  "name": "Party popper",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-bonus-05.webp",
-  "emoji": "🎉"
- },
- {
-  "id": "christmas-bonus-06",
-  "name": "Confetti ball",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-bonus-06.webp",
-  "emoji": "🎊"
- },
- {
-  "id": "christmas-bonus-07",
-  "name": "Balloon",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-bonus-07.webp",
-  "emoji": "🎈"
- },
- {
-  "id": "christmas-bonus-08",
-  "name": "Shopping bags",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-bonus-08.webp",
-  "emoji": "🛍️"
- },
- {
-  "id": "christmas-bonus-09",
-  "name": "Chocolate",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-bonus-09.webp",
-  "emoji": "🍫"
- },
- {
-  "id": "christmas-bonus-10",
-  "name": "Lollipop",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-bonus-10.webp",
-  "emoji": "🍭"
- },
- {
-  "id": "christmas-bonus-11",
-  "name": "Pie",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-bonus-11.webp",
-  "emoji": "🥧"
- },
- {
-  "id": "christmas-bonus-12",
-  "name": "Roast turkey",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-bonus-12.webp",
-  "emoji": "🍗"
- },
- {
-  "id": "christmas-bonus-13",
-  "name": "Cake",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-bonus-13.webp",
-  "emoji": "🎂"
- },
- {
-  "id": "christmas-bonus-14",
-  "name": "Juice box",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-bonus-14.webp",
-  "emoji": "🧃"
- },
- {
-  "id": "christmas-bonus-15",
-  "name": "Mailbox",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-bonus-15.webp",
-  "emoji": "📬"
- },
- {
-  "id": "christmas-bonus-16",
-  "name": "Envelope",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-bonus-16.webp",
-  "emoji": "✉️"
- },
- {
-  "id": "christmas-bonus-17",
-  "name": "Music note",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-bonus-17.webp",
-  "emoji": "🎵"
- },
- {
-  "id": "christmas-bonus-18",
-  "name": "Carols",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-bonus-18.webp",
-  "emoji": "🎶"
- },
- {
-  "id": "christmas-bonus-19",
-  "name": "Ice skate",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-bonus-19.webp",
-  "emoji": "⛸️"
- },
- {
-  "id": "christmas-bonus-20",
-  "name": "Snowboard",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-bonus-20.webp",
-  "emoji": "🏂"
- },
- {
-  "id": "christmas-bonus-21",
-  "name": "Snowy mountain",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-bonus-21.webp",
-  "emoji": "🏔️"
- },
- {
-  "id": "christmas-bonus-22",
-  "name": "Cozy house",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-bonus-22.webp",
-  "emoji": "🏡"
- },
- {
-  "id": "christmas-bonus-23",
-  "name": "Woolly cap",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-bonus-23.webp",
-  "emoji": "🧢"
- },
- {
-  "id": "christmas-bonus-24",
-  "name": "Penguin",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-bonus-24.webp",
-  "emoji": "🐧"
- },
- {
-  "id": "christmas-bonus-25",
-  "name": "Owl",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-bonus-25.webp",
-  "emoji": "🦉"
- },
- {
-  "id": "christmas-bonus-26",
-  "name": "Evergreen",
-  "deck": "christmas",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/christmas/christmas-bonus-26.webp",
-  "emoji": "🌲"
- },
- {
-  "id": "christmas-bonus-27",
-  "name": "Clinking glasses",
-  "deck": "christmas",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/christmas/christmas-bonus-27.webp",
-  "emoji": "🥂"
- },
- {
-  "id": "christmas-bonus-28",
-  "name": "Champagne",
-  "deck": "christmas",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/christmas/christmas-bonus-28.webp",
-  "emoji": "🍾"
- },
- {
-  "id": "christmas-bonus-29",
-  "name": "Walnut",
-  "deck": "christmas",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/christmas/christmas-bonus-29.webp",
-  "emoji": "🥜"
- },
- {
-  "id": "christmas-bonus-30",
-  "name": "Orange",
-  "deck": "christmas",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/christmas/christmas-bonus-30.webp",
-  "emoji": "🍊"
- },
- {
-  "id": "christmas-bonus-31",
-  "name": "Apple",
-  "deck": "christmas",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/christmas/christmas-bonus-31.webp",
-  "emoji": "🍎"
- },
- {
-  "id": "christmas-bonus-32",
-  "name": "Cake slice",
-  "deck": "christmas",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/christmas/christmas-bonus-32.webp",
-  "emoji": "🍰"
- },
- {
-  "id": "christmas-bonus-33",
-  "name": "Teapot",
-  "deck": "christmas",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/christmas/christmas-bonus-33.webp",
-  "emoji": "🫖"
- },
- {
-  "id": "christmas-bonus-34",
-  "name": "Service bell",
-  "deck": "christmas",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/christmas/christmas-bonus-34.webp",
-  "emoji": "🛎️"
- },
- {
-  "id": "christmas-bonus-35",
-  "name": "Scroll",
-  "deck": "christmas",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/christmas/christmas-bonus-35.webp",
-  "emoji": "📜"
- },
- {
-  "id": "christmas-bonus-36",
-  "name": "Pinata",
-  "deck": "christmas",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/christmas/christmas-bonus-36.webp",
-  "emoji": "🪅"
- },
- {
-  "id": "christmas-bonus-37",
-  "name": "Carousel",
-  "deck": "christmas",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/christmas/christmas-bonus-37.webp",
-  "emoji": "🎠"
- },
- {
-  "id": "christmas-bonus-38",
-  "name": "Ferris wheel",
-  "deck": "christmas",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/christmas/christmas-bonus-38.webp",
-  "emoji": "🎡"
- },
- {
-  "id": "christmas-bonus-39",
-  "name": "Village",
+  "id": "christmas-fireplace",
+  "name": "Fireplace",
   "deck": "christmas",
   "rarity": "rare",
   "price": 50,
-  "file": "assets/items/christmas/christmas-bonus-39.webp",
-  "emoji": "🏘️"
+  "file": "assets/items/christmas/christmas-fireplace.webp",
+  "emoji": "🔥",
+  "art": "img"
  },
  {
-  "id": "christmas-bonus-40",
-  "name": "Church",
+  "id": "christmas-partridge",
+  "name": "Partridge",
   "deck": "christmas",
   "rarity": "rare",
   "price": 50,
-  "file": "assets/items/christmas/christmas-bonus-40.webp",
-  "emoji": "⛪"
+  "file": "assets/items/christmas/christmas-partridge.webp",
+  "emoji": "🦜",
+  "art": "img"
  },
  {
-  "id": "christmas-bonus-41",
-  "name": "Camel",
+  "id": "christmas-cardinal",
+  "name": "Cardinal",
   "deck": "christmas",
   "rarity": "rare",
   "price": 50,
-  "file": "assets/items/christmas/christmas-bonus-41.webp",
-  "emoji": "🐪"
+  "file": "assets/items/christmas/christmas-cardinal.webp",
+  "emoji": "🐦",
+  "art": "img"
  },
  {
-  "id": "christmas-bonus-42",
-  "name": "Violin",
+  "id": "christmas-yule-log",
+  "name": "Yule log",
   "deck": "christmas",
   "rarity": "rare",
   "price": 50,
-  "file": "assets/items/christmas/christmas-bonus-42.webp",
-  "emoji": "🎻"
+  "file": "assets/items/christmas/christmas-yule-log.webp",
+  "emoji": "🪵",
+  "art": "img"
  },
  {
-  "id": "christmas-bonus-43",
-  "name": "Piano",
-  "deck": "christmas",
-  "rarity": "rare",
-  "price": 50,
-  "file": "assets/items/christmas/christmas-bonus-43.webp",
-  "emoji": "🎹"
- },
- {
-  "id": "christmas-bonus-44",
-  "name": "Accordion",
-  "deck": "christmas",
-  "rarity": "rare",
-  "price": 50,
-  "file": "assets/items/christmas/christmas-bonus-44.webp",
-  "emoji": "🪗"
- },
- {
-  "id": "christmas-bonus-45",
-  "name": "Drum",
-  "deck": "christmas",
-  "rarity": "rare",
-  "price": 50,
-  "file": "assets/items/christmas/christmas-bonus-45.webp",
-  "emoji": "🥁"
- },
- {
-  "id": "christmas-bonus-46",
-  "name": "Sparkles",
+  "id": "christmas-nutcracker",
+  "name": "Nutcracker",
   "deck": "christmas",
   "rarity": "epic",
   "price": 100,
-  "file": "assets/items/christmas/christmas-bonus-46.webp",
-  "emoji": "✨"
+  "file": "assets/items/christmas/christmas-nutcracker.webp",
+  "emoji": "💂",
+  "art": "img"
  },
  {
-  "id": "christmas-bonus-47",
-  "name": "Snow cloud",
+  "id": "christmas-reindeer",
+  "name": "Reindeer",
   "deck": "christmas",
   "rarity": "epic",
   "price": 100,
-  "file": "assets/items/christmas/christmas-bonus-47.webp",
-  "emoji": "🌨️"
+  "file": "assets/items/christmas/christmas-reindeer.webp",
+  "emoji": "🦌",
+  "art": "img"
  },
  {
-  "id": "christmas-bonus-48",
-  "name": "Wine",
+  "id": "christmas-chimney",
+  "name": "Chimney",
   "deck": "christmas",
   "rarity": "epic",
   "price": 100,
-  "file": "assets/items/christmas/christmas-bonus-48.webp",
-  "emoji": "🍷"
+  "file": "assets/items/christmas/christmas-chimney.webp",
+  "emoji": "🧱",
+  "art": "img"
  },
  {
-  "id": "christmas-bonus-49",
-  "name": "Carrot",
+  "id": "christmas-snow-globe",
+  "name": "Snow globe",
   "deck": "christmas",
   "rarity": "epic",
   "price": 100,
-  "file": "assets/items/christmas/christmas-bonus-49.webp",
-  "emoji": "🥕"
+  "file": "assets/items/christmas/christmas-snow-globe.webp",
+  "emoji": "🔮",
+  "art": "img"
  },
  {
   "id": "space-flag-moon",
