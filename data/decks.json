@@ -86,5 +86,13 @@
   "accent": "#1BA3C6",
   "effect": "sparkles",
   "baseCount": 57
+ },
+ {
+  "id": "food",
+  "name": "Food",
+  "price": 400,
+  "accent": "#F2A413",
+  "effect": "sparkles",
+  "baseCount": 57
  }
 ]

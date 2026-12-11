@@ -93,6 +93,17 @@ const travUnlock = [...travTier.common, ...travTier.rare, ...travTier.epic];
 const travStart = travAll.filter(([n]) => !travUnlock.includes(n));
 base.travel = travStart.slice(0, 31);
 bonus.travel = [...travStart.slice(31), ...travUnlock.map((n) => travAll.find((p) => p[0] === n))];
+// Food deck: art sliced by tools/slice-food.py into assets/items/food (item.art = 'img'). Same 57 start / 23 unlock split.
+const foodAll = pairs('burger 🍔|pizza slice 🍕|hot dog 🌭|fries 🍟|taco 🌮|chicken drumstick 🍗|sushi roll 🍣|sandwich 🥪|fried egg 🍳|bacon 🥓|pancakes 🥞|waffle 🧇|croissant 🥐|pretzel 🥨|bagel 🥯|toast 🍞|apple 🍎|banana 🍌|watermelon 🍉|strawberry 🍓|pineapple 🍍|grapes 🍇|orange 🍊|cherries 🍒|avocado 🥑|lemon 🍋|peach 🍑|kiwi 🥝|blueberries 🫐|pear 🍐|coconut 🥥|mango 🥭|carrot 🥕|broccoli 🥦|corn 🌽|tomato 🍅|eggplant 🍆|bell pepper 🫑|cucumber 🥒|onion 🧅|potato 🥔|mushroom 🍄|chili pepper 🌶️|garlic 🧄|cheese 🧀|butter 🧈|ramen 🍜|spaghetti 🍝|popcorn 🍿|chips 🛍️|nachos 🫔|burrito 🌯|dumpling 🥟|skewer 🍢|steak 🥩|tempura 🍤|cupcake 🧁|donut 🍩|chocolate bar 🍫|ice cream cone 🍦|sundae 🍨|popsicle 🍧|cake slice 🍰|pie 🥧|cookie 🍪|macarons 🍥|candy 🍬|lollipop 🍭|cotton candy ☁️|honey pot 🍯|peanut 🥜|jello 🍮|coffee ☕|soda cup 🥤|boba tea 🧋|milk carton 🥛|juice box 🧃|ketchup 🔴|mustard 🟡|salt and pepper 🧂');
+const foodTier = {
+  epic: ['sundae', 'cotton candy', 'sushi roll', 'steak'],
+  rare: ['pie', 'macarons', 'ramen', 'dumpling', 'pancakes', 'mango', 'boba tea'],
+  common: ['burger', 'pizza slice', 'taco', 'donut', 'cupcake', 'ice cream cone', 'strawberry', 'watermelon', 'popcorn', 'cookie', 'avocado', 'croissant'],
+};
+const foodUnlock = [...foodTier.common, ...foodTier.rare, ...foodTier.epic];
+const foodStart = foodAll.filter(([n]) => !foodUnlock.includes(n));
+base.food = foodStart.slice(0, 31);
+bonus.food = [...foodStart.slice(31), ...foodUnlock.map((n) => foodAll.find((p) => p[0] === n))];
 const bonusRarity = (i) => (i < 26 ? 'base' : i < 38 ? 'common' : i < 45 ? 'rare' : 'epic');
 
 const decks = [
@@ -107,6 +118,7 @@ const decks = [
   { id: 'silly',    name: 'Silly',     price: 400, accent: '#8B4FE0', effect: 'sparkles',   baseCount: 57 },
   { id: 'hospital', name: 'Hospital',  price: 400, accent: '#E5383B', effect: 'sparkles',   baseCount: 57 },
   { id: 'travel',   name: 'Travel',    price: 400, accent: '#1BA3C6', effect: 'sparkles',   baseCount: 57 },
+  { id: 'food',     name: 'Food',      price: 400, accent: '#F2A413', effect: 'sparkles',   baseCount: 57 },
 ];
 
 const item = (deck, id, name, emoji, rarity) => ({
@@ -114,7 +126,7 @@ const item = (deck, id, name, emoji, rarity) => ({
   file: `assets/items/${deck}/${deck}-${id}.webp`, emoji,
 });
 
-const IMG_DECKS = new Set(['original', 'silly', 'hospital', 'travel']);   // decks drawn from picture files
+const IMG_DECKS = new Set(['original', 'silly', 'hospital', 'travel', 'food']);   // decks drawn from picture files
 const items = [];
 for (const d of decks) {
   base[d.id].forEach(([n, e], i) => { const it = item(d.id, slug(n), cap(n), e, 'base'); if (d.id === 'glossy') it.svg = glossyKeys[i]; if (IMG_DECKS.has(d.id)) it.art = 'img'; items.push(it); });

@@ -8318,5 +8318,805 @@
   "file": "assets/items/travel/travel-monster-truck.webp",
   "emoji": "👹",
   "art": "img"
+ },
+ {
+  "id": "food-hot-dog",
+  "name": "Hot dog",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-hot-dog.webp",
+  "emoji": "🌭",
+  "art": "img"
+ },
+ {
+  "id": "food-fries",
+  "name": "Fries",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-fries.webp",
+  "emoji": "🍟",
+  "art": "img"
+ },
+ {
+  "id": "food-chicken-drumstick",
+  "name": "Chicken drumstick",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-chicken-drumstick.webp",
+  "emoji": "🍗",
+  "art": "img"
+ },
+ {
+  "id": "food-sandwich",
+  "name": "Sandwich",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-sandwich.webp",
+  "emoji": "🥪",
+  "art": "img"
+ },
+ {
+  "id": "food-fried-egg",
+  "name": "Fried egg",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-fried-egg.webp",
+  "emoji": "🍳",
+  "art": "img"
+ },
+ {
+  "id": "food-bacon",
+  "name": "Bacon",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-bacon.webp",
+  "emoji": "🥓",
+  "art": "img"
+ },
+ {
+  "id": "food-waffle",
+  "name": "Waffle",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-waffle.webp",
+  "emoji": "🧇",
+  "art": "img"
+ },
+ {
+  "id": "food-pretzel",
+  "name": "Pretzel",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-pretzel.webp",
+  "emoji": "🥨",
+  "art": "img"
+ },
+ {
+  "id": "food-bagel",
+  "name": "Bagel",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-bagel.webp",
+  "emoji": "🥯",
+  "art": "img"
+ },
+ {
+  "id": "food-toast",
+  "name": "Toast",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-toast.webp",
+  "emoji": "🍞",
+  "art": "img"
+ },
+ {
+  "id": "food-apple",
+  "name": "Apple",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-apple.webp",
+  "emoji": "🍎",
+  "art": "img"
+ },
+ {
+  "id": "food-banana",
+  "name": "Banana",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-banana.webp",
+  "emoji": "🍌",
+  "art": "img"
+ },
+ {
+  "id": "food-pineapple",
+  "name": "Pineapple",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-pineapple.webp",
+  "emoji": "🍍",
+  "art": "img"
+ },
+ {
+  "id": "food-grapes",
+  "name": "Grapes",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-grapes.webp",
+  "emoji": "🍇",
+  "art": "img"
+ },
+ {
+  "id": "food-orange",
+  "name": "Orange",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-orange.webp",
+  "emoji": "🍊",
+  "art": "img"
+ },
+ {
+  "id": "food-cherries",
+  "name": "Cherries",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-cherries.webp",
+  "emoji": "🍒",
+  "art": "img"
+ },
+ {
+  "id": "food-lemon",
+  "name": "Lemon",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-lemon.webp",
+  "emoji": "🍋",
+  "art": "img"
+ },
+ {
+  "id": "food-peach",
+  "name": "Peach",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-peach.webp",
+  "emoji": "🍑",
+  "art": "img"
+ },
+ {
+  "id": "food-kiwi",
+  "name": "Kiwi",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-kiwi.webp",
+  "emoji": "🥝",
+  "art": "img"
+ },
+ {
+  "id": "food-blueberries",
+  "name": "Blueberries",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-blueberries.webp",
+  "emoji": "🫐",
+  "art": "img"
+ },
+ {
+  "id": "food-pear",
+  "name": "Pear",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-pear.webp",
+  "emoji": "🍐",
+  "art": "img"
+ },
+ {
+  "id": "food-coconut",
+  "name": "Coconut",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-coconut.webp",
+  "emoji": "🥥",
+  "art": "img"
+ },
+ {
+  "id": "food-carrot",
+  "name": "Carrot",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-carrot.webp",
+  "emoji": "🥕",
+  "art": "img"
+ },
+ {
+  "id": "food-broccoli",
+  "name": "Broccoli",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-broccoli.webp",
+  "emoji": "🥦",
+  "art": "img"
+ },
+ {
+  "id": "food-corn",
+  "name": "Corn",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-corn.webp",
+  "emoji": "🌽",
+  "art": "img"
+ },
+ {
+  "id": "food-tomato",
+  "name": "Tomato",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-tomato.webp",
+  "emoji": "🍅",
+  "art": "img"
+ },
+ {
+  "id": "food-eggplant",
+  "name": "Eggplant",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-eggplant.webp",
+  "emoji": "🍆",
+  "art": "img"
+ },
+ {
+  "id": "food-bell-pepper",
+  "name": "Bell pepper",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-bell-pepper.webp",
+  "emoji": "🫑",
+  "art": "img"
+ },
+ {
+  "id": "food-cucumber",
+  "name": "Cucumber",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-cucumber.webp",
+  "emoji": "🥒",
+  "art": "img"
+ },
+ {
+  "id": "food-onion",
+  "name": "Onion",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-onion.webp",
+  "emoji": "🧅",
+  "art": "img"
+ },
+ {
+  "id": "food-potato",
+  "name": "Potato",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-potato.webp",
+  "emoji": "🥔",
+  "art": "img"
+ },
+ {
+  "id": "food-mushroom",
+  "name": "Mushroom",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-mushroom.webp",
+  "emoji": "🍄",
+  "art": "img"
+ },
+ {
+  "id": "food-chili-pepper",
+  "name": "Chili pepper",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-chili-pepper.webp",
+  "emoji": "🌶️",
+  "art": "img"
+ },
+ {
+  "id": "food-garlic",
+  "name": "Garlic",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-garlic.webp",
+  "emoji": "🧄",
+  "art": "img"
+ },
+ {
+  "id": "food-cheese",
+  "name": "Cheese",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-cheese.webp",
+  "emoji": "🧀",
+  "art": "img"
+ },
+ {
+  "id": "food-butter",
+  "name": "Butter",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-butter.webp",
+  "emoji": "🧈",
+  "art": "img"
+ },
+ {
+  "id": "food-spaghetti",
+  "name": "Spaghetti",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-spaghetti.webp",
+  "emoji": "🍝",
+  "art": "img"
+ },
+ {
+  "id": "food-chips",
+  "name": "Chips",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-chips.webp",
+  "emoji": "🛍️",
+  "art": "img"
+ },
+ {
+  "id": "food-nachos",
+  "name": "Nachos",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-nachos.webp",
+  "emoji": "🫔",
+  "art": "img"
+ },
+ {
+  "id": "food-burrito",
+  "name": "Burrito",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-burrito.webp",
+  "emoji": "🌯",
+  "art": "img"
+ },
+ {
+  "id": "food-skewer",
+  "name": "Skewer",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-skewer.webp",
+  "emoji": "🍢",
+  "art": "img"
+ },
+ {
+  "id": "food-tempura",
+  "name": "Tempura",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-tempura.webp",
+  "emoji": "🍤",
+  "art": "img"
+ },
+ {
+  "id": "food-chocolate-bar",
+  "name": "Chocolate bar",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-chocolate-bar.webp",
+  "emoji": "🍫",
+  "art": "img"
+ },
+ {
+  "id": "food-popsicle",
+  "name": "Popsicle",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-popsicle.webp",
+  "emoji": "🍧",
+  "art": "img"
+ },
+ {
+  "id": "food-cake-slice",
+  "name": "Cake slice",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-cake-slice.webp",
+  "emoji": "🍰",
+  "art": "img"
+ },
+ {
+  "id": "food-candy",
+  "name": "Candy",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-candy.webp",
+  "emoji": "🍬",
+  "art": "img"
+ },
+ {
+  "id": "food-lollipop",
+  "name": "Lollipop",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-lollipop.webp",
+  "emoji": "🍭",
+  "art": "img"
+ },
+ {
+  "id": "food-honey-pot",
+  "name": "Honey pot",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-honey-pot.webp",
+  "emoji": "🍯",
+  "art": "img"
+ },
+ {
+  "id": "food-peanut",
+  "name": "Peanut",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-peanut.webp",
+  "emoji": "🥜",
+  "art": "img"
+ },
+ {
+  "id": "food-jello",
+  "name": "Jello",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-jello.webp",
+  "emoji": "🍮",
+  "art": "img"
+ },
+ {
+  "id": "food-coffee",
+  "name": "Coffee",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-coffee.webp",
+  "emoji": "☕",
+  "art": "img"
+ },
+ {
+  "id": "food-soda-cup",
+  "name": "Soda cup",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-soda-cup.webp",
+  "emoji": "🥤",
+  "art": "img"
+ },
+ {
+  "id": "food-milk-carton",
+  "name": "Milk carton",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-milk-carton.webp",
+  "emoji": "🥛",
+  "art": "img"
+ },
+ {
+  "id": "food-juice-box",
+  "name": "Juice box",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-juice-box.webp",
+  "emoji": "🧃",
+  "art": "img"
+ },
+ {
+  "id": "food-ketchup",
+  "name": "Ketchup",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-ketchup.webp",
+  "emoji": "🔴",
+  "art": "img"
+ },
+ {
+  "id": "food-mustard",
+  "name": "Mustard",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-mustard.webp",
+  "emoji": "🟡",
+  "art": "img"
+ },
+ {
+  "id": "food-salt-and-pepper",
+  "name": "Salt and pepper",
+  "deck": "food",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/food/food-salt-and-pepper.webp",
+  "emoji": "🧂",
+  "art": "img"
+ },
+ {
+  "id": "food-burger",
+  "name": "Burger",
+  "deck": "food",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/food/food-burger.webp",
+  "emoji": "🍔",
+  "art": "img"
+ },
+ {
+  "id": "food-pizza-slice",
+  "name": "Pizza slice",
+  "deck": "food",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/food/food-pizza-slice.webp",
+  "emoji": "🍕",
+  "art": "img"
+ },
+ {
+  "id": "food-taco",
+  "name": "Taco",
+  "deck": "food",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/food/food-taco.webp",
+  "emoji": "🌮",
+  "art": "img"
+ },
+ {
+  "id": "food-donut",
+  "name": "Donut",
+  "deck": "food",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/food/food-donut.webp",
+  "emoji": "🍩",
+  "art": "img"
+ },
+ {
+  "id": "food-cupcake",
+  "name": "Cupcake",
+  "deck": "food",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/food/food-cupcake.webp",
+  "emoji": "🧁",
+  "art": "img"
+ },
+ {
+  "id": "food-ice-cream-cone",
+  "name": "Ice cream cone",
+  "deck": "food",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/food/food-ice-cream-cone.webp",
+  "emoji": "🍦",
+  "art": "img"
+ },
+ {
+  "id": "food-strawberry",
+  "name": "Strawberry",
+  "deck": "food",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/food/food-strawberry.webp",
+  "emoji": "🍓",
+  "art": "img"
+ },
+ {
+  "id": "food-watermelon",
+  "name": "Watermelon",
+  "deck": "food",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/food/food-watermelon.webp",
+  "emoji": "🍉",
+  "art": "img"
+ },
+ {
+  "id": "food-popcorn",
+  "name": "Popcorn",
+  "deck": "food",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/food/food-popcorn.webp",
+  "emoji": "🍿",
+  "art": "img"
+ },
+ {
+  "id": "food-cookie",
+  "name": "Cookie",
+  "deck": "food",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/food/food-cookie.webp",
+  "emoji": "🍪",
+  "art": "img"
+ },
+ {
+  "id": "food-avocado",
+  "name": "Avocado",
+  "deck": "food",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/food/food-avocado.webp",
+  "emoji": "🥑",
+  "art": "img"
+ },
+ {
+  "id": "food-croissant",
+  "name": "Croissant",
+  "deck": "food",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/food/food-croissant.webp",
+  "emoji": "🥐",
+  "art": "img"
+ },
+ {
+  "id": "food-pie",
+  "name": "Pie",
+  "deck": "food",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/food/food-pie.webp",
+  "emoji": "🥧",
+  "art": "img"
+ },
+ {
+  "id": "food-macarons",
+  "name": "Macarons",
+  "deck": "food",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/food/food-macarons.webp",
+  "emoji": "🍥",
+  "art": "img"
+ },
+ {
+  "id": "food-ramen",
+  "name": "Ramen",
+  "deck": "food",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/food/food-ramen.webp",
+  "emoji": "🍜",
+  "art": "img"
+ },
+ {
+  "id": "food-dumpling",
+  "name": "Dumpling",
+  "deck": "food",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/food/food-dumpling.webp",
+  "emoji": "🥟",
+  "art": "img"
+ },
+ {
+  "id": "food-pancakes",
+  "name": "Pancakes",
+  "deck": "food",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/food/food-pancakes.webp",
+  "emoji": "🥞",
+  "art": "img"
+ },
+ {
+  "id": "food-mango",
+  "name": "Mango",
+  "deck": "food",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/food/food-mango.webp",
+  "emoji": "🥭",
+  "art": "img"
+ },
+ {
+  "id": "food-boba-tea",
+  "name": "Boba tea",
+  "deck": "food",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/food/food-boba-tea.webp",
+  "emoji": "🧋",
+  "art": "img"
+ },
+ {
+  "id": "food-sundae",
+  "name": "Sundae",
+  "deck": "food",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/food/food-sundae.webp",
+  "emoji": "🍨",
+  "art": "img"
+ },
+ {
+  "id": "food-cotton-candy",
+  "name": "Cotton candy",
+  "deck": "food",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/food/food-cotton-candy.webp",
+  "emoji": "☁️",
+  "art": "img"
+ },
+ {
+  "id": "food-sushi-roll",
+  "name": "Sushi roll",
+  "deck": "food",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/food/food-sushi-roll.webp",
+  "emoji": "🍣",
+  "art": "img"
+ },
+ {
+  "id": "food-steak",
+  "name": "Steak",
+  "deck": "food",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/food/food-steak.webp",
+  "emoji": "🥩",
+  "art": "img"
  }
 ]
