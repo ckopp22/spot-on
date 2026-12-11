@@ -184,3 +184,6 @@ export const COIN_SOUND = { semitonesPerStreak: 1, maxSemitones: 12 };
 
 // Vibration patterns in ms (best effort; iPhone Safari ignores them).
 export const HAPTICS = { match: 15, wrong: 60, win: [30, 30, 60], over: 120, unlock: [30, 30, 60] };
+
+// Secret title-screen tap: SECRET.taps quick taps on the logo give SECRET.coins.
+export const SECRET = { taps: 10, gapMs: 1500, coins: 1000 };

@@ -1,4 +1,4 @@
-import { UI } from '../config.js';
+import { UI, SECRET } from '../config.js';
 import { applyLook, resolveLook } from '../looks.js';
 import { app } from '../state.js';
 import { showTab, onTab } from './nav.js';
@@ -36,6 +36,12 @@ function renderFreeTag() {
 
 export function initHome() {
   $('free-tag').addEventListener('pointerdown', (e) => { e.preventDefault(); openFreeReward(); });
+  let taps = 0, lastTap = 0;   // secret: tap the title SECRET.taps times in a row for free coins
+  document.querySelector('.logo-title').addEventListener('pointerdown', () => {
+    const now = Date.now();
+    taps = now - lastTap > SECRET.gapMs ? 1 : taps + 1; lastTap = now;
+    if (taps >= SECRET.taps) { taps = 0; app.store.update((d) => { d.coins += SECRET.coins; }); toast(`+${SECRET.coins} coins`); }
+  });
   onTab((tab) => { $('btn-settings').hidden = tab !== 'home'; });
   setInterval(renderFreeTag, 1000);
   $('btn-settings').addEventListener('pointerdown', (e) => { e.preventDefault(); openSettings(); });
