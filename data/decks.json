@@ -94,5 +94,13 @@
   "accent": "#F2A413",
   "effect": "sparkles",
   "baseCount": 57
+ },
+ {
+  "id": "disney",
+  "name": "Walt Disney",
+  "price": 400,
+  "accent": "#3B5BDB",
+  "effect": "sparkles",
+  "baseCount": 57
  }
 ]

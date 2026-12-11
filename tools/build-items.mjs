@@ -104,6 +104,17 @@ const foodUnlock = [...foodTier.common, ...foodTier.rare, ...foodTier.epic];
 const foodStart = foodAll.filter(([n]) => !foodUnlock.includes(n));
 base.food = foodStart.slice(0, 31);
 bonus.food = [...foodStart.slice(31), ...foodUnlock.map((n) => foodAll.find((p) => p[0] === n))];
+// Walt Disney deck: art sliced by tools/slice-disney.py into assets/items/disney (item.art = 'img'). Same 57 start / 23 unlock split.
+const disAll = pairs('castle 🏰|magic wand 🪄|glass slipper 👠|pumpkin carriage 🎃|lantern 🏮|fairy 🧚|dragon 🐉|treasure chest 💰|wizard hat 🧙|spellbook 📕|wishing well ⛲|swan 🦢|ferris wheel 🎡|carousel horse 🐎|balloons 🎈|popcorn 🍿|pretzel 🥨|open book 📖|crown 👑|potion ⚗️|magic carpet 🧞|hand mirror 🪞|gingerbread house 🍪|teacup ride ☕|pirate ship 🏴‍☠️|compass 🧭|golden key 🗝️|genie lamp 🪔|shooting star 🌠|mushroom house 🍄|cottage 🏡|alarm clock ⏰|broom 🧹|crystal ball 🔮|knight helmet 🪖|sword in stone ⚔️|enchanted rose 🌹|quill 🪶|treasure map 🗺️|scepter 🔱|banner 🚩|ticket 🎟️|cotton candy 🍥|snow globe ❄️|pocket watch ⌚|puppet boy 🤥|telescope 🔭|mermaid comb 🧜|seashell 🐚|pirate hat 🦜|spyglass 🔍|lightning bolt ⚡|rainbow 🌈|diamond 💎|acorn 🌰|owl 🦉|fox 🦊|dancing bear 🐻|royal robe 🧥|jester hat 🃏|lute 🪕|harp 🎼|street lamp 💡|hot air balloon 🪂|steamboat ⛴️|steam train 🚂|stone archway 🚪|flower crown 🌸|magic bean 🌱|magic orb 🫧|shield 🛡️|roast turkey 🍗|candy apple 🍎|lollipop 🍭|top hat 🎩|drum 🥁|moon wand 🌙|stone bridge 🌉|smiling sun ☀️|poison goblet 🍷');
+const disTier = {
+  epic: ['castle', 'dragon', 'sword in stone', 'enchanted rose'],
+  rare: ['pumpkin carriage', 'glass slipper', 'genie lamp', 'magic carpet', 'crystal ball', 'treasure chest', 'puppet boy'],
+  common: ['fairy', 'magic wand', 'crown', 'spellbook', 'wizard hat', 'owl', 'fox', 'carousel horse', 'ferris wheel', 'rainbow', 'shooting star', 'lantern'],
+};
+const disUnlock = [...disTier.common, ...disTier.rare, ...disTier.epic];
+const disStart = disAll.filter(([n]) => !disUnlock.includes(n));
+base.disney = disStart.slice(0, 31);
+bonus.disney = [...disStart.slice(31), ...disUnlock.map((n) => disAll.find((p) => p[0] === n))];
 const bonusRarity = (i) => (i < 26 ? 'base' : i < 38 ? 'common' : i < 45 ? 'rare' : 'epic');
 
 const decks = [
@@ -119,6 +130,7 @@ const decks = [
   { id: 'hospital', name: 'Hospital',  price: 400, accent: '#E5383B', effect: 'sparkles',   baseCount: 57 },
   { id: 'travel',   name: 'Travel',    price: 400, accent: '#1BA3C6', effect: 'sparkles',   baseCount: 57 },
   { id: 'food',     name: 'Food',      price: 400, accent: '#F2A413', effect: 'sparkles',   baseCount: 57 },
+  { id: 'disney',   name: 'Walt Disney', price: 400, accent: '#3B5BDB', effect: 'sparkles', baseCount: 57 },
 ];
 
 const item = (deck, id, name, emoji, rarity) => ({
@@ -126,7 +138,7 @@ const item = (deck, id, name, emoji, rarity) => ({
   file: `assets/items/${deck}/${deck}-${id}.webp`, emoji,
 });
 
-const IMG_DECKS = new Set(['original', 'silly', 'hospital', 'travel', 'food']);   // decks drawn from picture files
+const IMG_DECKS = new Set(['original', 'silly', 'hospital', 'travel', 'food', 'disney']);   // decks drawn from picture files
 const items = [];
 for (const d of decks) {
   base[d.id].forEach(([n, e], i) => { const it = item(d.id, slug(n), cap(n), e, 'base'); if (d.id === 'glossy') it.svg = glossyKeys[i]; if (IMG_DECKS.has(d.id)) it.art = 'img'; items.push(it); });
