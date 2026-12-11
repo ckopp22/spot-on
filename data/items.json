@@ -2880,94 +2880,14 @@
   "emoji": "🥕"
  },
  {
-  "id": "space-astronaut",
-  "name": "Astronaut",
+  "id": "space-flag-moon",
+  "name": "Flag moon",
   "deck": "space",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/space/space-astronaut.webp",
-  "emoji": "🧑‍🚀"
- },
- {
-  "id": "space-astronaut-helmet",
-  "name": "Astronaut helmet",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-astronaut-helmet.webp",
-  "emoji": "⛑️"
- },
- {
-  "id": "space-rocket",
-  "name": "Rocket",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-rocket.webp",
-  "emoji": "🚀"
- },
- {
-  "id": "space-saturn",
-  "name": "Saturn",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-saturn.webp",
-  "emoji": "🪐"
- },
- {
-  "id": "space-earth",
-  "name": "Earth",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-earth.webp",
-  "emoji": "🌍"
- },
- {
-  "id": "space-moon",
-  "name": "Moon",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-moon.webp",
-  "emoji": "🌙"
- },
- {
-  "id": "space-sun",
-  "name": "Sun",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-sun.webp",
-  "emoji": "☀️"
- },
- {
-  "id": "space-comet",
-  "name": "Comet",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-comet.webp",
-  "emoji": "☄️"
- },
- {
-  "id": "space-ufo",
-  "name": "UFO",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-ufo.webp",
-  "emoji": "🛸"
- },
- {
-  "id": "space-alien",
-  "name": "Alien",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-alien.webp",
-  "emoji": "👽"
+  "file": "assets/items/space/space-flag-moon.webp",
+  "emoji": "🌕",
+  "art": "img"
  },
  {
   "id": "space-satellite",
@@ -2976,133 +2896,18 @@
   "rarity": "base",
   "price": 0,
   "file": "assets/items/space/space-satellite.webp",
-  "emoji": "🛰️"
+  "emoji": "📡",
+  "art": "img"
  },
  {
-  "id": "space-space-shuttle",
-  "name": "Space shuttle",
+  "id": "space-binoculars",
+  "name": "Binoculars",
   "deck": "space",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/space/space-space-shuttle.webp",
-  "emoji": "🛩️"
- },
- {
-  "id": "space-mars-rover",
-  "name": "Mars rover",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-mars-rover.webp",
-  "emoji": "🚙"
- },
- {
-  "id": "space-telescope",
-  "name": "Telescope",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-telescope.webp",
-  "emoji": "🔭"
- },
- {
-  "id": "space-space-station",
-  "name": "Space station",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-space-station.webp",
-  "emoji": "🏢"
- },
- {
-  "id": "space-meteor",
-  "name": "Meteor",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-meteor.webp",
-  "emoji": "🌠"
- },
- {
-  "id": "space-galaxy",
-  "name": "Galaxy",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-galaxy.webp",
-  "emoji": "🌌"
- },
- {
-  "id": "space-mars",
-  "name": "Mars",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-mars.webp",
-  "emoji": "🔴"
- },
- {
-  "id": "space-jupiter",
-  "name": "Jupiter",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-jupiter.webp",
-  "emoji": "🟠"
- },
- {
-  "id": "space-neptune",
-  "name": "Neptune",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-neptune.webp",
-  "emoji": "🔵"
- },
- {
-  "id": "space-shooting-star",
-  "name": "Shooting star",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-shooting-star.webp",
-  "emoji": "💫"
- },
- {
-  "id": "space-ray-gun",
-  "name": "Ray gun",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-ray-gun.webp",
-  "emoji": "🔫"
- },
- {
-  "id": "space-flag-on-the-moon",
-  "name": "Flag on the Moon",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-flag-on-the-moon.webp",
-  "emoji": "🚩"
- },
- {
-  "id": "space-launch-tower",
-  "name": "Launch tower",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-launch-tower.webp",
-  "emoji": "🗼"
- },
- {
-  "id": "space-space-food-tube",
-  "name": "Space food tube",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-space-food-tube.webp",
-  "emoji": "🧃"
+  "file": "assets/items/space/space-binoculars.webp",
+  "emoji": "👀",
+  "art": "img"
  },
  {
   "id": "space-constellation",
@@ -3111,7 +2916,18 @@
   "rarity": "base",
   "price": 0,
   "file": "assets/items/space/space-constellation.webp",
-  "emoji": "✨"
+  "emoji": "✨",
+  "art": "img"
+ },
+ {
+  "id": "space-blue-planet",
+  "name": "Blue planet",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-blue-planet.webp",
+  "emoji": "🔵",
+  "art": "img"
  },
  {
   "id": "space-asteroid",
@@ -3120,484 +2936,748 @@
   "rarity": "base",
   "price": 0,
   "file": "assets/items/space/space-asteroid.webp",
-  "emoji": "🪨"
+  "emoji": "🪨",
+  "art": "img"
+ },
+ {
+  "id": "space-spaceship",
+  "name": "Spaceship",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-spaceship.webp",
+  "emoji": "🛩️",
+  "art": "img"
+ },
+ {
+  "id": "space-comet",
+  "name": "Comet",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-comet.webp",
+  "emoji": "💫",
+  "art": "img"
+ },
+ {
+  "id": "space-ray-gun",
+  "name": "Ray gun",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-ray-gun.webp",
+  "emoji": "🔫",
+  "art": "img"
+ },
+ {
+  "id": "space-capsule-parachute",
+  "name": "Capsule parachute",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-capsule-parachute.webp",
+  "emoji": "🪂",
+  "art": "img"
+ },
+ {
+  "id": "space-lunar-lander",
+  "name": "Lunar lander",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-lunar-lander.webp",
+  "emoji": "🛬",
+  "art": "img"
+ },
+ {
+  "id": "space-space-food",
+  "name": "Space food",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-space-food.webp",
+  "emoji": "🥫",
+  "art": "img"
+ },
+ {
+  "id": "space-solar-system-mobile",
+  "name": "Solar system mobile",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-solar-system-mobile.webp",
+  "emoji": "🧸",
+  "art": "img"
+ },
+ {
+  "id": "space-alien-egg",
+  "name": "Alien egg",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-alien-egg.webp",
+  "emoji": "🥚",
+  "art": "img"
+ },
+ {
+  "id": "space-robot",
+  "name": "Robot",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-robot.webp",
+  "emoji": "🦾",
+  "art": "img"
+ },
+ {
+  "id": "space-space-glove",
+  "name": "Space glove",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-space-glove.webp",
+  "emoji": "🧤",
+  "art": "img"
+ },
+ {
+  "id": "space-moon-boot",
+  "name": "Moon boot",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-moon-boot.webp",
+  "emoji": "👢",
+  "art": "img"
+ },
+ {
+  "id": "space-radar-dish",
+  "name": "Radar dish",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-radar-dish.webp",
+  "emoji": "📻",
+  "art": "img"
+ },
+ {
+  "id": "space-space-probe",
+  "name": "Space probe",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-space-probe.webp",
+  "emoji": "📶",
+  "art": "img"
+ },
+ {
+  "id": "space-antenna-dish",
+  "name": "Antenna dish",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-antenna-dish.webp",
+  "emoji": "🎛️",
+  "art": "img"
+ },
+ {
+  "id": "space-star-map",
+  "name": "Star map",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-star-map.webp",
+  "emoji": "🗺️",
+  "art": "img"
+ },
+ {
+  "id": "space-hover-bike",
+  "name": "Hover bike",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-hover-bike.webp",
+  "emoji": "🏍️",
+  "art": "img"
+ },
+ {
+  "id": "space-tentacle-alien",
+  "name": "Tentacle alien",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-tentacle-alien.webp",
+  "emoji": "🐙",
+  "art": "img"
+ },
+ {
+  "id": "space-robot-arm",
+  "name": "Robot arm",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-robot-arm.webp",
+  "emoji": "🦿",
+  "art": "img"
+ },
+ {
+  "id": "space-jet-suit",
+  "name": "Jet suit",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-jet-suit.webp",
+  "emoji": "🥋",
+  "art": "img"
+ },
+ {
+  "id": "space-crystal",
+  "name": "Crystal",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-crystal.webp",
+  "emoji": "💎",
+  "art": "img"
+ },
+ {
+  "id": "space-solar-sail",
+  "name": "Solar sail",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-solar-sail.webp",
+  "emoji": "⛵",
+  "art": "img"
+ },
+ {
+  "id": "space-laser-cannon",
+  "name": "Laser cannon",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-laser-cannon.webp",
+  "emoji": "🔦",
+  "art": "img"
+ },
+ {
+  "id": "space-sparkle-star",
+  "name": "Sparkle star",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-sparkle-star.webp",
+  "emoji": "🌟",
+  "art": "img"
+ },
+ {
+  "id": "space-energy-sword",
+  "name": "Energy sword",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-energy-sword.webp",
+  "emoji": "🗡️",
+  "art": "img"
+ },
+ {
+  "id": "space-headset",
+  "name": "Headset",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-headset.webp",
+  "emoji": "🎧",
+  "art": "img"
+ },
+ {
+  "id": "space-moon-buggy",
+  "name": "Moon buggy",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-moon-buggy.webp",
+  "emoji": "🚙",
+  "art": "img"
+ },
+ {
+  "id": "space-space-telescope",
+  "name": "Space telescope",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-space-telescope.webp",
+  "emoji": "🔬",
+  "art": "img"
+ },
+ {
+  "id": "space-ice-cream-sandwich",
+  "name": "Ice cream sandwich",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-ice-cream-sandwich.webp",
+  "emoji": "🍦",
+  "art": "img"
+ },
+ {
+  "id": "space-hologram-crystal",
+  "name": "Hologram crystal",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-hologram-crystal.webp",
+  "emoji": "🔮",
+  "art": "img"
+ },
+ {
+  "id": "space-mercury",
+  "name": "Mercury",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-mercury.webp",
+  "emoji": "⚪",
+  "art": "img"
+ },
+ {
+  "id": "space-venus",
+  "name": "Venus",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-venus.webp",
+  "emoji": "🟡",
+  "art": "img"
+ },
+ {
+  "id": "space-jupiter",
+  "name": "Jupiter",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-jupiter.webp",
+  "emoji": "🟠",
+  "art": "img"
+ },
+ {
+  "id": "space-uranus",
+  "name": "Uranus",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-uranus.webp",
+  "emoji": "🟢",
+  "art": "img"
+ },
+ {
+  "id": "space-pluto",
+  "name": "Pluto",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-pluto.webp",
+  "emoji": "🟤",
+  "art": "img"
+ },
+ {
+  "id": "space-rover-tire",
+  "name": "Rover tire",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-rover-tire.webp",
+  "emoji": "🛞",
+  "art": "img"
+ },
+ {
+  "id": "space-sextant",
+  "name": "Sextant",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-sextant.webp",
+  "emoji": "📐",
+  "art": "img"
+ },
+ {
+  "id": "space-meteorite",
+  "name": "Meteorite",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-meteorite.webp",
+  "emoji": "🪙",
+  "art": "img"
+ },
+ {
+  "id": "space-launch-pad",
+  "name": "Launch pad",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-launch-pad.webp",
+  "emoji": "🗼",
+  "art": "img"
+ },
+ {
+  "id": "space-mission-control",
+  "name": "Mission control",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-mission-control.webp",
+  "emoji": "🖥️",
+  "art": "img"
+ },
+ {
+  "id": "space-mission-patch",
+  "name": "Mission patch",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-mission-patch.webp",
+  "emoji": "🏅",
+  "art": "img"
+ },
+ {
+  "id": "space-alien-ship",
+  "name": "Alien ship",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-alien-ship.webp",
+  "emoji": "👾",
+  "art": "img"
+ },
+ {
+  "id": "space-test-tube",
+  "name": "Test tube",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-test-tube.webp",
+  "emoji": "🧪",
+  "art": "img"
+ },
+ {
+  "id": "space-blaster",
+  "name": "Blaster",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-blaster.webp",
+  "emoji": "🔱",
+  "art": "img"
+ },
+ {
+  "id": "space-comms-satellite",
+  "name": "Comms satellite",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-comms-satellite.webp",
+  "emoji": "🛜",
+  "art": "img"
+ },
+ {
+  "id": "space-crew-capsule",
+  "name": "Crew capsule",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-crew-capsule.webp",
+  "emoji": "🚪",
+  "art": "img"
+ },
+ {
+  "id": "space-wrench",
+  "name": "Wrench",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-wrench.webp",
+  "emoji": "🔧",
+  "art": "img"
+ },
+ {
+  "id": "space-space-backpack",
+  "name": "Space backpack",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-space-backpack.webp",
+  "emoji": "🎒",
+  "art": "img"
+ },
+ {
+  "id": "space-swirl-galaxy",
+  "name": "Swirl galaxy",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-swirl-galaxy.webp",
+  "emoji": "🌀",
+  "art": "img"
+ },
+ {
+  "id": "space-planet-flag",
+  "name": "Planet flag",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-planet-flag.webp",
+  "emoji": "🚩",
+  "art": "img"
+ },
+ {
+  "id": "space-space-compass",
+  "name": "Space compass",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-space-compass.webp",
+  "emoji": "⏱️",
+  "art": "img"
+ },
+ {
+  "id": "space-rocket-engine",
+  "name": "Rocket engine",
+  "deck": "space",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/space/space-rocket-engine.webp",
+  "emoji": "🔥",
+  "art": "img"
+ },
+ {
+  "id": "space-rocket",
+  "name": "Rocket",
+  "deck": "space",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/space/space-rocket.webp",
+  "emoji": "🚀",
+  "art": "img"
+ },
+ {
+  "id": "space-flying-saucer",
+  "name": "Flying saucer",
+  "deck": "space",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/space/space-flying-saucer.webp",
+  "emoji": "🛸",
+  "art": "img"
+ },
+ {
+  "id": "space-green-alien",
+  "name": "Green alien",
+  "deck": "space",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/space/space-green-alien.webp",
+  "emoji": "👽",
+  "art": "img"
+ },
+ {
+  "id": "space-telescope",
+  "name": "Telescope",
+  "deck": "space",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/space/space-telescope.webp",
+  "emoji": "🔭",
+  "art": "img"
+ },
+ {
+  "id": "space-sun",
+  "name": "Sun",
+  "deck": "space",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/space/space-sun.webp",
+  "emoji": "☀️",
+  "art": "img"
+ },
+ {
+  "id": "space-spiral-galaxy",
+  "name": "Spiral galaxy",
+  "deck": "space",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/space/space-spiral-galaxy.webp",
+  "emoji": "🌌",
+  "art": "img"
+ },
+ {
+  "id": "space-fireball-meteor",
+  "name": "Fireball meteor",
+  "deck": "space",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/space/space-fireball-meteor.webp",
+  "emoji": "☄️",
+  "art": "img"
+ },
+ {
+  "id": "space-mars",
+  "name": "Mars",
+  "deck": "space",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/space/space-mars.webp",
+  "emoji": "🔴",
+  "art": "img"
+ },
+ {
+  "id": "space-earth",
+  "name": "Earth",
+  "deck": "space",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/space/space-earth.webp",
+  "emoji": "🌍",
+  "art": "img"
+ },
+ {
+  "id": "space-crescent-moon",
+  "name": "Crescent moon",
+  "deck": "space",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/space/space-crescent-moon.webp",
+  "emoji": "🌙",
+  "art": "img"
+ },
+ {
+  "id": "space-gold-star",
+  "name": "Gold star",
+  "deck": "space",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/space/space-gold-star.webp",
+  "emoji": "⭐",
+  "art": "img"
+ },
+ {
+  "id": "space-space-helmet",
+  "name": "Space helmet",
+  "deck": "space",
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/space/space-space-helmet.webp",
+  "emoji": "🪖",
+  "art": "img"
+ },
+ {
+  "id": "space-astronaut",
+  "name": "Astronaut",
+  "deck": "space",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/space/space-astronaut.webp",
+  "emoji": "🧑‍🚀",
+  "art": "img"
+ },
+ {
+  "id": "space-ringed-planet",
+  "name": "Ringed planet",
+  "deck": "space",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/space/space-ringed-planet.webp",
+  "emoji": "🪐",
+  "art": "img"
+ },
+ {
+  "id": "space-mars-rover",
+  "name": "Mars rover",
+  "deck": "space",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/space/space-mars-rover.webp",
+  "emoji": "🤖",
+  "art": "img"
  },
  {
   "id": "space-nebula",
   "name": "Nebula",
   "deck": "space",
-  "rarity": "base",
-  "price": 0,
+  "rarity": "rare",
+  "price": 50,
   "file": "assets/items/space/space-nebula.webp",
-  "emoji": "🌫️"
+  "emoji": "🌈",
+  "art": "img"
+ },
+ {
+  "id": "space-space-station",
+  "name": "Space station",
+  "deck": "space",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/space/space-space-station.webp",
+  "emoji": "🛰️",
+  "art": "img"
  },
  {
   "id": "space-space-dog",
   "name": "Space dog",
   "deck": "space",
-  "rarity": "base",
-  "price": 0,
+  "rarity": "rare",
+  "price": 50,
   "file": "assets/items/space/space-space-dog.webp",
-  "emoji": "🐕"
+  "emoji": "🐶",
+  "art": "img"
  },
  {
-  "id": "space-jetpack",
-  "name": "Jetpack",
+  "id": "space-cow-abduction",
+  "name": "Cow abduction",
   "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-jetpack.webp",
-  "emoji": "🎒"
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/space/space-cow-abduction.webp",
+  "emoji": "🐄",
+  "art": "img"
  },
  {
   "id": "space-black-hole",
   "name": "Black hole",
   "deck": "space",
-  "rarity": "base",
-  "price": 0,
+  "rarity": "epic",
+  "price": 100,
   "file": "assets/items/space/space-black-hole.webp",
-  "emoji": "⚫"
+  "emoji": "⚫",
+  "art": "img"
  },
  {
-  "id": "space-bonus-01",
-  "name": "Venus",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-bonus-01.webp",
-  "emoji": "🟡"
- },
- {
-  "id": "space-bonus-02",
-  "name": "Mercury",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-bonus-02.webp",
-  "emoji": "🟤"
- },
- {
-  "id": "space-bonus-03",
-  "name": "Uranus",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-bonus-03.webp",
-  "emoji": "🟣"
- },
- {
-  "id": "space-bonus-04",
-  "name": "Glowing star",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-bonus-04.webp",
-  "emoji": "🌟"
- },
- {
-  "id": "space-bonus-05",
-  "name": "New moon",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-bonus-05.webp",
-  "emoji": "🌑"
- },
- {
-  "id": "space-bonus-06",
-  "name": "Full moon",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-bonus-06.webp",
-  "emoji": "🌕"
- },
- {
-  "id": "space-bonus-07",
-  "name": "Half moon",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-bonus-07.webp",
-  "emoji": "🌗"
- },
- {
-  "id": "space-bonus-08",
-  "name": "Sunrise",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-bonus-08.webp",
-  "emoji": "🌅"
- },
- {
-  "id": "space-bonus-09",
-  "name": "Sun face",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-bonus-09.webp",
-  "emoji": "🌞"
- },
- {
-  "id": "space-bonus-10",
-  "name": "Moon face",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-bonus-10.webp",
-  "emoji": "🌝"
- },
- {
-  "id": "space-bonus-11",
-  "name": "Earth Asia",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-bonus-11.webp",
-  "emoji": "🌏"
- },
- {
-  "id": "space-bonus-12",
-  "name": "Spiral storm",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-bonus-12.webp",
-  "emoji": "🌀"
- },
- {
-  "id": "space-bonus-13",
-  "name": "Satellite dish",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-bonus-13.webp",
-  "emoji": "📡"
- },
- {
-  "id": "space-bonus-14",
-  "name": "Radio",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-bonus-14.webp",
-  "emoji": "📻"
- },
- {
-  "id": "space-bonus-15",
-  "name": "Control panel",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-bonus-15.webp",
-  "emoji": "🎛️"
- },
- {
-  "id": "space-bonus-16",
-  "name": "Robot",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-bonus-16.webp",
-  "emoji": "🤖"
- },
- {
-  "id": "space-bonus-17",
-  "name": "Microscope",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-bonus-17.webp",
-  "emoji": "🔬"
- },
- {
-  "id": "space-bonus-18",
-  "name": "Atom",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-bonus-18.webp",
-  "emoji": "⚛️"
- },
- {
-  "id": "space-bonus-19",
-  "name": "DNA",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-bonus-19.webp",
-  "emoji": "🧬"
- },
- {
-  "id": "space-bonus-20",
-  "name": "Magnet",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-bonus-20.webp",
-  "emoji": "🧲"
- },
- {
-  "id": "space-bonus-21",
-  "name": "Battery",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-bonus-21.webp",
-  "emoji": "🔋"
- },
- {
-  "id": "space-bonus-22",
-  "name": "Light bulb",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-bonus-22.webp",
-  "emoji": "💡"
- },
- {
-  "id": "space-bonus-23",
-  "name": "Rocket fire",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-bonus-23.webp",
-  "emoji": "🔥"
- },
- {
-  "id": "space-bonus-24",
-  "name": "Space fireworks",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-bonus-24.webp",
-  "emoji": "🎆"
- },
- {
-  "id": "space-bonus-25",
-  "name": "Moon rock",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-bonus-25.webp",
-  "emoji": "💎"
- },
- {
-  "id": "space-bonus-26",
-  "name": "Pixel alien",
-  "deck": "space",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/space/space-bonus-26.webp",
-  "emoji": "👾"
- },
- {
-  "id": "space-bonus-27",
-  "name": "Test tube",
-  "deck": "space",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/space/space-bonus-27.webp",
-  "emoji": "🧪"
- },
- {
-  "id": "space-bonus-28",
-  "name": "Flask",
-  "deck": "space",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/space/space-bonus-28.webp",
-  "emoji": "⚗️"
- },
- {
-  "id": "space-bonus-29",
-  "name": "Laptop",
-  "deck": "space",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/space/space-bonus-29.webp",
-  "emoji": "💻"
- },
- {
-  "id": "space-bonus-30",
-  "name": "Desktop computer",
-  "deck": "space",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/space/space-bonus-30.webp",
-  "emoji": "🖥️"
- },
- {
-  "id": "space-bonus-31",
-  "name": "Pager",
-  "deck": "space",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/space/space-bonus-31.webp",
-  "emoji": "📟"
- },
- {
-  "id": "space-bonus-32",
-  "name": "Joystick",
-  "deck": "space",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/space/space-bonus-32.webp",
-  "emoji": "🕹️"
- },
- {
-  "id": "space-bonus-33",
-  "name": "Robot arm",
-  "deck": "space",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/space/space-bonus-33.webp",
-  "emoji": "🦾"
- },
- {
-  "id": "space-bonus-34",
-  "name": "Flashlight",
-  "deck": "space",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/space/space-bonus-34.webp",
-  "emoji": "🔦"
- },
- {
-  "id": "space-bonus-35",
-  "name": "Helicopter",
-  "deck": "space",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/space/space-bonus-35.webp",
-  "emoji": "🚁"
- },
- {
-  "id": "space-bonus-36",
-  "name": "Airplane",
-  "deck": "space",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/space/space-bonus-36.webp",
-  "emoji": "✈️"
- },
- {
-  "id": "space-bonus-37",
-  "name": "Ice cube",
-  "deck": "space",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/space/space-bonus-37.webp",
-  "emoji": "🧊"
- },
- {
-  "id": "space-bonus-38",
-  "name": "Volcano",
-  "deck": "space",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/space/space-bonus-38.webp",
-  "emoji": "🌋"
- },
- {
-  "id": "space-bonus-39",
-  "name": "Alarm clock",
-  "deck": "space",
-  "rarity": "rare",
-  "price": 50,
-  "file": "assets/items/space/space-bonus-39.webp",
-  "emoji": "⏰"
- },
- {
-  "id": "space-bonus-40",
-  "name": "Night city",
-  "deck": "space",
-  "rarity": "rare",
-  "price": 50,
-  "file": "assets/items/space/space-bonus-40.webp",
-  "emoji": "🌃"
- },
- {
-  "id": "space-bonus-41",
-  "name": "Crystal ball",
-  "deck": "space",
-  "rarity": "rare",
-  "price": 50,
-  "file": "assets/items/space/space-bonus-41.webp",
-  "emoji": "🔮"
- },
- {
-  "id": "space-bonus-42",
-  "name": "Star",
-  "deck": "space",
-  "rarity": "rare",
-  "price": 50,
-  "file": "assets/items/space/space-bonus-42.webp",
-  "emoji": "⭐"
- },
- {
-  "id": "space-bonus-43",
-  "name": "Clipboard",
-  "deck": "space",
-  "rarity": "rare",
-  "price": 50,
-  "file": "assets/items/space/space-bonus-43.webp",
-  "emoji": "📋"
- },
- {
-  "id": "space-bonus-44",
-  "name": "Map",
-  "deck": "space",
-  "rarity": "rare",
-  "price": 50,
-  "file": "assets/items/space/space-bonus-44.webp",
-  "emoji": "🗺️"
- },
- {
-  "id": "space-bonus-45",
-  "name": "Compass",
-  "deck": "space",
-  "rarity": "rare",
-  "price": 50,
-  "file": "assets/items/space/space-bonus-45.webp",
-  "emoji": "🧭"
- },
- {
-  "id": "space-bonus-46",
-  "name": "Hourglass",
+  "id": "space-space-shuttle",
+  "name": "Space shuttle",
   "deck": "space",
   "rarity": "epic",
   "price": 100,
-  "file": "assets/items/space/space-bonus-46.webp",
-  "emoji": "⏳"
+  "file": "assets/items/space/space-space-shuttle.webp",
+  "emoji": "✈️",
+  "art": "img"
  },
  {
-  "id": "space-bonus-47",
-  "name": "Camera",
+  "id": "space-eclipse",
+  "name": "Eclipse",
   "deck": "space",
   "rarity": "epic",
   "price": 100,
-  "file": "assets/items/space/space-bonus-47.webp",
-  "emoji": "📷"
+  "file": "assets/items/space/space-eclipse.webp",
+  "emoji": "🌑",
+  "art": "img"
  },
  {
-  "id": "space-bonus-48",
-  "name": "Coin",
+  "id": "space-golden-record",
+  "name": "Golden record",
   "deck": "space",
   "rarity": "epic",
   "price": 100,
-  "file": "assets/items/space/space-bonus-48.webp",
-  "emoji": "🪙"
- },
- {
-  "id": "space-bonus-49",
-  "name": "Thermometer",
-  "deck": "space",
-  "rarity": "epic",
-  "price": 100,
-  "file": "assets/items/space/space-bonus-49.webp",
-  "emoji": "🌡️"
+  "file": "assets/items/space/space-golden-record.webp",
+  "emoji": "💿",
+  "art": "img"
  },
  {
   "id": "animals-sea-turtle",

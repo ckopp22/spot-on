@@ -126,6 +126,17 @@ const animUnlock = [...animTier.common, ...animTier.rare, ...animTier.epic];
 const animStart = animAll.filter(([n]) => !animUnlock.includes(n));
 base.animals = animStart.slice(0, 31);
 bonus.animals = [...animStart.slice(31), ...animUnlock.map((n) => animAll.find((p) => p[0] === n))];
+// Space deck: art sliced by tools/slice-space.py into assets/items/space (item.art = 'img'); replaces the emoji lists above. Same 57 start / 23 unlock split.
+const spAll = pairs('rocket 🚀|flying saucer 🛸|astronaut 🧑‍🚀|ringed planet 🪐|flag moon 🌕|sun ☀️|mars rover 🤖|satellite 📡|telescope 🔭|binoculars 👀|green alien 👽|spiral galaxy 🌌|fireball meteor ☄️|space helmet 🪖|space shuttle ✈️|space station 🛰️|constellation ✨|blue planet 🔵|mars 🔴|asteroid 🪨|spaceship 🛩️|comet 💫|ray gun 🔫|capsule parachute 🪂|black hole ⚫|lunar lander 🛬|space food 🥫|golden record 💿|solar system mobile 🧸|earth 🌍|alien egg 🥚|robot 🦾|space glove 🧤|moon boot 👢|eclipse 🌑|nebula 🌈|radar dish 📻|space probe 📶|antenna dish 🎛️|star map 🗺️|hover bike 🏍️|tentacle alien 🐙|robot arm 🦿|jet suit 🥋|crystal 💎|solar sail ⛵|laser cannon 🔦|sparkle star 🌟|energy sword 🗡️|headset 🎧|moon buggy 🚙|space telescope 🔬|ice cream sandwich 🍦|cow abduction 🐄|hologram crystal 🔮|space dog 🐶|mercury ⚪|venus 🟡|jupiter 🟠|uranus 🟢|pluto 🟤|rover tire 🛞|sextant 📐|meteorite 🪙|launch pad 🗼|mission control 🖥️|mission patch 🏅|alien ship 👾|test tube 🧪|blaster 🔱|comms satellite 🛜|crew capsule 🚪|gold star ⭐|wrench 🔧|space backpack 🎒|swirl galaxy 🌀|crescent moon 🌙|planet flag 🚩|space compass ⏱️|rocket engine 🔥');
+const spTier = {
+  epic: ['black hole', 'space shuttle', 'eclipse', 'golden record'],
+  rare: ['astronaut', 'ringed planet', 'mars rover', 'nebula', 'space station', 'space dog', 'cow abduction'],
+  common: ['rocket', 'flying saucer', 'green alien', 'telescope', 'sun', 'spiral galaxy', 'fireball meteor', 'mars', 'earth', 'crescent moon', 'gold star', 'space helmet'],
+};
+const spUnlock = [...spTier.common, ...spTier.rare, ...spTier.epic];
+const spStart = spAll.filter(([n]) => !spUnlock.includes(n));
+base.space = spStart.slice(0, 31);
+bonus.space = [...spStart.slice(31), ...spUnlock.map((n) => spAll.find((p) => p[0] === n))];
 const bonusRarity = (i) => (i < 26 ? 'base' : i < 38 ? 'common' : i < 45 ? 'rare' : 'epic');
 
 const decks = [
@@ -149,7 +160,7 @@ const item = (deck, id, name, emoji, rarity) => ({
   file: `assets/items/${deck}/${deck}-${id}.webp`, emoji,
 });
 
-const IMG_DECKS = new Set(['original', 'silly', 'hospital', 'travel', 'food', 'disney', 'animals']);   // decks drawn from picture files
+const IMG_DECKS = new Set(['original', 'silly', 'hospital', 'travel', 'food', 'disney', 'animals', 'space']);   // decks drawn from picture files
 const items = [];
 for (const d of decks) {
   base[d.id].forEach(([n, e], i) => { const it = item(d.id, slug(n), cap(n), e, 'base'); if (d.id === 'glossy') it.svg = glossyKeys[i]; if (IMG_DECKS.has(d.id)) it.art = 'img'; items.push(it); });
