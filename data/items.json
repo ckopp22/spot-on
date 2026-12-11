@@ -1440,130 +1440,14 @@
   "emoji": "🐍"
  },
  {
-  "id": "sports-football",
-  "name": "Football",
+  "id": "sports-shuttlecock",
+  "name": "Shuttlecock",
   "deck": "sports",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/sports/sports-football.webp",
-  "emoji": "🏈"
- },
- {
-  "id": "sports-baseball",
-  "name": "Baseball",
-  "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-baseball.webp",
-  "emoji": "⚾"
- },
- {
-  "id": "sports-baseball-bat",
-  "name": "Baseball bat",
-  "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-baseball-bat.webp",
-  "emoji": "🏏"
- },
- {
-  "id": "sports-baseball-glove",
-  "name": "Baseball glove",
-  "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-baseball-glove.webp",
-  "emoji": "🧤"
- },
- {
-  "id": "sports-basketball-hoop",
-  "name": "Basketball hoop",
-  "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-basketball-hoop.webp",
-  "emoji": "🥅"
- },
- {
-  "id": "sports-tennis-racket",
-  "name": "Tennis racket",
-  "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-tennis-racket.webp",
-  "emoji": "🏸"
- },
- {
-  "id": "sports-tennis-ball",
-  "name": "Tennis ball",
-  "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-tennis-ball.webp",
-  "emoji": "🎾"
- },
- {
-  "id": "sports-golf-club",
-  "name": "Golf club",
-  "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-golf-club.webp",
-  "emoji": "🏌️"
- },
- {
-  "id": "sports-golf-ball",
-  "name": "Golf ball",
-  "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-golf-ball.webp",
-  "emoji": "⛳"
- },
- {
-  "id": "sports-hockey-stick",
-  "name": "Hockey stick",
-  "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-hockey-stick.webp",
-  "emoji": "🏒"
- },
- {
-  "id": "sports-hockey-puck",
-  "name": "Hockey puck",
-  "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-hockey-puck.webp",
-  "emoji": "🥏"
- },
- {
-  "id": "sports-boxing-glove",
-  "name": "Boxing glove",
-  "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-boxing-glove.webp",
-  "emoji": "🥊"
- },
- {
-  "id": "sports-bowling-ball",
-  "name": "Bowling ball",
-  "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-bowling-ball.webp",
-  "emoji": "🎳"
- },
- {
-  "id": "sports-running-shoe",
-  "name": "Running shoe",
-  "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-running-shoe.webp",
-  "emoji": "👟"
+  "file": "assets/items/sports/sports-shuttlecock.webp",
+  "emoji": "🏸",
+  "art": "img"
  },
  {
   "id": "sports-whistle",
@@ -1572,16 +1456,8 @@
   "rarity": "base",
   "price": 0,
   "file": "assets/items/sports/sports-whistle.webp",
-  "emoji": "📯"
- },
- {
-  "id": "sports-gold-medal",
-  "name": "Gold medal",
-  "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-gold-medal.webp",
-  "emoji": "🏅"
+  "emoji": "📣",
+  "art": "img"
  },
  {
   "id": "sports-stopwatch",
@@ -1590,79 +1466,88 @@
   "rarity": "base",
   "price": 0,
   "file": "assets/items/sports/sports-stopwatch.webp",
-  "emoji": "⏱️"
+  "emoji": "⏱️",
+  "art": "img"
  },
  {
-  "id": "sports-jersey",
-  "name": "Jersey",
+  "id": "sports-foam-finger",
+  "name": "Foam finger",
   "deck": "sports",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/sports/sports-jersey.webp",
-  "emoji": "👕"
+  "file": "assets/items/sports/sports-foam-finger.webp",
+  "emoji": "👆",
+  "art": "img"
  },
  {
-  "id": "sports-helmet",
-  "name": "Helmet",
+  "id": "sports-water-bottle",
+  "name": "Water bottle",
   "deck": "sports",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/sports/sports-helmet.webp",
-  "emoji": "⛑️"
+  "file": "assets/items/sports/sports-water-bottle.webp",
+  "emoji": "🍼",
+  "art": "img"
  },
  {
-  "id": "sports-volleyball",
-  "name": "Volleyball",
+  "id": "sports-cap",
+  "name": "Cap",
   "deck": "sports",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/sports/sports-volleyball.webp",
-  "emoji": "🏐"
+  "file": "assets/items/sports/sports-cap.webp",
+  "emoji": "🧢",
+  "art": "img"
  },
  {
-  "id": "sports-surfboard",
-  "name": "Surfboard",
+  "id": "sports-baseball-bat",
+  "name": "Baseball bat",
   "deck": "sports",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/sports/sports-surfboard.webp",
-  "emoji": "🏄"
+  "file": "assets/items/sports/sports-baseball-bat.webp",
+  "emoji": "🪵",
+  "art": "img"
  },
  {
-  "id": "sports-skis",
-  "name": "Skis",
+  "id": "sports-tennis-racket",
+  "name": "Tennis racket",
   "deck": "sports",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/sports/sports-skis.webp",
-  "emoji": "🎿"
+  "file": "assets/items/sports/sports-tennis-racket.webp",
+  "emoji": "🥎",
+  "art": "img"
  },
  {
-  "id": "sports-ice-skate",
-  "name": "Ice skate",
+  "id": "sports-hockey-stick",
+  "name": "Hockey stick",
   "deck": "sports",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/sports/sports-ice-skate.webp",
-  "emoji": "⛸️"
+  "file": "assets/items/sports/sports-hockey-stick.webp",
+  "emoji": "🏑",
+  "art": "img"
  },
  {
-  "id": "sports-dumbbell",
-  "name": "Dumbbell",
+  "id": "sports-golf-club",
+  "name": "Golf club",
   "deck": "sports",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/sports/sports-dumbbell.webp",
-  "emoji": "🏋️"
+  "file": "assets/items/sports/sports-golf-club.webp",
+  "emoji": "⛳",
+  "art": "img"
  },
  {
-  "id": "sports-archery-target",
-  "name": "Archery target",
+  "id": "sports-bowling-pin",
+  "name": "Bowling pin",
   "deck": "sports",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/sports/sports-archery-target.webp",
-  "emoji": "🎯"
+  "file": "assets/items/sports/sports-bowling-pin.webp",
+  "emoji": "🍾",
+  "art": "img"
  },
  {
   "id": "sports-ping-pong-paddle",
@@ -1671,16 +1556,48 @@
   "rarity": "base",
   "price": 0,
   "file": "assets/items/sports/sports-ping-pong-paddle.webp",
-  "emoji": "🏓"
+  "emoji": "🏓",
+  "art": "img"
  },
  {
-  "id": "sports-shuttlecock",
-  "name": "Shuttlecock",
+  "id": "sports-badminton-racket",
+  "name": "Badminton racket",
   "deck": "sports",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/sports/sports-shuttlecock.webp",
-  "emoji": "🪶"
+  "file": "assets/items/sports/sports-badminton-racket.webp",
+  "emoji": "🪀",
+  "art": "img"
+ },
+ {
+  "id": "sports-kettlebell",
+  "name": "Kettlebell",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-kettlebell.webp",
+  "emoji": "🏋️",
+  "art": "img"
+ },
+ {
+  "id": "sports-barbell",
+  "name": "Barbell",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-barbell.webp",
+  "emoji": "🦾",
+  "art": "img"
+ },
+ {
+  "id": "sports-gym-bag",
+  "name": "Gym bag",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-gym-bag.webp",
+  "emoji": "👜",
+  "art": "img"
  },
  {
   "id": "sports-swim-goggles",
@@ -1689,475 +1606,638 @@
   "rarity": "base",
   "price": 0,
   "file": "assets/items/sports/sports-swim-goggles.webp",
-  "emoji": "🥽"
+  "emoji": "🥽",
+  "art": "img"
  },
  {
-  "id": "sports-cleat",
-  "name": "Cleat",
+  "id": "sports-kickboard",
+  "name": "Kickboard",
   "deck": "sports",
   "rarity": "base",
   "price": 0,
-  "file": "assets/items/sports/sports-cleat.webp",
-  "emoji": "🥾"
+  "file": "assets/items/sports/sports-kickboard.webp",
+  "emoji": "🏊",
+  "art": "img"
+ },
+ {
+  "id": "sports-clipboard-timer",
+  "name": "Clipboard timer",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-clipboard-timer.webp",
+  "emoji": "📋",
+  "art": "img"
+ },
+ {
+  "id": "sports-roller-skates",
+  "name": "Roller skates",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-roller-skates.webp",
+  "emoji": "🛼",
+  "art": "img"
+ },
+ {
+  "id": "sports-snowboard",
+  "name": "Snowboard",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-snowboard.webp",
+  "emoji": "🏂",
+  "art": "img"
+ },
+ {
+  "id": "sports-skis",
+  "name": "Skis",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-skis.webp",
+  "emoji": "🎿",
+  "art": "img"
+ },
+ {
+  "id": "sports-bike-helmet",
+  "name": "Bike helmet",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-bike-helmet.webp",
+  "emoji": "⛑️",
+  "art": "img"
+ },
+ {
+  "id": "sports-coach-whistle",
+  "name": "Coach whistle",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-coach-whistle.webp",
+  "emoji": "🪈",
+  "art": "img"
+ },
+ {
+  "id": "sports-boxing-bell",
+  "name": "Boxing bell",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-boxing-bell.webp",
+  "emoji": "🛎️",
+  "art": "img"
+ },
+ {
+  "id": "sports-punching-bag",
+  "name": "Punching bag",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-punching-bag.webp",
+  "emoji": "🥋",
+  "art": "img"
+ },
+ {
+  "id": "sports-bow-and-arrow",
+  "name": "Bow and arrow",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-bow-and-arrow.webp",
+  "emoji": "🏹",
+  "art": "img"
+ },
+ {
+  "id": "sports-cricket-bat",
+  "name": "Cricket bat",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-cricket-bat.webp",
+  "emoji": "🏏",
+  "art": "img"
+ },
+ {
+  "id": "sports-cricket-ball",
+  "name": "Cricket ball",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-cricket-ball.webp",
+  "emoji": "🔴",
+  "art": "img"
+ },
+ {
+  "id": "sports-rugby-ball",
+  "name": "Rugby ball",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-rugby-ball.webp",
+  "emoji": "🏉",
+  "art": "img"
+ },
+ {
+  "id": "sports-volleyball",
+  "name": "Volleyball",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-volleyball.webp",
+  "emoji": "🏐",
+  "art": "img"
+ },
+ {
+  "id": "sports-volleyball-net",
+  "name": "Volleyball net",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-volleyball-net.webp",
+  "emoji": "🕸️",
+  "art": "img"
+ },
+ {
+  "id": "sports-water-polo-ball",
+  "name": "Water polo ball",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-water-polo-ball.webp",
+  "emoji": "🟡",
+  "art": "img"
+ },
+ {
+  "id": "sports-pool-cue",
+  "name": "Pool cue",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-pool-cue.webp",
+  "emoji": "🎱",
+  "art": "img"
+ },
+ {
+  "id": "sports-billiard-rack",
+  "name": "Billiard rack",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-billiard-rack.webp",
+  "emoji": "🔺",
+  "art": "img"
+ },
+ {
+  "id": "sports-fencing-mask",
+  "name": "Fencing mask",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-fencing-mask.webp",
+  "emoji": "😷",
+  "art": "img"
+ },
+ {
+  "id": "sports-discus",
+  "name": "Discus",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-discus.webp",
+  "emoji": "💿",
+  "art": "img"
+ },
+ {
+  "id": "sports-shot-put",
+  "name": "Shot put",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-shot-put.webp",
+  "emoji": "⚫",
+  "art": "img"
+ },
+ {
+  "id": "sports-javelin",
+  "name": "Javelin",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-javelin.webp",
+  "emoji": "🔱",
+  "art": "img"
+ },
+ {
+  "id": "sports-hurdle",
+  "name": "Hurdle",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-hurdle.webp",
+  "emoji": "🚧",
+  "art": "img"
+ },
+ {
+  "id": "sports-relay-baton",
+  "name": "Relay baton",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-relay-baton.webp",
+  "emoji": "📏",
+  "art": "img"
+ },
+ {
+  "id": "sports-gymnastic-rings",
+  "name": "Gymnastic rings",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-gymnastic-rings.webp",
+  "emoji": "⭕",
+  "art": "img"
+ },
+ {
+  "id": "sports-yoga-mat",
+  "name": "Yoga mat",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-yoga-mat.webp",
+  "emoji": "🧘",
+  "art": "img"
+ },
+ {
+  "id": "sports-scoreboard",
+  "name": "Scoreboard",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-scoreboard.webp",
+  "emoji": "🔢",
+  "art": "img"
+ },
+ {
+  "id": "sports-red-and-yellow-cards",
+  "name": "Red and yellow cards",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-red-and-yellow-cards.webp",
+  "emoji": "🟥",
+  "art": "img"
+ },
+ {
+  "id": "sports-megaphone",
+  "name": "Megaphone",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-megaphone.webp",
+  "emoji": "📢",
+  "art": "img"
+ },
+ {
+  "id": "sports-pom-poms",
+  "name": "Pom poms",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-pom-poms.webp",
+  "emoji": "🎉",
+  "art": "img"
+ },
+ {
+  "id": "sports-jump-rope",
+  "name": "Jump rope",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-jump-rope.webp",
+  "emoji": "➰",
+  "art": "img"
+ },
+ {
+  "id": "sports-kayak-paddle",
+  "name": "Kayak paddle",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-kayak-paddle.webp",
+  "emoji": "🛶",
+  "art": "img"
+ },
+ {
+  "id": "sports-dartboard",
+  "name": "Dartboard",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-dartboard.webp",
+  "emoji": "📍",
+  "art": "img"
+ },
+ {
+  "id": "sports-frisbee",
+  "name": "Frisbee",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-frisbee.webp",
+  "emoji": "🥏",
+  "art": "img"
+ },
+ {
+  "id": "sports-basketball-hoop",
+  "name": "Basketball hoop",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-basketball-hoop.webp",
+  "emoji": "🗑️",
+  "art": "img"
+ },
+ {
+  "id": "sports-soccer-goal",
+  "name": "Soccer goal",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-soccer-goal.webp",
+  "emoji": "🥅",
+  "art": "img"
+ },
+ {
+  "id": "sports-mouthguard",
+  "name": "Mouthguard",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-mouthguard.webp",
+  "emoji": "🦷",
+  "art": "img"
+ },
+ {
+  "id": "sports-athletic-tape",
+  "name": "Athletic tape",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-athletic-tape.webp",
+  "emoji": "🩹",
+  "art": "img"
+ },
+ {
+  "id": "sports-wristbands",
+  "name": "Wristbands",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-wristbands.webp",
+  "emoji": "🌀",
+  "art": "img"
+ },
+ {
+  "id": "sports-sports-drink",
+  "name": "Sports drink",
+  "deck": "sports",
+  "rarity": "base",
+  "price": 0,
+  "file": "assets/items/sports/sports-sports-drink.webp",
+  "emoji": "🥤",
+  "art": "img"
  },
  {
   "id": "sports-soccer-ball",
   "name": "Soccer ball",
   "deck": "sports",
-  "rarity": "base",
-  "price": 0,
+  "rarity": "common",
+  "price": 20,
   "file": "assets/items/sports/sports-soccer-ball.webp",
-  "emoji": "⚽"
+  "emoji": "⚽",
+  "art": "img"
  },
  {
   "id": "sports-basketball",
   "name": "Basketball",
   "deck": "sports",
-  "rarity": "base",
-  "price": 0,
+  "rarity": "common",
+  "price": 20,
   "file": "assets/items/sports/sports-basketball.webp",
-  "emoji": "🏀"
+  "emoji": "🏀",
+  "art": "img"
  },
  {
-  "id": "sports-bonus-01",
-  "name": "Trophy",
+  "id": "sports-football",
+  "name": "Football",
   "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-bonus-01.webp",
-  "emoji": "🏆"
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/sports/sports-football.webp",
+  "emoji": "🏈",
+  "art": "img"
  },
  {
-  "id": "sports-bonus-02",
-  "name": "Silver medal",
+  "id": "sports-tennis-ball",
+  "name": "Tennis ball",
   "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-bonus-02.webp",
-  "emoji": "🥈"
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/sports/sports-tennis-ball.webp",
+  "emoji": "🎾",
+  "art": "img"
  },
  {
-  "id": "sports-bonus-03",
-  "name": "Bronze medal",
+  "id": "sports-baseball",
+  "name": "Baseball",
   "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-bonus-03.webp",
-  "emoji": "🥉"
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/sports/sports-baseball.webp",
+  "emoji": "⚾",
+  "art": "img"
  },
  {
-  "id": "sports-bonus-04",
-  "name": "First place",
+  "id": "sports-hockey-puck",
+  "name": "Hockey puck",
   "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-bonus-04.webp",
-  "emoji": "🥇"
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/sports/sports-hockey-puck.webp",
+  "emoji": "🏒",
+  "art": "img"
  },
  {
-  "id": "sports-bonus-05",
-  "name": "Checkered flag",
+  "id": "sports-boxing-glove",
+  "name": "Boxing glove",
   "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-bonus-05.webp",
-  "emoji": "🏁"
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/sports/sports-boxing-glove.webp",
+  "emoji": "🥊",
+  "art": "img"
  },
  {
-  "id": "sports-bonus-06",
-  "name": "Racing car",
+  "id": "sports-golf-ball",
+  "name": "Golf ball",
   "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-bonus-06.webp",
-  "emoji": "🏎️"
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/sports/sports-golf-ball.webp",
+  "emoji": "🏌️",
+  "art": "img"
  },
  {
-  "id": "sports-bonus-07",
-  "name": "Motorcycle",
+  "id": "sports-bowling-ball",
+  "name": "Bowling ball",
   "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-bonus-07.webp",
-  "emoji": "🏍️"
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/sports/sports-bowling-ball.webp",
+  "emoji": "🎳",
+  "art": "img"
  },
  {
-  "id": "sports-bonus-08",
-  "name": "Cyclist",
-  "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-bonus-08.webp",
-  "emoji": "🚴"
- },
- {
-  "id": "sports-bonus-09",
-  "name": "Swimmer",
-  "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-bonus-09.webp",
-  "emoji": "🏊"
- },
- {
-  "id": "sports-bonus-10",
-  "name": "Rugby ball",
-  "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-bonus-10.webp",
-  "emoji": "🏉"
- },
- {
-  "id": "sports-bonus-11",
-  "name": "Lacrosse stick",
-  "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-bonus-11.webp",
-  "emoji": "🥍"
- },
- {
-  "id": "sports-bonus-12",
-  "name": "Martial arts uniform",
-  "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-bonus-12.webp",
-  "emoji": "🥋"
- },
- {
-  "id": "sports-bonus-13",
-  "name": "Fencer",
-  "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-bonus-13.webp",
-  "emoji": "🤺"
- },
- {
-  "id": "sports-bonus-14",
-  "name": "Horse racing",
-  "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-bonus-14.webp",
-  "emoji": "🏇"
- },
- {
-  "id": "sports-bonus-15",
-  "name": "Wrestlers",
-  "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-bonus-15.webp",
-  "emoji": "🤼"
- },
- {
-  "id": "sports-bonus-16",
-  "name": "Gymnast",
-  "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-bonus-16.webp",
-  "emoji": "🤸"
- },
- {
-  "id": "sports-bonus-17",
-  "name": "Handball player",
-  "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-bonus-17.webp",
-  "emoji": "🤾"
- },
- {
-  "id": "sports-bonus-18",
-  "name": "Water polo",
-  "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-bonus-18.webp",
-  "emoji": "🤽"
- },
- {
-  "id": "sports-bonus-19",
-  "name": "Rock climber",
-  "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-bonus-19.webp",
-  "emoji": "🧗"
- },
- {
-  "id": "sports-bonus-20",
+  "id": "sports-skateboard",
   "name": "Skateboard",
   "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-bonus-20.webp",
-  "emoji": "🛹"
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/sports/sports-skateboard.webp",
+  "emoji": "🛹",
+  "art": "img"
  },
  {
-  "id": "sports-bonus-21",
-  "name": "Roller skate",
+  "id": "sports-sneakers",
+  "name": "Sneakers",
   "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-bonus-21.webp",
-  "emoji": "🛼"
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/sports/sports-sneakers.webp",
+  "emoji": "👟",
+  "art": "img"
  },
  {
-  "id": "sports-bonus-22",
-  "name": "Sled",
+  "id": "sports-dumbbells",
+  "name": "Dumbbells",
   "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-bonus-22.webp",
-  "emoji": "🛷"
+  "rarity": "common",
+  "price": 20,
+  "file": "assets/items/sports/sports-dumbbells.webp",
+  "emoji": "💪",
+  "art": "img"
  },
  {
-  "id": "sports-bonus-23",
+  "id": "sports-curling-stone",
   "name": "Curling stone",
   "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-bonus-23.webp",
-  "emoji": "🥌"
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/sports/sports-curling-stone.webp",
+  "emoji": "🥌",
+  "art": "img"
  },
  {
-  "id": "sports-bonus-24",
-  "name": "Billiard ball",
-  "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-bonus-24.webp",
-  "emoji": "🎱"
- },
- {
-  "id": "sports-bonus-25",
-  "name": "Cheer megaphone",
-  "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-bonus-25.webp",
-  "emoji": "📣"
- },
- {
-  "id": "sports-bonus-26",
-  "name": "Sports drink",
-  "deck": "sports",
-  "rarity": "base",
-  "price": 0,
-  "file": "assets/items/sports/sports-bonus-26.webp",
-  "emoji": "🥤"
- },
- {
-  "id": "sports-bonus-27",
-  "name": "Snowboarder",
-  "deck": "sports",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/sports/sports-bonus-27.webp",
-  "emoji": "🏂"
- },
- {
-  "id": "sports-bonus-28",
-  "name": "Yoga pose",
-  "deck": "sports",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/sports/sports-bonus-28.webp",
-  "emoji": "🧘"
- },
- {
-  "id": "sports-bonus-29",
-  "name": "Rower",
-  "deck": "sports",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/sports/sports-bonus-29.webp",
-  "emoji": "🚣"
- },
- {
-  "id": "sports-bonus-30",
-  "name": "Diving mask",
-  "deck": "sports",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/sports/sports-bonus-30.webp",
-  "emoji": "🤿"
- },
- {
-  "id": "sports-bonus-31",
-  "name": "Running shirt",
-  "deck": "sports",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/sports/sports-bonus-31.webp",
-  "emoji": "🎽"
- },
- {
-  "id": "sports-bonus-32",
-  "name": "Parachute",
-  "deck": "sports",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/sports/sports-bonus-32.webp",
-  "emoji": "🪂"
- },
- {
-  "id": "sports-bonus-33",
-  "name": "Boomerang",
-  "deck": "sports",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/sports/sports-bonus-33.webp",
-  "emoji": "🪃"
- },
- {
-  "id": "sports-bonus-34",
-  "name": "Canoe",
-  "deck": "sports",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/sports/sports-bonus-34.webp",
-  "emoji": "🛶"
- },
- {
-  "id": "sports-bonus-35",
-  "name": "Ticket",
-  "deck": "sports",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/sports/sports-bonus-35.webp",
-  "emoji": "🎫"
- },
- {
-  "id": "sports-bonus-36",
-  "name": "Bicycle",
-  "deck": "sports",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/sports/sports-bonus-36.webp",
-  "emoji": "🚲"
- },
- {
-  "id": "sports-bonus-37",
-  "name": "Scooter",
-  "deck": "sports",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/sports/sports-bonus-37.webp",
-  "emoji": "🛴"
- },
- {
-  "id": "sports-bonus-38",
-  "name": "Bow and arrow",
-  "deck": "sports",
-  "rarity": "common",
-  "price": 20,
-  "file": "assets/items/sports/sports-bonus-38.webp",
-  "emoji": "🏹"
- },
- {
-  "id": "sports-bonus-39",
-  "name": "Fishing rod",
+  "id": "sports-fencing-sword",
+  "name": "Fencing sword",
   "deck": "sports",
   "rarity": "rare",
   "price": 50,
-  "file": "assets/items/sports/sports-bonus-39.webp",
-  "emoji": "🎣"
+  "file": "assets/items/sports/sports-fencing-sword.webp",
+  "emoji": "🤺",
+  "art": "img"
  },
  {
-  "id": "sports-bonus-40",
-  "name": "Skier",
+  "id": "sports-pommel-horse",
+  "name": "Pommel horse",
   "deck": "sports",
   "rarity": "rare",
   "price": 50,
-  "file": "assets/items/sports/sports-bonus-40.webp",
-  "emoji": "⛷️"
+  "file": "assets/items/sports/sports-pommel-horse.webp",
+  "emoji": "🐴",
+  "art": "img"
  },
  {
-  "id": "sports-bonus-41",
-  "name": "Runner",
+  "id": "sports-archery-target",
+  "name": "Archery target",
   "deck": "sports",
   "rarity": "rare",
   "price": 50,
-  "file": "assets/items/sports/sports-bonus-41.webp",
-  "emoji": "🏃"
+  "file": "assets/items/sports/sports-archery-target.webp",
+  "emoji": "🎯",
+  "art": "img"
  },
  {
-  "id": "sports-bonus-42",
-  "name": "Mountain biker",
+  "id": "sports-surfboard",
+  "name": "Surfboard",
   "deck": "sports",
   "rarity": "rare",
   "price": 50,
-  "file": "assets/items/sports/sports-bonus-42.webp",
-  "emoji": "🚵"
+  "file": "assets/items/sports/sports-surfboard.webp",
+  "emoji": "🏄",
+  "art": "img"
  },
  {
-  "id": "sports-bonus-43",
+  "id": "sports-lacrosse-stick",
+  "name": "Lacrosse stick",
+  "deck": "sports",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/sports/sports-lacrosse-stick.webp",
+  "emoji": "🥍",
+  "art": "img"
+ },
+ {
+  "id": "sports-ice-skate",
+  "name": "Ice skate",
+  "deck": "sports",
+  "rarity": "rare",
+  "price": 50,
+  "file": "assets/items/sports/sports-ice-skate.webp",
+  "emoji": "⛸️",
+  "art": "img"
+ },
+ {
+  "id": "sports-trophy",
+  "name": "Trophy",
+  "deck": "sports",
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/sports/sports-trophy.webp",
+  "emoji": "🏆",
+  "art": "img"
+ },
+ {
+  "id": "sports-medal",
   "name": "Medal",
   "deck": "sports",
-  "rarity": "rare",
-  "price": 50,
-  "file": "assets/items/sports/sports-bonus-43.webp",
-  "emoji": "🎖️"
+  "rarity": "epic",
+  "price": 100,
+  "file": "assets/items/sports/sports-medal.webp",
+  "emoji": "🥇",
+  "art": "img"
  },
  {
-  "id": "sports-bonus-44",
-  "name": "Cap",
-  "deck": "sports",
-  "rarity": "rare",
-  "price": 50,
-  "file": "assets/items/sports/sports-bonus-44.webp",
-  "emoji": "🧢"
- },
- {
-  "id": "sports-bonus-45",
-  "name": "Sunglasses",
-  "deck": "sports",
-  "rarity": "rare",
-  "price": 50,
-  "file": "assets/items/sports/sports-bonus-45.webp",
-  "emoji": "🕶️"
- },
- {
-  "id": "sports-bonus-46",
-  "name": "Juice box",
+  "id": "sports-podium",
+  "name": "Podium",
   "deck": "sports",
   "rarity": "epic",
   "price": 100,
-  "file": "assets/items/sports/sports-bonus-46.webp",
-  "emoji": "🧃"
+  "file": "assets/items/sports/sports-podium.webp",
+  "emoji": "🏅",
+  "art": "img"
  },
  {
-  "id": "sports-bonus-47",
-  "name": "Apple",
+  "id": "sports-blue-ribbon",
+  "name": "Blue ribbon",
   "deck": "sports",
   "rarity": "epic",
   "price": 100,
-  "file": "assets/items/sports/sports-bonus-47.webp",
-  "emoji": "🍎"
- },
- {
-  "id": "sports-bonus-48",
-  "name": "Banana",
-  "deck": "sports",
-  "rarity": "epic",
-  "price": 100,
-  "file": "assets/items/sports/sports-bonus-48.webp",
-  "emoji": "🍌"
- },
- {
-  "id": "sports-bonus-49",
-  "name": "Orange",
-  "deck": "sports",
-  "rarity": "epic",
-  "price": 100,
-  "file": "assets/items/sports/sports-bonus-49.webp",
-  "emoji": "🍊"
+  "file": "assets/items/sports/sports-blue-ribbon.webp",
+  "emoji": "🎖️",
+  "art": "img"
  },
  {
   "id": "christmas-holly",

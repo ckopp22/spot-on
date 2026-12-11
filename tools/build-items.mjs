@@ -148,6 +148,17 @@ const xmUnlock = [...xmTier.common, ...xmTier.rare, ...xmTier.epic];
 const xmStart = xmAll.filter(([n]) => !xmUnlock.includes(n));
 base.christmas = xmStart.slice(0, 31);
 bonus.christmas = [...xmStart.slice(31), ...xmUnlock.map((n) => xmAll.find((p) => p[0] === n))];
+// Sports deck: art sliced by tools/slice-sports.py into assets/items/sports (item.art = 'img'); replaces the emoji lists above. Same 57 start / 23 unlock split.
+const spoAll = pairs('soccer ball ⚽|basketball 🏀|football 🏈|tennis ball 🎾|baseball ⚾|hockey puck 🏒|shuttlecock 🏸|boxing glove 🥊|trophy 🏆|medal 🥇|whistle 📣|stopwatch ⏱️|foam finger 👆|water bottle 🍼|sneakers 👟|cap 🧢|baseball bat 🪵|tennis racket 🥎|hockey stick 🏑|golf club ⛳|golf ball 🏌️|bowling ball 🎳|bowling pin 🍾|ping pong paddle 🏓|badminton racket 🪀|dumbbells 💪|kettlebell 🏋️|barbell 🦾|gym bag 👜|swim goggles 🥽|kickboard 🏊|clipboard timer 📋|skateboard 🛹|roller skates 🛼|snowboard 🏂|skis 🎿|bike helmet ⛑️|coach whistle 🪈|boxing bell 🛎️|punching bag 🥋|bow and arrow 🏹|archery target 🎯|cricket bat 🏏|cricket ball 🔴|rugby ball 🏉|lacrosse stick 🥍|volleyball 🏐|volleyball net 🕸️|water polo ball 🟡|surfboard 🏄|pool cue 🎱|billiard rack 🔺|fencing sword 🤺|fencing mask 😷|discus 💿|shot put ⚫|javelin 🔱|hurdle 🚧|relay baton 📏|gymnastic rings ⭕|pommel horse 🐴|yoga mat 🧘|scoreboard 🔢|red and yellow cards 🟥|megaphone 📢|pom poms 🎉|jump rope ➰|ice skate ⛸️|curling stone 🥌|kayak paddle 🛶|dartboard 📍|frisbee 🥏|basketball hoop 🗑️|soccer goal 🥅|mouthguard 🦷|athletic tape 🩹|podium 🏅|blue ribbon 🎖️|wristbands 🌀|sports drink 🥤');
+const spoTier = {
+  epic: ['trophy', 'medal', 'podium', 'blue ribbon'],
+  rare: ['curling stone', 'fencing sword', 'pommel horse', 'archery target', 'surfboard', 'lacrosse stick', 'ice skate'],
+  common: ['soccer ball', 'basketball', 'football', 'tennis ball', 'baseball', 'hockey puck', 'boxing glove', 'golf ball', 'bowling ball', 'skateboard', 'sneakers', 'dumbbells'],
+};
+const spoUnlock = [...spoTier.common, ...spoTier.rare, ...spoTier.epic];
+const spoStart = spoAll.filter(([n]) => !spoUnlock.includes(n));
+base.sports = spoStart.slice(0, 31);
+bonus.sports = [...spoStart.slice(31), ...spoUnlock.map((n) => spoAll.find((p) => p[0] === n))];
 const bonusRarity = (i) => (i < 26 ? 'base' : i < 38 ? 'common' : i < 45 ? 'rare' : 'epic');
 
 const decks = [
@@ -171,7 +182,7 @@ const item = (deck, id, name, emoji, rarity) => ({
   file: `assets/items/${deck}/${deck}-${id}.webp`, emoji,
 });
 
-const IMG_DECKS = new Set(['original', 'silly', 'hospital', 'travel', 'food', 'disney', 'animals', 'space', 'christmas']);   // decks drawn from picture files
+const IMG_DECKS = new Set(['original', 'silly', 'hospital', 'travel', 'food', 'disney', 'animals', 'space', 'christmas', 'sports']);   // decks drawn from picture files
 const items = [];
 for (const d of decks) {
   base[d.id].forEach(([n, e], i) => { const it = item(d.id, slug(n), cap(n), e, 'base'); if (d.id === 'glossy') it.svg = glossyKeys[i]; if (IMG_DECKS.has(d.id)) it.art = 'img'; items.push(it); });
