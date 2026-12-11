@@ -263,7 +263,7 @@ Players start with 100 coins and earn roughly 20 per Solo game, enough to unlock
 | Survivor | 1 coin per card cleared, plus 5 bonus coins at every 10th card |
 | Solo | 1 coin per match, plus 5 for a perfect round (no misses), plus 3 if the average time per match is 3 seconds or less |
 | 1v1 | 1 coin per point scored by either player, plus 5 for finishing, capped at 25 coins per game |
-| Free reward | 25 coins every 4 hours, claimed from the Free tag under the coin pill; the tag shows a countdown while waiting |
+| Free reward | 100 coins every 4 hours, claimed from the Free tag under the coin pill; the tag shows a countdown while waiting |
 
 **Spending**
 

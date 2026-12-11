@@ -1,4 +1,5 @@
 import { app } from '../state.js';
+import { ECONOMY } from '../config.js';
 import { el } from './modals.js';
 import { setArt } from '../art/svg-art.js';
 import { onTab, showTab, currentTab } from './nav.js';
@@ -65,7 +66,7 @@ function coinsView(host) {
   const p = el('div', 'sub-panel');
   p.append(el('div', 'row', 'Free reward'));
   if (st.available) {
-    const b = el('button', 'btn3d reward-btn', 'CLAIM +25');
+    const b = el('button', 'btn3d reward-btn', `CLAIM +${ECONOMY.free.coins}`);
     b.style.marginTop = '10px';
     b.addEventListener('pointerdown', (e) => { e.preventDefault(); let n = 0; app.store.update((d) => { n = claimFree(d, Date.now()); }); if (n) { play('coin'); toast(`+${n} coins!`); } });
     p.append(b);

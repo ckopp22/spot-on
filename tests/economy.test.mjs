@@ -11,13 +11,13 @@ test('free reward: available at first launch, then every 4 hours', () => {
   const s = fresh();
   assert.ok(freeStatus(s, 1000).available);
   assert.equal(claimFree(s, 1000), ECONOMY.free.coins);
-  assert.equal(s.coins, 100 + 25);
+  assert.equal(s.coins, 100 + 100);
   assert.equal(s.lastFreeClaim, 1000);
   assert.equal(claimFree(s, 1000 + 4 * HOUR - 1), 0, 'too early');
-  assert.equal(s.coins, 125);
+  assert.equal(s.coins, 200);
   assert.equal(freeStatus(s, 1000 + HOUR).remainingMs, 3 * HOUR);
-  assert.equal(claimFree(s, 1000 + 4 * HOUR), 25);
-  assert.equal(s.coins, 150);
+  assert.equal(claimFree(s, 1000 + 4 * HOUR), 100);
+  assert.equal(s.coins, 300);
 });
 
 test('free reward stays unavailable if the clock moves backwards', () => {

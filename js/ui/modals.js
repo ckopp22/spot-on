@@ -150,7 +150,7 @@ export function confirmModal({ title, text, cancelLabel, confirmLabel, onConfirm
   }, () => { if (!confirmed) onCancel?.(); });
 }
 
-// Free reward: claim 25 coins every 4 hours, with a countdown while waiting.
+// Free reward: claim free coins every 4 hours, with a countdown while waiting.
 export function openFreeReward() {
   let timer;
   openModal('Free Coins', (m) => {
