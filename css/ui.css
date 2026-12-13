@@ -64,6 +64,9 @@
 .btn-green { --top: #7cf064; --bot: #3fcb3a; --lip: #25891f; }
 
 /* Modal */
+#splash { position: absolute; inset: 0; z-index: 100; display: grid; place-items: center; background: #fff; transition: opacity .3s; }
+#splash img { width: 80%; }
+#splash.out { opacity: 0; pointer-events: none; }
 #modal-root { position: absolute; inset: 0; z-index: 50; pointer-events: none; }
 .modal-backdrop { position: absolute; inset: 0; background: #020a1f99; pointer-events: auto; opacity: 0; transition: opacity var(--modal-ms); display: grid; place-items: center; }
 .modal-backdrop.open { opacity: 1; }
