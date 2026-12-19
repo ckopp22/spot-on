@@ -3,7 +3,7 @@
  * - Deck art under assets/items/ is cached the first time it is used.
  * - Bump VERSION on every release: old caches are deleted on activate.
  *   `node tools/make-precache.mjs --bump` bumps it and refreshes the list below. */
-const VERSION = 90;
+const VERSION = 91;
 const CACHE = `spot-on-v${VERSION}`;
 
 // PRECACHE-START
