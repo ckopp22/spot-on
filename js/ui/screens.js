@@ -21,7 +21,7 @@ const $ = (id) => document.getElementById(id);
 // Updates everything on screen that depends on the save.
 export function renderHome() {
   const d = app.store.get();
-  $('coin-count').textContent = d.coins;
+  $('coin-count').textContent = d.coins.toLocaleString('en-US');
   applyLook($('app'), resolveLook(d, app.decks.find((x) => x.id === d.activeDeck)));   // menu follows the equipped table background
   $('deck-name').textContent = app.decks.find((x) => x.id === d.activeDeck)?.name ?? 'Classic';
   renderFreeTag();
