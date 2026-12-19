@@ -33,11 +33,11 @@
   content: ''; position: absolute; inset: 22%; background: #fff;
   clip-path: polygon(50% 0, 62% 36%, 100% 38%, 70% 60%, 80% 100%, 50% 76%, 20% 100%, 30% 60%, 0 38%, 38% 36%);
 }
-.coin-pill { position: absolute; z-index: 5; top: calc(30 * var(--u) + env(safe-area-inset-top)); right: calc(10 * var(--u)); width: calc(100 * var(--u)); }
+.coin-pill { position: absolute; z-index: 5; top: calc(30 * var(--u) + env(safe-area-inset-top)); right: calc(10 * var(--u)); min-width: calc(100 * var(--u)); width: max-content; }
 .pill-body {
   height: calc(30 * var(--u)); margin-left: calc(14 * var(--u)); border-radius: 99px; position: relative;
   background: linear-gradient(#1b5fc7, #0d3f9e); border: calc(2 * var(--u)) solid #5aa0ff;
-  display: flex; align-items: center; justify-content: center; font-size: calc(20 * var(--u)); padding: 0 calc(18 * var(--u));
+  display: flex; align-items: center; justify-content: center; white-space: nowrap; font-size: calc(20 * var(--u)); padding: 0 calc(18 * var(--u));
 }
 .pill-body .coin { position: absolute; left: calc(-17 * var(--u)); top: calc(-6 * var(--u)); }
 .free-tag {
