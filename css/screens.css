@@ -50,7 +50,6 @@
 #nav { position: absolute; z-index: 10; left: 0; right: 0; bottom: 0; height: calc(165 * var(--u) + env(safe-area-inset-bottom)); pointer-events: none; }
 .wave { position: absolute; left: -90%; width: 280%; aspect-ratio: 1; top: calc(34 * var(--u)); border-radius: 50%; background: url('../assets/ui/earth.png') center / 100% 100% no-repeat; filter: drop-shadow(0 calc(-4 * var(--u)) calc(14 * var(--u)) #8fe3ff88); animation: earth-spin 240s linear infinite; }
 @keyframes earth-spin { to { transform: rotate(360deg); } }
-@media (prefers-reduced-motion: reduce) { .wave { animation: none; } }
 .nav-btn {
   --c1: #ff7a89; --c2: #d93a4f; --lip: #8d1f31; --w: 74; --cx: 55;
   position: absolute; bottom: calc(40 * var(--u) + env(safe-area-inset-bottom)); pointer-events: auto;
