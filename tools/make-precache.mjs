@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const SHELL_DIRS = ['css', 'js', 'data', 'assets/icons', 'assets/items/original', 'assets/items/silly', 'assets/items/hospital', 'assets/items/travel', 'assets/items/food', 'assets/items/disney', 'assets/items/animals', 'assets/items/space', 'assets/items/christmas', 'assets/items/sports', 'assets/items/camping'];
-const SHELL_FILES = ['index.html', 'game.html', 'test.html', 'manifest.webmanifest', 'assets/fonts/LilitaOne-Regular.ttf', 'assets/ui/title.png', 'assets/ui/earth.png', 'assets/ui/kopp-studios-logo.png'];
+const SHELL_FILES = ['index.html', 'game.html', 'test.html', 'manifest.webmanifest', 'assets/fonts/LilitaOne-Regular.ttf', 'assets/ui/title.png', 'assets/ui/kopp-studios-logo.png'];
 
 const walk = (dir) => readdirSync(dir).flatMap((f) => {
   const p = join(dir, f);

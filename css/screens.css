@@ -48,7 +48,33 @@
 
 /* Bottom navigation on a globe */
 #nav { position: absolute; z-index: 10; left: 0; right: 0; bottom: 0; height: calc(165 * var(--u) + env(safe-area-inset-bottom)); pointer-events: none; }
-.wave { position: absolute; left: -90%; width: 280%; aspect-ratio: 1; top: calc(34 * var(--u)); border-radius: 50%; background: url('../assets/ui/earth.png') center / 100% 100% no-repeat; filter: drop-shadow(0 calc(-4 * var(--u)) calc(14 * var(--u)) #8fe3ff88); animation: earth-spin 240s linear infinite; }
+.wave { position: absolute; left: -90%; width: 280%; aspect-ratio: 1; top: calc(34 * var(--u)); border-radius: 50%; border-top: calc(4 * var(--u)) solid #bfeaff;
+  background: radial-gradient(circle at 50% 0, #6fdcff, #2b9be0 40%, #1a62c4 75%); box-shadow: 0 calc(-4 * var(--u)) calc(14 * var(--u)) #8fe3ff88; }
+.wave::before { content: ''; position: absolute; inset: 0; border-radius: 50%; animation: earth-spin 240s linear infinite;   /* continents turn; shading stays put */
+  background:
+    radial-gradient(ellipse 2.7% 2.3% at 48.3% 5.2%, #4fbf5a 0 70%, #0000 72%),
+    radial-gradient(ellipse 3.2% 1.8% at 62.0% 4.4%, #3aa84a 0 70%, #0000 72%),
+    radial-gradient(ellipse 2.8% 2.1% at 71.6% 8.7%, #4fbf5a 0 70%, #0000 72%),
+    radial-gradient(ellipse 3.6% 3.2% at 86.1% 20.4%, #4fbf5a 0 70%, #0000 72%),
+    radial-gradient(ellipse 3.0% 1.8% at 90.8% 31.9%, #3aa84a 0 70%, #0000 72%),
+    radial-gradient(ellipse 4.1% 2.5% at 94.0% 44.2%, #4fbf5a 0 70%, #0000 72%),
+    radial-gradient(ellipse 4.2% 3.0% at 96.1% 57.1%, #5ccb62 0 70%, #0000 72%),
+    radial-gradient(ellipse 5.0% 3.4% at 88.9% 67.0%, #4fbf5a 0 70%, #0000 72%),
+    radial-gradient(ellipse 3.4% 2.4% at 81.7% 81.0%, #3aa84a 0 70%, #0000 72%),
+    radial-gradient(ellipse 2.8% 2.0% at 71.3% 87.0%, #4fbf5a 0 70%, #0000 72%),
+    radial-gradient(ellipse 3.7% 3.3% at 60.5% 94.5%, #4fbf5a 0 70%, #0000 72%),
+    radial-gradient(ellipse 3.5% 2.5% at 47.7% 92.2%, #3aa84a 0 70%, #0000 72%),
+    radial-gradient(ellipse 3.8% 3.0% at 40.8% 96.3%, #4fbf5a 0 70%, #0000 72%),
+    radial-gradient(ellipse 5.2% 4.3% at 25.2% 84.8%, #3aa84a 0 70%, #0000 72%),
+    radial-gradient(ellipse 3.8% 2.3% at 17.3% 75.9%, #4fbf5a 0 70%, #0000 72%),
+    radial-gradient(ellipse 2.9% 1.9% at 8.7% 68.9%, #3aa84a 0 70%, #0000 72%),
+    radial-gradient(ellipse 3.8% 2.8% at 10.2% 52.2%, #4fbf5a 0 70%, #0000 72%),
+    radial-gradient(ellipse 5.2% 4.1% at 8.1% 41.1%, #3aa84a 0 70%, #0000 72%),
+    radial-gradient(ellipse 3.0% 2.3% at 11.6% 27.8%, #4fbf5a 0 70%, #0000 72%),
+    radial-gradient(ellipse 2.6% 1.8% at 16.2% 20.9%, #3aa84a 0 70%, #0000 72%),
+    radial-gradient(ellipse 4.4% 3.2% at 27.5% 13.1%, #5ccb62 0 70%, #0000 72%),
+    radial-gradient(ellipse 4.9% 4.3% at 38.4% 5.0%, #5ccb62 0 70%, #0000 72%); }
+.wave::after { content: ''; position: absolute; inset: 0; border-radius: 50%; box-shadow: inset 0 calc(10 * var(--u)) calc(18 * var(--u)) #ffffff55; }
 @keyframes earth-spin { to { transform: rotate(360deg); } }
 .nav-btn {
   --c1: #ff7a89; --c2: #d93a4f; --lip: #8d1f31; --w: 74; --cx: 55;
